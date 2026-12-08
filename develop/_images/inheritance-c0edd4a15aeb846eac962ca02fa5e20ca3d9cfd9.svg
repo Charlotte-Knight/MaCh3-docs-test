@@ -1,0 +1,86 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" width="428pt" height="101pt" viewBox="0.00 0.00 428.00 101.00">
+<ns0:g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 97)">
+<ns0:title>inheritance5046645c21</ns0:title>
+
+<ns0:g id="node1" class="node">
+<ns0:title>EventSplineMonolith</ns0:title>
+<ns0:g id="a_node1"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.splines.EventSplineMonolith.html#pyMaCh3._pyMaCh3.splines.EventSplineMonolith" ns1:title="This 'monolith' deals with event by event weighting using splines." target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="420,-93 303,-93 303,-74 420,-74 420,-93" />
+<ns0:text text-anchor="middle" x="361.5" y="-81" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">EventSplineMonolith</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node2" class="node">
+<ns0:title>SplineBase</ns0:title>
+<ns0:g id="a_node2"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.splines.SplineBase.html#pyMaCh3._pyMaCh3.splines.SplineBase" ns1:title="SplineBase" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="235.5,-93 164.5,-93 164.5,-74 235.5,-74 235.5,-93" />
+<ns0:text text-anchor="middle" x="200" y="-81" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">SplineBase</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge1" class="edge">
+<ns0:title>SplineBase-&gt;EventSplineMonolith</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M235.61,-83.5C253.76,-83.5 276.56,-83.5 297.7,-83.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="297.75,-85.25 302.75,-83.5 297.75,-81.75 297.75,-85.25" />
+</ns0:g>
+
+<ns0:g id="node3" class="node">
+<ns0:title>InterpolationType</ns0:title>
+<ns0:g id="a_node3"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.splines.InterpolationType.html#pyMaCh3._pyMaCh3.splines.InterpolationType" ns1:title="Members:" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="250.5,-56 149.5,-56 149.5,-37 250.5,-37 250.5,-56" />
+<ns0:text text-anchor="middle" x="200" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">InterpolationType</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node4" class="node">
+<ns0:title>pybind11_object</ns0:title>
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="97,-56 0,-56 0,-37 97,-37 97,-56" />
+<ns0:text text-anchor="middle" x="48.5" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">pybind11_object</ns0:text>
+</ns0:g>
+
+<ns0:g id="edge4" class="edge">
+<ns0:title>pybind11_object-&gt;SplineBase</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M88,-56.03C109.88,-61.44 137.22,-68.21 159.29,-73.67" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="158.93,-75.39 164.21,-74.89 159.78,-71.99 158.93,-75.39" />
+</ns0:g>
+
+<ns0:g id="edge2" class="edge">
+<ns0:title>pybind11_object-&gt;InterpolationType</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M97.21,-46.5C112.18,-46.5 128.83,-46.5 144.25,-46.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="144.42,-48.25 149.42,-46.5 144.42,-44.75 144.42,-48.25" />
+</ns0:g>
+
+<ns0:g id="node6" class="node">
+<ns0:title>_ResponseFunctionBase</ns0:title>
+<ns0:g id="a_node6"><ns0:a ns1:title="Base class of the response function, this binding only exists for consistency with the inheritance structure of the c++ code. Just pretend it doesn't exist and don't worry about it...">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="267,-19 133,-19 133,0 267,0 267,-19" />
+<ns0:text text-anchor="middle" x="200" y="-7" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">_ResponseFunctionBase</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge5" class="edge">
+<ns0:title>pybind11_object-&gt;_ResponseFunctionBase</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M88,-36.97C108.58,-31.88 134.01,-25.59 155.33,-20.31" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="155.94,-21.96 160.37,-19.06 155.1,-18.56 155.94,-21.96" />
+</ns0:g>
+
+<ns0:g id="node5" class="node">
+<ns0:title>ResponseFunction</ns0:title>
+<ns0:g id="a_node5"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.splines.ResponseFunction.html#pyMaCh3._pyMaCh3.splines.ResponseFunction" ns1:title="ResponseFunction" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="414,-19 309,-19 309,0 414,0 414,-19" />
+<ns0:text text-anchor="middle" x="361.5" y="-7" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">ResponseFunction</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge3" class="edge">
+<ns0:title>_ResponseFunctionBase-&gt;ResponseFunction</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M267.26,-9.5C279.39,-9.5 291.95,-9.5 303.77,-9.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="303.79,-11.25 308.79,-9.5 303.79,-7.75 303.79,-11.25" />
+</ns0:g>
+</ns0:g>
+</ns0:svg>

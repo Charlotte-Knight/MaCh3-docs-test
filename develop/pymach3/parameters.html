@@ -31,8 +31,8 @@
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
     <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e261dab0" />
   
   <!-- So that users can add custom icons -->
@@ -46,18 +46,18 @@
     <script src="../_static/documentation_options.js?v=5929fcd5"></script>
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
     <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'pymach3/parameters';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../_static/version-switcher.js?v=294b64cd"></script>
-    <script src="../_static/diagram-theme.js?v=7aaf9fa9"></script>
+    <script src="../_static/diagram-theme.js?v=19a61951"></script>
     <link rel="icon" href="../_static/mach3logo.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Plotting" href="plotting.html" />
-    <link rel="prev" title="Fitters" href="fitters.html" />
+    <link rel="next" title="ParameterHandlerBase" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html" />
+    <link rel="prev" title="mcmc" href="generated/pyMaCh3._pyMaCh3.fitters.mcmc.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
@@ -172,7 +172,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    pyMaCh3
+    Welcome to pyMaCh3’s documentation!
   </a>
 </li>
 
@@ -343,7 +343,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    pyMaCh3
+    Welcome to pyMaCh3’s documentation!
   </a>
 </li>
 
@@ -443,13 +443,54 @@
 <nav class="bd-docs-nav bd-links"
      aria-label="Section Navigation">
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
-  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="manager.html">Manager</a></li>
-<li class="toctree-l1"><a class="reference internal" href="samples.html">Sample handlers</a></li>
-<li class="toctree-l1"><a class="reference internal" href="splines.html">Splines</a></li>
-<li class="toctree-l1"><a class="reference internal" href="fitters.html">Fitters</a></li>
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Parameters</a></li>
-<li class="toctree-l1"><a class="reference internal" href="plotting.html">Plotting</a></li>
+  <div class="bd-toc-item navbar-nav"><p aria-level="2" class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="mainpage.html">Welcome To pyMaCh3!</a></li>
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="pyMaCh3.html">pyMaCh3</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 has-children"><a class="reference internal" href="manager.html">Manager</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.manager.load_file.html">load_file</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.manager.Manager.html">Manager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.manager.NodeType.html">NodeType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.manager.YamlNode.html">YamlNode</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="samples.html">Sample Handler</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.samples.KinematicCut.html">KinematicCut</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.samples.SampleHandlerBase.html">SampleHandlerBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.samples.SampleHandlerInterface.html">SampleHandlerInterface</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.samples.TestStatistic.html">TestStatistic</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="splines.html">Splines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.splines.EventSplineMonolith.html">EventSplineMonolith</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.splines.InterpolationType.html">InterpolationType</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.splines.ResponseFunction.html">ResponseFunction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.splines.SplineBase.html">SplineBase</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="fitters.html">Fitters</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.DelayedMCMC.html">DelayedMCMC</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.FitterBase.html">FitterBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.LikelihoodFit.html">LikelihoodFit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.MinuitFit.html">MinuitFit</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.PSO.html">PSO</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.fitters.mcmc.html">mcmc</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 current active has-children"><a aria-current="page" class="current reference internal" href="#">Parameters</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html">ParameterHandlerBase</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.html">ParameterHandlerGeneric</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.SystematicType.html">SystematicType</a></li>
+</ul>
+</details></li>
+<li class="toctree-l2 has-children"><a class="reference internal" href="plotting.html">plotting</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.plotting.InputManager.html">InputManager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.plotting.PlottingManager.html">PlottingManager</a></li>
+<li class="toctree-l3"><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.plotting.StyleManager.html">StyleManager</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
 </ul>
 </div>
 </nav></div>
@@ -491,7 +532,10 @@
       </a>
     </li>
     
-    <li class="breadcrumb-item"><a href="index.html" class="nav-link">pyMaCh3</a></li>
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">Welcome to pyMaCh3’s documentation!</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="pyMaCh3.html" class="nav-link">pyMaCh3</a></li>
     
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Parameters</span></li>
   </ul>
@@ -510,323 +554,35 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="parameters">
+  <section id="parameters">
 <h1>Parameters<a class="headerlink" href="#parameters" title="Link to this heading">#</a></h1>
-<p>This module contains the parameter handlers MaCh3 uses for systematic
-parameters. You can derive from
-<a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></code></a> to implement a
-custom handler, or use
-<a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><code class="xref py py-class docutils literal notranslate"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric</span></code></a>.</p>
-<p>See <a class="reference internal" href="../api/classParameterHandlerBase.html#_CPPv420ParameterHandlerBase" title="ParameterHandlerBase"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">ParameterHandlerBase</span></code></a> and
-<a class="reference internal" href="../api/classParameterHandlerGeneric.html#_CPPv423ParameterHandlerGeneric" title="ParameterHandlerGeneric"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">ParameterHandlerGeneric</span></code></a> for the underlying C++ interfaces.</p>
+<p>This module contains the parameter handler objetcs which Mach3 uses to deal with systematic parameters. It also includes
+the <a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></code></a> class which you can use to implement your own!</p>
 <section id="module-pyMaCh3._pyMaCh3.parameters">
-<span id="api-reference"></span><h2>API reference<a class="headerlink" href="#module-pyMaCh3._pyMaCh3.parameters" title="Link to this heading">#</a></h2>
+<span id="pymach3-pymach3-parameters-module"></span><h2>pyMaCh3._pyMaCh3.parameters Module<a class="headerlink" href="#module-pyMaCh3._pyMaCh3.parameters" title="Link to this heading">#</a></h2>
 <p>This is a Python binding of MaCh3s C++ parameters library.</p>
-<dl class="py class">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyMaCh3._pyMaCh3.parameters.</span></span><span class="sig-name descname"><span class="pre">ParameterHandlerBase</span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">pybind11_object</span></code></p>
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.__init__">
-<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">file</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">firs_PCA_par</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-999</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_PCA_par</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-999</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.__init__" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Construct a parameters object from a set of yaml files that define the systematic parameters</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param name<span class="colon">:</span></dt>
-<dd class="field-odd"><p>the name of this ParameterHandler object.</p>
-</dd>
-<dt class="field-even">param file<span class="colon">:</span></dt>
-<dd class="field-even"><p>The name of the yaml file to initialise from.</p>
-</dd>
-<dt class="field-odd">param threshold<span class="colon">:</span></dt>
-<dd class="field-odd"><p>threshold PCA threshold from 0 to 1. Default is -1 and means no PCA.</p>
-</dd>
-<dt class="field-even">param first_PCA_par<span class="colon">:</span></dt>
-<dd class="field-even"><p>FirstPCAdpar First PCA parameter that will be decomposed.</p>
-</dd>
-<dt class="field-odd">param last_PCA_par<span class="colon">:</span></dt>
-<dd class="field-odd"><p>LastPCAdpar First PCA parameter that will be decomposed.</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.calculate_likelihood">
-<span class="sig-name descname"><span class="pre">calculate_likelihood</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.calculate_likelihood" title="Link to this definition">#</a></dt>
-<dd><p>Calculate penalty term based on inverted covariance matrix.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_fancy_par_name">
-<span class="sig-name descname"><span class="pre">get_fancy_par_name</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_fancy_par_name" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the name of this parameter.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The global index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_flat_prior">
-<span class="sig-name descname"><span class="pre">get_flat_prior</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_flat_prior" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Is the parameter at index i flat?.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_internal_par_name">
-<span class="sig-name descname"><span class="pre">get_internal_par_name</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_internal_par_name" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the internally used name of this parameter.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The global index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_lower_bound">
-<span class="sig-name descname"><span class="pre">get_lower_bound</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_lower_bound" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the lower bound of parameter at index i.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_n_pars">
-<span class="sig-name descname"><span class="pre">get_n_pars</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_n_pars" title="Link to this definition">#</a></dt>
-<dd><p>Get the number of parameters that this ParameterHandler object knows about.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_error">
-<span class="sig-name descname"><span class="pre">get_par_error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_error" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>The prior error on parameter at index i</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_fixed">
-<span class="sig-name descname"><span class="pre">get_par_fixed</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_fixed" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Is the parameter at index i fixed</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_init">
-<span class="sig-name descname"><span class="pre">get_par_init</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_init" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get initial value of parameter at index i</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_prior_cov">
-<span class="sig-name descname"><span class="pre">get_prior_cov</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float32</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_prior_cov" title="Link to this definition">#</a></dt>
-<dd><p>Get the prior covariance</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_proposal_array">
-<span class="sig-name descname"><span class="pre">get_proposal_array</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">numpy.ndarray</span><span class="p"><span class="pre">[</span></span><span class="pre">numpy.float64</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_proposal_array" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the parameter proposal values as a numpy array.</dt><dd><p>This returns a copy of the current proposal values.
-:return: A numpy array containing the proposal values for all parameters.</p>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_upper_bound">
-<span class="sig-name descname"><span class="pre">get_upper_bound</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_upper_bound" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the upper bound of parameter at index i.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.propose_step">
-<span class="sig-name descname"><span class="pre">propose_step</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.propose_step" title="Link to this definition">#</a></dt>
-<dd><p>Propose a step based on the covariances. Also feel free to overwrite if you want something more funky.</p>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.set_parameters">
-<span class="sig-name descname"><span class="pre">set_parameters</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">pars</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.set_parameters" title="Link to this definition">#</a></dt>
-<dd><p>Set parameter values using array.</p>
-<dl class="field-list simple">
-<dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><p><strong>pars</strong> (<code class="xref py py-class docutils literal notranslate"><span class="pre">numpy.ndarray</span></code> or <code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code> of <code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code>, <em>optional</em>) – Array holding new values for every parameter.
-Must have same size as the number of parameters in the covariance class.
-If not provided, parameters are set to their pre-fit values.</p>
-</dd>
-</dl>
-<p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">handler</span><span class="o">.</span><span class="n">set_parameters</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">]))</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">handler</span><span class="o">.</span><span class="n">set_parameters</span><span class="p">([</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">2.0</span><span class="p">,</span> <span class="mf">3.0</span><span class="p">])</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">handler</span><span class="o">.</span><span class="n">set_parameters</span><span class="p">()</span>
-</pre></div>
+<section id="classes">
+<h3>Classes<a class="headerlink" href="#classes" title="Link to this heading">#</a></h3>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ParameterHandlerBase</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.html#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ParameterHandlerGeneric</span></code></a></p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/pyMaCh3._pyMaCh3.parameters.SystematicType.html#pyMaCh3._pyMaCh3.parameters.SystematicType" title="pyMaCh3._pyMaCh3.parameters.SystematicType"><code class="xref py py-obj docutils literal notranslate"><span class="pre">SystematicType</span></code></a></p></td>
+<td><p>Members:</p></td>
+</tr>
+</tbody>
+</table>
 </div>
-</dd></dl>
-
-</dd></dl>
-
-<dl class="py class">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyMaCh3._pyMaCh3.parameters.</span></span><span class="sig-name descname"><span class="pre">ParameterHandlerGeneric</span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">ParameterHandlerBase</span></code></a></p>
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.__init__">
-<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">yaml_files</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'xsec_cov'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-1.0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">firs_PCA_par</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-999</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_PCA_par</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-999</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.__init__" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Construct a systematic ParameterHandler object from a set of yaml files that define the systematic parameters</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param yaml_files<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The name of the yaml file to initialise from.</p>
-</dd>
-<dt class="field-even">param name<span class="colon">:</span></dt>
-<dd class="field-even"><p>the name of this ParameterHandler object.</p>
-</dd>
-<dt class="field-odd">param threshold<span class="colon">:</span></dt>
-<dd class="field-odd"><p>threshold PCA threshold from 0 to 1. Default is -1 and means no PCA.</p>
-</dd>
-<dt class="field-even">param first_PCA_par<span class="colon">:</span></dt>
-<dd class="field-even"><p>FirstPCAdpar First PCA parameter that will be decomposed.</p>
-</dd>
-<dt class="field-odd">param last_PCA_par<span class="colon">:</span></dt>
-<dd class="field-odd"><p>LastPCAdpar First PCA parameter that will be decomposed.</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_name">
-<span class="sig-name descname"><span class="pre">get_par_spline_name</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_name" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get the name of the spline associated with a spline parameter. This is generally what it is called in input spline files and can in principle be different to the parameters name.</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The index of the spline parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_type">
-<span class="sig-name descname"><span class="pre">get_par_spline_type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="splines.html#pyMaCh3._pyMaCh3.splines.InterpolationType" title="pyMaCh3._pyMaCh3.splines.InterpolationType"><span class="pre">pyMaCh3._pyMaCh3.splines.InterpolationType</span></a></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_type" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get what type of spline this parameter is set to use (assuming that it is a spline type parameter).</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The index of the spline parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_type">
-<span class="sig-name descname"><span class="pre">get_par_type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" title="pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><span class="pre">pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.SystematicType" title="pyMaCh3._pyMaCh3.parameters.SystematicType"><span class="pre">pyMaCh3._pyMaCh3.parameters.SystematicType</span></a></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_type" title="Link to this definition">#</a></dt>
-<dd><dl class="simple">
-<dt>Get what type of systematic this parameters is (see <a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.SystematicType" title="pyMaCh3._pyMaCh3.parameters.SystematicType"><code class="xref py py-class docutils literal notranslate"><span class="pre">pyMaCh3._pyMaCh3.parameters.SystematicType</span></code></a> for possible types).</dt><dd><dl class="field-list simple">
-<dt class="field-odd">param index<span class="colon">:</span></dt>
-<dd class="field-odd"><p>The global index of the parameter</p>
-</dd>
-</dl>
-</dd>
-</dl>
-</dd></dl>
-
-</dd></dl>
-
-<dl class="py class">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">pyMaCh3._pyMaCh3.parameters.</span></span><span class="sig-name descname"><span class="pre">SystematicType</span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType" title="Link to this definition">#</a></dt>
-<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">pybind11_object</span></code></p>
-<p>Members:</p>
-<p>Normalisation</p>
-<p>Spline</p>
-<p>Functional</p>
-<p>N_Systematic_Types</p>
-<dl class="py attribute">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.Functional">
-<span class="sig-name descname"><span class="pre">Functional</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;SystematicType.Functional:</span> <span class="pre">2&gt;</span></em><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Functional" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.N_Systematic_Types">
-<span class="sig-name descname"><span class="pre">N_Systematic_Types</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;SystematicType.N_Systematic_Types:</span> <span class="pre">4&gt;</span></em><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.N_Systematic_Types" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.Normalisation">
-<span class="sig-name descname"><span class="pre">Normalisation</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;SystematicType.Normalisation:</span> <span class="pre">0&gt;</span></em><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Normalisation" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py attribute">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.Spline">
-<span class="sig-name descname"><span class="pre">Spline</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">&lt;SystematicType.Spline:</span> <span class="pre">1&gt;</span></em><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Spline" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py method">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.__init__">
-<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#pyMaCh3._pyMaCh3.parameters.SystematicType" title="pyMaCh3._pyMaCh3.parameters.SystematicType"><span class="pre">pyMaCh3._pyMaCh3.parameters.SystematicType</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.__init__" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py property">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.name">
-<em class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">name</span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.name" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-<dl class="py property">
-<dt class="sig sig-object py" id="pyMaCh3._pyMaCh3.parameters.SystematicType.value">
-<em class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">value</span></span><a class="headerlink" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.value" title="Link to this definition">#</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
+</section>
+<section id="class-inheritance-diagram">
+<h3>Class Inheritance Diagram<a class="headerlink" href="#class-inheritance-diagram" title="Link to this heading">#</a></h3>
+<div class="graphviz"><object data="../_images/inheritance-9909fd600fc95ac1089ec064afdce7d11fc95407.svg" type="image/svg+xml" class="inheritance graphviz">
+<p class="warning">Inheritance diagram of pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase, pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric, pyMaCh3._pyMaCh3.parameters.SystematicType</p></object></div>
+</section>
 </section>
 </section>
 
@@ -841,20 +597,20 @@ If not provided, parameters are set to their pre-fit values.</p>
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="fitters.html"
+       href="generated/pyMaCh3._pyMaCh3.fitters.mcmc.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Fitters</p>
+        <p class="prev-next-title">mcmc</p>
       </div>
     </a>
     <a class="right-next"
-       href="plotting.html"
+       href="generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Plotting</p>
+        <p class="prev-next-title">ParameterHandlerBase</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -877,42 +633,9 @@ If not provided, parameters are set to their pre-fit values.</p>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-pyMaCh3._pyMaCh3.parameters">API reference</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.__init__"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.__init__()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.calculate_likelihood"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.calculate_likelihood()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_fancy_par_name"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_fancy_par_name()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_flat_prior"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_flat_prior()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_internal_par_name"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_internal_par_name()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_lower_bound"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_lower_bound()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_n_pars"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_n_pars()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_error"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_par_error()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_fixed"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_par_fixed()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_par_init"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_par_init()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_prior_cov"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_prior_cov()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_proposal_array"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_proposal_array()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.get_upper_bound"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.get_upper_bound()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.propose_step"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.propose_step()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.set_parameters"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerBase.set_parameters()</span></code></a></li>
-</ul>
-</li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerGeneric</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.__init__"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerGeneric.__init__()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_name"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerGeneric.get_par_spline_name()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_spline_type"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerGeneric.get_par_spline_type()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.get_par_type"><code class="docutils literal notranslate"><span class="pre">ParameterHandlerGeneric.get_par_type()</span></code></a></li>
-</ul>
-</li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType"><code class="docutils literal notranslate"><span class="pre">SystematicType</span></code></a><ul class="nav section-nav flex-column">
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Functional"><code class="docutils literal notranslate"><span class="pre">SystematicType.Functional</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.N_Systematic_Types"><code class="docutils literal notranslate"><span class="pre">SystematicType.N_Systematic_Types</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Normalisation"><code class="docutils literal notranslate"><span class="pre">SystematicType.Normalisation</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.Spline"><code class="docutils literal notranslate"><span class="pre">SystematicType.Spline</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.__init__"><code class="docutils literal notranslate"><span class="pre">SystematicType.__init__()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.name"><code class="docutils literal notranslate"><span class="pre">SystematicType.name</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#pyMaCh3._pyMaCh3.parameters.SystematicType.value"><code class="docutils literal notranslate"><span class="pre">SystematicType.value</span></code></a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-pyMaCh3._pyMaCh3.parameters">pyMaCh3._pyMaCh3.parameters Module</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#classes">Classes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#class-inheritance-diagram">Class Inheritance Diagram</a></li>
 </ul>
 </li>
 </ul>
@@ -943,7 +666,7 @@ If not provided, parameters are set to their pre-fit values.</p>
 
   <p class="copyright">
     
-      © Copyright MaCh3 Collaboration.
+      © Copyright 2026, MaCh3 Collaboration.
       <br/>
     
   </p>

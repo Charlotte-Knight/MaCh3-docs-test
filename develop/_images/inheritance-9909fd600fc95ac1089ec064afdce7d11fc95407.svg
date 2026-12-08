@@ -1,0 +1,56 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" width="449pt" height="64pt" viewBox="0.00 0.00 449.00 64.00">
+<ns0:g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 60)">
+<ns0:title>inheritance3565a0e13a</ns0:title>
+
+<ns0:g id="node1" class="node">
+<ns0:title>ParameterHandlerBase</ns0:title>
+<ns0:g id="a_node1"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase.html#pyMaCh3._pyMaCh3.parameters.ParameterHandlerBase" ns1:title="ParameterHandlerBase" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="262,-56 133,-56 133,-37 262,-37 262,-56" />
+<ns0:text text-anchor="middle" x="197.5" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">ParameterHandlerBase</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node3" class="node">
+<ns0:title>ParameterHandlerGeneric</ns0:title>
+<ns0:g id="a_node3"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric.html#pyMaCh3._pyMaCh3.parameters.ParameterHandlerGeneric" ns1:title="ParameterHandlerGeneric" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="441,-56 298,-56 298,-37 441,-37 441,-56" />
+<ns0:text text-anchor="middle" x="369.5" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">ParameterHandlerGeneric</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge2" class="edge">
+<ns0:title>ParameterHandlerBase-&gt;ParameterHandlerGeneric</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M262.29,-46.5C272.15,-46.5 282.43,-46.5 292.53,-46.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="292.8,-48.25 297.8,-46.5 292.8,-44.75 292.8,-48.25" />
+</ns0:g>
+
+<ns0:g id="node2" class="node">
+<ns0:title>pybind11_object</ns0:title>
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="97,-37 0,-37 0,-18 97,-18 97,-37" />
+<ns0:text text-anchor="middle" x="48.5" y="-25" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">pybind11_object</ns0:text>
+</ns0:g>
+
+<ns0:g id="edge1" class="edge">
+<ns0:title>pybind11_object-&gt;ParameterHandlerBase</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M97.23,-33.67C107.02,-34.94 117.52,-36.29 127.89,-37.63" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="127.78,-39.38 132.97,-38.29 128.23,-35.91 127.78,-39.38" />
+</ns0:g>
+
+<ns0:g id="node4" class="node">
+<ns0:title>SystematicType</ns0:title>
+<ns0:g id="a_node4"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.parameters.SystematicType.html#pyMaCh3._pyMaCh3.parameters.SystematicType" ns1:title="Members:" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="244.5,-19 150.5,-19 150.5,0 244.5,0 244.5,-19" />
+<ns0:text text-anchor="middle" x="197.5" y="-7" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">SystematicType</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge3" class="edge">
+<ns0:title>pybind11_object-&gt;SystematicType</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M97.23,-21.66C112.44,-19.79 129.34,-17.72 144.82,-15.83" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="145.26,-17.54 150.02,-15.19 144.84,-14.06 145.26,-17.54" />
+</ns0:g>
+</ns0:g>
+</ns0:svg>

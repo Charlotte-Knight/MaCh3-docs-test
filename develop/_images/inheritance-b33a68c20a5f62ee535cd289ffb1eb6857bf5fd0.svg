@@ -1,0 +1,101 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" width="427pt" height="101pt" viewBox="0.00 0.00 427.00 101.00">
+<ns0:g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 97)">
+<ns0:title>inheritance5053777a71</ns0:title>
+
+<ns0:g id="node1" class="node">
+<ns0:title>DelayedMCMC</ns0:title>
+<ns0:g id="a_node1"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.DelayedMCMC.html#pyMaCh3._pyMaCh3.fitters.DelayedMCMC" ns1:title="DelayedMCMC" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="324,-93 235,-93 235,-74 324,-74 324,-93" />
+<ns0:text text-anchor="middle" x="279.5" y="-81" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">DelayedMCMC</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="node2" class="node">
+<ns0:title>FitterBase</ns0:title>
+<ns0:g id="a_node2"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.FitterBase.html#pyMaCh3._pyMaCh3.fitters.FitterBase" ns1:title="FitterBase" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="199,-56 133,-56 133,-37 199,-37 199,-56" />
+<ns0:text text-anchor="middle" x="166" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">FitterBase</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge1" class="edge">
+<ns0:title>FitterBase-&gt;DelayedMCMC</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M195.71,-56.03C210.68,-61 229.08,-67.1 244.73,-72.3" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="244.2,-73.96 249.5,-73.88 245.3,-70.64 244.2,-73.96" />
+</ns0:g>
+
+<ns0:g id="node4" class="node">
+<ns0:title>LikelihoodFit</ns0:title>
+<ns0:g id="a_node4"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.LikelihoodFit.html#pyMaCh3._pyMaCh3.fitters.LikelihoodFit" ns1:title="LikelihoodFit" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="318.5,-56 240.5,-56 240.5,-37 318.5,-37 318.5,-56" />
+<ns0:text text-anchor="middle" x="279.5" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">LikelihoodFit</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge3" class="edge">
+<ns0:title>FitterBase-&gt;LikelihoodFit</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M199.25,-46.5C210.51,-46.5 223.33,-46.5 235.33,-46.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="235.41,-48.25 240.41,-46.5 235.41,-44.75 235.41,-48.25" />
+</ns0:g>
+
+<ns0:g id="node7" class="node">
+<ns0:title>mcmc</ns0:title>
+<ns0:g id="a_node7"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.mcmc.html#pyMaCh3._pyMaCh3.fitters.mcmc" ns1:title="mcmc" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="306.5,-19 252.5,-19 252.5,0 306.5,0 306.5,-19" />
+<ns0:text text-anchor="middle" x="279.5" y="-7" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">mcmc</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge6" class="edge">
+<ns0:title>FitterBase-&gt;mcmc</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M195.71,-36.97C211.5,-31.73 231.11,-25.23 247.28,-19.86" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="247.98,-21.47 252.18,-18.24 246.88,-18.15 247.98,-21.47" />
+</ns0:g>
+
+<ns0:g id="node3" class="node">
+<ns0:title>pybind11_object</ns0:title>
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="97,-56 0,-56 0,-37 97,-37 97,-56" />
+<ns0:text text-anchor="middle" x="48.5" y="-44" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">pybind11_object</ns0:text>
+</ns0:g>
+
+<ns0:g id="edge2" class="edge">
+<ns0:title>pybind11_object-&gt;FitterBase</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M97.15,-46.5C107.41,-46.5 118.12,-46.5 127.91,-46.5" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="127.94,-48.25 132.94,-46.5 127.94,-44.75 127.94,-48.25" />
+</ns0:g>
+
+<ns0:g id="node5" class="node">
+<ns0:title>MinuitFit</ns0:title>
+<ns0:g id="a_node5"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.MinuitFit.html#pyMaCh3._pyMaCh3.fitters.MinuitFit" ns1:title="MinuitFit" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="419,-74 360,-74 360,-55 419,-55 419,-74" />
+<ns0:text text-anchor="middle" x="389.5" y="-62" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">MinuitFit</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge4" class="edge">
+<ns0:title>LikelihoodFit-&gt;MinuitFit</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M318.58,-52.85C330.37,-54.81 343.28,-56.96 354.76,-58.88" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="354.71,-60.64 359.93,-59.74 355.29,-57.19 354.71,-60.64" />
+</ns0:g>
+
+<ns0:g id="node6" class="node">
+<ns0:title>PSO</ns0:title>
+<ns0:g id="a_node6"><ns0:a ns1:href="../pymach3/generated/pyMaCh3._pyMaCh3.fitters.PSO.html#pyMaCh3._pyMaCh3.fitters.PSO" ns1:title="PSO" target="_top">
+<ns0:polygon fill="white" stroke="black" stroke-width="0.5" points="416.5,-37 362.5,-37 362.5,-18 416.5,-18 416.5,-37" />
+<ns0:text text-anchor="middle" x="389.5" y="-25" font-family="Vera Sans, DejaVu Sans, Liberation Sans, Arial, Helvetica, sans" font-size="10.00">PSO</ns0:text>
+</ns0:a>
+</ns0:g>
+</ns0:g>
+
+<ns0:g id="edge5" class="edge">
+<ns0:title>LikelihoodFit-&gt;PSO</ns0:title>
+<ns0:path fill="none" stroke="black" stroke-width="0.5" d="M318.58,-39.8C331.22,-37.58 345.15,-35.13 357.22,-33" />
+<ns0:polygon fill="black" stroke="black" stroke-width="0.5" points="357.65,-34.7 362.28,-32.11 357.05,-31.26 357.65,-34.7" />
+</ns0:g>
+</ns0:g>
+</ns0:svg>

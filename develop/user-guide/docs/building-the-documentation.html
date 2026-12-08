@@ -31,8 +31,8 @@
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
-    <link rel="stylesheet" type="text/css" href="../../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=e261dab0" />
   
   <!-- So that users can add custom icons -->
@@ -46,13 +46,13 @@
     <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
     <script src="../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script src="../../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
     <script src="../../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
-    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/docs/building-the-documentation';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <script src="../../_static/version-switcher.js?v=294b64cd"></script>
-    <script src="../../_static/diagram-theme.js?v=7aaf9fa9"></script>
+    <script src="../../_static/diagram-theme.js?v=19a61951"></script>
     <link rel="icon" href="../../_static/mach3logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
@@ -172,7 +172,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../pymach3/index.html">
-    pyMaCh3
+    Welcome to pyMaCh3’s documentation!
   </a>
 </li>
 
@@ -343,7 +343,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../pymach3/index.html">
-    pyMaCh3
+    Welcome to pyMaCh3’s documentation!
   </a>
 </li>
 
@@ -638,22 +638,18 @@ authoritative specification. Review inferred constraints before production use.<
 </section>
 <section id="automatic-python-api-reference">
 <h2>Automatic Python API reference<a class="headerlink" href="#automatic-python-api-reference" title="Link to this heading">#</a></h2>
-<p>The <a class="reference internal" href="../../pymach3/index.html"><span class="std std-doc">pyMaCh3 guides</span></a> use Sphinx autodoc to import each
-compiled module and document its classes, functions, and members. New public
-members of the existing modules appear automatically when the bindings are
-rebuilt. Add a guide and toctree entry when introducing an entirely new module.
+<p>The <a class="reference internal" href="../../pymach3/index.html"><span class="std std-doc">pyMaCh3 guides</span></a> use <code class="docutils literal notranslate"><span class="pre">sphinx-automodapi</span></code> to
+import the compiled modules and generate individual API pages through
+autodoc. New public members appear when the bindings are rebuilt. Add a
+reStructuredText guide using <code class="docutils literal notranslate"><span class="pre">automodapi</span></code> and a toctree entry when introducing
+a module. The templates in
+<code class="docutils literal notranslate"><span class="pre">docs/_templates/autosummary_core/</span></code> use the Python domain explicitly.
+Each module reference also includes an automatically generated class
+inheritance diagram.
+Generated pages in <code class="docutils literal notranslate"><span class="pre">docs/pymach3/generated/</span></code> are not committed; remove that
+directory before rebuilding after renaming or removing Python API objects.
 Keep binding docstrings in <code class="docutils literal notranslate"><span class="pre">python/*.h</span></code> up to date; autodoc does not automatically
 copy the underlying C++ Doxygen comments.</p>
-<p>Use an <code class="docutils literal notranslate"><span class="pre">eval-rst</span></code> block when embedding autodoc in Markdown so its generated
-reStructuredText is parsed correctly:</p>
-<div class="highlight-markdown notranslate"><div class="highlight"><pre><span></span>```{eval-rst}
-.. automodule:: pyMaCh3._pyMaCh3.manager
-   :members:
-   :undoc-members:
-   :show-inheritance:
-```
-</pre></div>
-</div>
 <p>Reference Python entries using fully qualified roles, for example
 <code class="docutils literal notranslate"><span class="pre">{py:class}`pyMaCh3._pyMaCh3.manager.Manager`</span></code> or
 <code class="docutils literal notranslate"><span class="pre">{py:meth}`pyMaCh3._pyMaCh3.manager.YamlNode.data`</span></code>.</p>
@@ -828,7 +824,7 @@ text and headings are not demoted.</p>
 
   <p class="copyright">
     
-      © Copyright MaCh3 Collaboration.
+      © Copyright 2026, MaCh3 Collaboration.
       <br/>
     
   </p>
