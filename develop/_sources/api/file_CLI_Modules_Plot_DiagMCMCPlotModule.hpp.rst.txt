@@ -32,7 +32,7 @@ Definition (``CLI/Modules/Plot/DiagMCMCPlotModule.hpp``)
 Detailed Description
 --------------------
 
-This script support comparing up to 4 files, there is easy way to expand it up to five or six, 
+This script support comparing up to 4 files, there is easy way to expand it up to five or six,
 
 
 

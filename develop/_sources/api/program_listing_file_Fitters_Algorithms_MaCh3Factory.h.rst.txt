@@ -10,6 +10,7 @@ Program Listing for File MaCh3Factory.h
 
 .. code-block:: cpp
 
+     FittingAlgorithm: ["MCMC"]
    ./bin/MCMCTutorial Inputs/FitterConfig.yaml General:OutputFile:blarb.root General:MCMC:NSteps:50000
    
     General:

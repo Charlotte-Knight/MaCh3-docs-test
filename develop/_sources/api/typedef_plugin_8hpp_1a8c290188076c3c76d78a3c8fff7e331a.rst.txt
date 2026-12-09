@@ -1,0 +1,14 @@
+.. _exhale_typedef_plugin_8hpp_1a8c290188076c3c76d78a3c8fff7e331a:
+
+Typedef destroy_plugin_t
+========================
+
+- Defined in :ref:`file_CLI_API_plugin.hpp`
+
+
+Typedef Documentation
+---------------------
+
+
+.. doxygentypedef:: destroy_plugin_t
+   :project: MaCh3

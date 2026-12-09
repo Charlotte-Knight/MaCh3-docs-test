@@ -198,7 +198,7 @@ Program Listing for File SampleHandlerBase.h
      // ----- end Functional Parameters -----
    
      bool IsEventSelected(const int iSample, const int iEvent) _noexcept_;
-     bool IsSubEventSelected(const std::vector<KinematicCut> &SubEventCuts, const int iEvent, unsigned const int iSubEvent, size_t nsubevents);
+     bool IsSubEventSelected(const std::vector<KinematicCut> &SubEventCuts, const int iEvent, const unsigned int iSubEvent, size_t nsubevents);
    
      void CalcNormsBins(std::vector<std::vector<NormParameter>>& norm_parameters, std::vector< std::vector< int > >& norms_bins);
      template <typename ParT> bool PassesSelection(const ParT& Par, std::size_t iEvent);

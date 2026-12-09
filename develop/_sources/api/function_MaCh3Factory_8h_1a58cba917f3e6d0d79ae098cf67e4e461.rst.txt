@@ -1,0 +1,14 @@
+.. _exhale_function_MaCh3Factory_8h_1a58cba917f3e6d0d79ae098cf67e4e461:
+
+Function MaCh3FitterFactory
+===========================
+
+- Defined in :ref:`file_Fitters_Algorithms_MaCh3Factory.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: MaCh3FitterFactory(Manager *)
+   :project: MaCh3

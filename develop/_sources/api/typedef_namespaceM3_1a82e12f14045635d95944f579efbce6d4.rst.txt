@@ -1,0 +1,14 @@
+.. _exhale_typedef_namespaceM3_1a82e12f14045635d95944f579efbce6d4:
+
+Typedef M3::float_t
+===================
+
+- Defined in :ref:`file_Manager_Core.h`
+
+
+Typedef Documentation
+---------------------
+
+
+.. doxygentypedef:: M3::float_t
+   :project: MaCh3

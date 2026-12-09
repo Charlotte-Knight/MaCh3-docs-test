@@ -68,6 +68,15 @@ Functions
    ../../../function_namespaceM3_1af8413af64315ec1b23ac543fce4a93f1.rst
    ../../../function_namespaceM3_1a82ba8e241659427d252c3ad13c6c25c5.rst
    ../../../function_namespaceM3_1a2be9f8c591f38f815bcf8b6b60c61653.rst
+   ../../../function_ParameterStructs_8h_1a9d62bdf74f97a3f3cd26f1f8f4b789c2.rst
    ../../../function_ParameterStructs_8h_1af1b80b5456f9b1cb847fb56ddcc3c1ab.rst
    ../../../function_ParameterStructs_8h_1a2d969ce667e41bd2492cff1775456837.rst
    ../../../function_ParameterStructs_8h_1ad39c312dc44177340e2ebccd3d3f2d4c.rst
+
+Type aliases
+------------
+
+.. toctree::
+   :maxdepth: 1
+
+   ../../../typedef_ParameterStructs_8h_1a09a45b1e00b553810acc736226783d16.rst

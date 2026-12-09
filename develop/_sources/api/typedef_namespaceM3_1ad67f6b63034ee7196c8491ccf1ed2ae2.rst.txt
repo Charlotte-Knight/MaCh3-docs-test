@@ -1,0 +1,14 @@
+.. _exhale_typedef_namespaceM3_1ad67f6b63034ee7196c8491ccf1ed2ae2:
+
+Typedef M3::int_t
+=================
+
+- Defined in :ref:`file_Manager_Core.h`
+
+
+Typedef Documentation
+---------------------
+
+
+.. doxygentypedef:: M3::int_t
+   :project: MaCh3

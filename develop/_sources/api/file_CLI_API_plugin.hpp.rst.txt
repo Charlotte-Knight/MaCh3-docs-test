@@ -115,7 +115,11 @@ Typedefs
 --------
 
 
-- :ref:`exhale_typedef_namespaceM3_1a5053b9d7dce6ad7a919acb6497a6686d`
+- :ref:`exhale_typedef_plugin_8hpp_1a368c5737e0df0ced6c4c92d14bbb85ce`
 
-- :ref:`exhale_typedef_namespaceM3_1afd98b2e1cfd69589744c3e3a8a155629`
+- :ref:`exhale_typedef_plugin_8hpp_1a8c290188076c3c76d78a3c8fff7e331a`
+
+- :ref:`exhale_typedef_namespaceM3_1a11d9fcb9b43be60e156860c5c834e843`
+
+- :ref:`exhale_typedef_namespaceM3_1a54d60c84e6ea5fba5d6bd9f1b9db1616`
 

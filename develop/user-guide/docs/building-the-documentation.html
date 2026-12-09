@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Building the documentation &#8212; MaCh3 documentation</title>
+    <title>Building the documentation &#8212; MaCh3 Documentation</title>
   
   
   
@@ -26,8 +26,8 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -36,16 +36,16 @@
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=e261dab0" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/jquery.js?v=5d32c60e"></script>
     <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
     <script src="../../_static/documentation_options.js?v=5929fcd5"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script src="../../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
     <script src="../../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
@@ -133,8 +133,8 @@
       
     
     
-    <img src="../../_static/mach3logo.png" class="logo__image only-light" alt="MaCh3 documentation - Home"/>
-    <img src="../../_static/mach3logo.png" class="logo__image only-dark pst-js-only" alt="MaCh3 documentation - Home"/>
+    <img src="../../_static/mach3logo.png" class="logo__image only-light" alt="MaCh3 Documentation - Home"/>
+    <img src="../../_static/mach3logo.png" class="logo__image only-dark pst-js-only" alt="MaCh3 Documentation - Home"/>
   
   
 </a></div>
@@ -164,7 +164,7 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../../api/library_root.html">
+  <a class="nav-link nav-internal" href="../../cpp-api.html">
     C++ API
   </a>
 </li>
@@ -172,7 +172,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../pymach3/index.html">
-    Welcome to pyMaCh3’s documentation!
+    pyMaCh3
   </a>
 </li>
 
@@ -335,7 +335,7 @@
 
 
 <li class="nav-item ">
-  <a class="nav-link nav-internal" href="../../api/library_root.html">
+  <a class="nav-link nav-internal" href="../../cpp-api.html">
     C++ API
   </a>
 </li>
@@ -343,7 +343,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../pymach3/index.html">
-    Welcome to pyMaCh3’s documentation!
+    pyMaCh3
   </a>
 </li>
 
@@ -525,9 +525,10 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="building-the-documentation">
 <h1>Building the documentation<a class="headerlink" href="#building-the-documentation" title="Link to this heading">#</a></h1>
-<p>The documentation build needs Python 3.12 or newer, compiled pyMaCh3 bindings
+<p>The documentation build needs Python 3.13 or newer, compiled pyMaCh3 bindings
 and their ROOT/MaCh3 runtime libraries, Doxygen 1.9.8 or newer, Graphviz
-(<code class="docutils literal notranslate"><span class="pre">dot</span></code>), BibTeX, and Perl. Doxygen 1.9.8 (Ubuntu 24.04) requires the
+(<code class="docutils literal notranslate"><span class="pre">dot</span></code>), BibTeX, and Perl. CI uses Python 3.14 and Doxygen 1.18.0.
+Doxygen 1.9.8 (Ubuntu 24.04) requires the
 <code class="docutils literal notranslate"><span class="pre">bibtex</span></code> and <code class="docutils literal notranslate"><span class="pre">perl</span></code> executables to generate the API bibliography.
 On Ubuntu, install the system dependencies with:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>doxygen<span class="w"> </span>graphviz<span class="w"> </span>texlive-binaries<span class="w"> </span>perl
@@ -543,7 +544,7 @@ brew<span class="w"> </span>install<span class="w"> </span>--cask<span class="w"
 <p>From the repository root, create a Python environment and install the Sphinx
 extensions. Use the same Python interpreter to build the bindings and the
 documentation:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python3.14<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 <span class="nb">source</span><span class="w"> </span>.venv/bin/activate
 python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"cmake&gt;=3.24,&lt;4"</span><span class="w"> </span>numpy<span class="w"> </span>-r<span class="w"> </span>docs/requirements.txt
 cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-docs<span class="w"> </span><span class="se">\</span>
@@ -574,16 +575,28 @@ also set <code class="docutils literal notranslate"><span class="pre">DYLD_LIBRA
 <p>Exhale runs Doxygen during the Sphinx build and writes XML for Breathe to
 consume. The generated API pages are written to <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code> and are not
 committed.
-After upstream moves or removes headers, delete the generated <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code>
-directory before rebuilding to avoid retaining obsolete Exhale pages.
-Sphinx checks references strictly. External <code class="docutils literal notranslate"><span class="pre">std</span></code> and ROOT names are excluded
-from missing-reference warnings using full-match patterns; MaCh3 API references
-remain checked.</p>
+After upgrading Doxygen or upstream moves or removes headers, delete the
+generated <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code> directory before rebuilding to avoid retaining obsolete
+Exhale pages.
+Sphinx’s nitpicky mode is disabled, so not every unresolved reference produces
+a warning. References that explicitly request warnings are still checked.
+The internal <code class="docutils literal notranslate"><span class="pre">M3::detail</span></code> namespace is excluded from Doxygen output.</p>
+<p>The <a class="reference internal" href="../../api-groups/index.html"><span class="std std-doc">API topics</span></a> pages use Breathe’s
+<code class="docutils literal notranslate"><span class="pre">doxygengroup</span></code> directive to show the group descriptions from
+<code class="docutils literal notranslate"><span class="pre">Doc/MaCh3Web/Definitions.dox</span></code>. Update those Doxygen comments rather than
+copying the descriptions into the Sphinx pages. The directives render only
+the descriptions to avoid duplicating API declarations. The
+<code class="docutils literal notranslate"><span class="pre">api_navigation</span></code> extension reads group membership from the Doxygen XML and
+generates links to the corresponding Exhale pages below each description.
+The links update automatically when group membership changes. Add a page and
+toctree entry under <code class="docutils literal notranslate"><span class="pre">docs/api-groups/</span></code> for any new group.</p>
 <p>Doxygen records class inheritance and collaboration relationships in the XML.
 Exhale adds Breathe’s graph option to every generated class and struct page,
 and Sphinx renders available diagrams with Graphviz. These diagrams are
 regenerated automatically on every documentation build; no per-class pages
 or diagram files need to be maintained by hand.
+The generated class and struct pages include public, protected, and private
+members, including undocumented members.
 Diagrams use SVG with the same monospace font stack as PyData’s API signatures,
 so labels use the reader’s available fonts rather than a font baked into a PNG.
 The matching Graphviz font stack is configured in <code class="docutils literal notranslate"><span class="pre">docs/conf.py</span></code>.
@@ -596,11 +609,12 @@ Exhale’s collapsible API hierarchies use <code class="docutils literal notrans
 their JavaScript dependency independently of the theme.</p>
 <section id="automatic-c-api-navigation">
 <h2>Automatic C++ API navigation<a class="headerlink" href="#automatic-c-api-navigation" title="Link to this heading">#</a></h2>
-<p>The C++ API landing page starts with <strong>By source directory</strong>, followed by
-Exhale’s hierarchy views.
+<p>The C++ API landing page links to the API topics and the code reference.
+The code reference starts with <strong>By source directory</strong>, followed by Exhale’s
+hierarchy views.
 The left sidebar groups API entities by the directory containing their declaring
 header, including nested source directories. For example, classes declared in
-<code class="docutils literal notranslate"><span class="pre">Fitters/Algorithms/</span></code> appear beneath <strong>C++ API &gt; Fitters &gt; Algorithms</strong>.
+<code class="docutils literal notranslate"><span class="pre">Fitters/Algorithms/</span></code> appear beneath <strong>C++ API &gt; Code reference &gt; Fitters &gt; Algorithms</strong>.
 Each directory has one overview page with section headings for classes, structs,
 unions, enums, functions, variables, type aliases, and macros, rather than
 separate category pages. Individual entries retain their own API pages.
@@ -658,7 +672,7 @@ copy the underlying C++ Doxygen comments.</p>
 <h2>Publishing with GitHub Pages<a class="headerlink" href="#publishing-with-github-pages" title="Link to this heading">#</a></h2>
 <p>The Documentation workflow builds the checked-out MaCh3 revision and its Python
 bindings in the MaCh3 container, then builds Sphinx using the same interpreter.
-It builds Doxygen 1.9.8 because AlmaLinux’s older Doxygen misparses C++17
+It builds Doxygen 1.18.0 because AlmaLinux’s older Doxygen misparses C++17
 attributes in some public headers.
 The container supplies the build environment, not the version of pyMaCh3 to
 document. Every successful build uploads a <code class="docutils literal notranslate"><span class="pre">SphinxHTML</span></code> artifact for review,
@@ -737,7 +751,8 @@ upstream Doxygen site is also linked from the Sphinx sidebar.</p>
 Read the Docs’ server-side search and page-ranking configuration are not used.
 The custom search scorer demotes C++ API pages and Python API entries relative
 to similarly relevant guide pages; API entries remain searchable. Python guide
-text and headings are not demoted.</p>
+text and headings are not demoted. It extends Sphinx’s default scorer, retaining
+Sphinx’s built-in weights for object names, titles, and search terms.</p>
 </section>
 </section>
 </section>
@@ -812,8 +827,8 @@ text and headings are not demoted.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -833,7 +848,7 @@ text and headings are not demoted.</p>
         <div class="footer-item">
 
   <p class="sphinx-version">
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
   </p>
 </div>
       
@@ -846,7 +861,7 @@ text and headings are not demoted.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>

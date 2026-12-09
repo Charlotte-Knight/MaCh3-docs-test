@@ -104,9 +104,9 @@ Functions
 
 - :ref:`exhale_function_StatisticalUtils_8h_1adba5abb16555092305a8b459f94a24c1`
 
-- :ref:`exhale_function_StatisticalUtils_8h_1a13aa52c404712954271d7c7faa728334`
-
 - :ref:`exhale_function_StatisticalUtils_8h_1a24346722df353ed84efd3fcf0b886587`
+
+- :ref:`exhale_function_StatisticalUtils_8h_1a13aa52c404712954271d7c7faa728334`
 
 - :ref:`exhale_function_StatisticalUtils_8h_1a8ba1090ae92f61008a6576c45b4b3b7b`
 

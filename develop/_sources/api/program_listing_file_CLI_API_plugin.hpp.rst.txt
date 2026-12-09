@@ -48,9 +48,9 @@ Program Listing for File plugin.hpp
    }
    
    extern "C" {
-       typedef M3::IPlugin* (*create_plugin_t)();
+       using create_plugin_t = M3::IPlugin* (*)();
    
-       typedef void (*destroy_plugin_t)(M3::IPlugin*);
+       using destroy_plugin_t = void (*)(M3::IPlugin*);
    }
    
    #define MACH3_REGISTER_PLUGIN(PluginClass)                     \

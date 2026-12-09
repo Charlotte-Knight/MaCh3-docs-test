@@ -66,16 +66,9 @@ Includes
 
 
 
-Namespaces
-----------
-
-
-- :ref:`namespace_M3`
-
-
 Classes
 -------
 
 
-- :ref:`exhale_class_classM3_1_1CombineModule`
+- :ref:`exhale_class_classCombineModule`
 

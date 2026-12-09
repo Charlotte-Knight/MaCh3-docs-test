@@ -44,6 +44,7 @@ Functions
    ../../../../function_namespaceM3_1a6d1b944b696e99865fcaf038d828748d.rst
    ../../../../function_namespaceM3_1a116e94960ba2df3ac2ec3ebe499307ae.rst
    ../../../../function_MaCh3Factory_8h_1a648d2793b16eb62b088b8e9611a15ff1.rst
+   ../../../../function_MaCh3Factory_8h_1a58cba917f3e6d0d79ae098cf67e4e461.rst
    ../../../../function_MaCh3Factory_8h_1a67c9a07c72e9d3d441cd3181dafdb905.rst
    ../../../../function_MaCh3Factory_8h_1a790d0802b36a03be651d830ae33ed8e6.rst
 

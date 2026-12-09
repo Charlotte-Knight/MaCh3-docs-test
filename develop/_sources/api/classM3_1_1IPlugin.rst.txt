@@ -24,5 +24,6 @@ Class Documentation
    :project: MaCh3
    :members:
    :protected-members:
+   :private-members:
    :undoc-members:
    :allow-dot-graphs:

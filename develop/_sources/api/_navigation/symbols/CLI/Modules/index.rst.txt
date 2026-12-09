@@ -12,7 +12,7 @@ Classes
 .. toctree::
    :maxdepth: 1
 
-   ../../../../classM3_1_1CombineModule.rst
+   ../../../../classCombineModule.rst
    ../../../../classM3_1_1DiagMCMCModule.rst
    ../../../../classM3_1_1DiagModule.rst
    ../../../../classM3_1_1GetPenaltyTermModule.rst

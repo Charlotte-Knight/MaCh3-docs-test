@@ -125,11 +125,11 @@ Typedefs
 --------
 
 
-- :ref:`exhale_typedef_namespaceM3_1a1f95274549f25fc19fe7db343c8a7a68`
+- :ref:`exhale_typedef_namespaceM3_1a82e12f14045635d95944f579efbce6d4`
 
-- :ref:`exhale_typedef_namespaceM3_1adb59b8ecdc4e1b2d5d4c826a13aa7463`
+- :ref:`exhale_typedef_namespaceM3_1ad67f6b63034ee7196c8491ccf1ed2ae2`
 
-- :ref:`exhale_typedef_namespaceM3_1a08723e82326f079864a8672505dd5741`
+- :ref:`exhale_typedef_namespaceM3_1ae38362bcbe521ed8db7d1bcefd2c8e1a`
 
 
 Variables

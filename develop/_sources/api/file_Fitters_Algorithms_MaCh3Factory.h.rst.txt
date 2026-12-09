@@ -66,6 +66,8 @@ Functions
 
 - :ref:`exhale_function_MaCh3Factory_8h_1a648d2793b16eb62b088b8e9611a15ff1`
 
+- :ref:`exhale_function_MaCh3Factory_8h_1a58cba917f3e6d0d79ae098cf67e4e461`
+
 - :ref:`exhale_function_MaCh3Factory_8h_1a67c9a07c72e9d3d441cd3181dafdb905`
 
 - :ref:`exhale_function_MaCh3Factory_8h_1a790d0802b36a03be651d830ae33ed8e6`

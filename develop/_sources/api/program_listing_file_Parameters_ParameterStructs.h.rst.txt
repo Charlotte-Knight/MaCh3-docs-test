@@ -35,7 +35,10 @@ Program Listing for File ParameterStructs.h
    
    // *******************
    template< typename T, size_t N >
-   std::vector<T> MakeVector( const T (&data)[N] ) {
+   using FixedArray = T[N];
+   
+   template< typename T, size_t N >
+   std::vector<T> MakeVector( const FixedArray<T, N>& data ) {
    // *******************
      return std::vector<T>(data, data+N);
    }
