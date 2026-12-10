@@ -33,7 +33,7 @@
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
-    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=e261dab0" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=db2497a4" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -51,8 +51,8 @@
     <script src="../../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/docs/building-the-documentation';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="../../_static/version-switcher.js?v=294b64cd"></script>
-    <script src="../../_static/diagram-theme.js?v=19a61951"></script>
+    <script src="../../_static/version-switcher.js?v=9267b4d3"></script>
+    <script src="../../_static/diagram-theme.js?v=b233f656"></script>
     <link rel="icon" href="../../_static/mach3logo.png"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
@@ -546,7 +546,7 @@ extensions. Use the same Python interpreter to build the bindings and the
 documentation:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python3.14<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
 <span class="nb">source</span><span class="w"> </span>.venv/bin/activate
-python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"cmake&gt;=3.24,&lt;4"</span><span class="w"> </span>numpy<span class="w"> </span>-r<span class="w"> </span>docs/requirements.txt
+python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="s2">"cmake&gt;=3.24,&lt;4"</span><span class="w"> </span>numpy<span class="w"> </span>-r<span class="w"> </span>Doc/unified_docs/requirements.txt
 cmake<span class="w"> </span>-S<span class="w"> </span>.<span class="w"> </span>-B<span class="w"> </span>build-docs<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-DMaCh3_PYTHON_ENABLED<span class="o">=</span>ON<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>-DPython_EXECUTABLE<span class="o">=</span><span class="s2">"</span><span class="nv">$VIRTUAL_ENV</span><span class="s2">/bin/python"</span><span class="w"> </span><span class="se">\</span>
@@ -558,7 +558,7 @@ cmake<span class="w"> </span>--install<span class="w"> </span>build-docs
 <span class="nb">export</span><span class="w"> </span><span class="nv">LD_LIBRARY_PATH</span><span class="o">=</span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">/build-docs/lib</span><span class="si">${</span><span class="nv">LD_LIBRARY_PATH</span><span class="p">:+:</span><span class="nv">$LD_LIBRARY_PATH</span><span class="si">}</span><span class="s2">"</span>
 <span class="nb">export</span><span class="w"> </span><span class="nv">MACH3_EXECUTABLE</span><span class="o">=</span><span class="s2">"</span><span class="nv">$PWD</span><span class="s2">/build-docs/bin/mach3"</span>
 python<span class="w"> </span>-c<span class="w"> </span><span class="s2">"from pyMaCh3 import manager, samples, splines, fitters, parameters, plotting"</span>
-sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span class="w"> </span>-b<span class="w"> </span>html<span class="w"> </span>docs<span class="w"> </span>docs/_build/html
+sphinx-build<span class="w"> </span>-W<span class="w"> </span>--keep-going<span class="w"> </span>-b<span class="w"> </span>html<span class="w"> </span>-c<span class="w"> </span>Doc/unified_docs<span class="w"> </span>Doc/unified_docs/_src<span class="w"> </span>Doc/unified_docs/_build/html
 </pre></div>
 </div>
 <p>ROOT and the normal MaCh3 build prerequisites must already be installed.
@@ -572,11 +572,11 @@ help subprocesses so the reference consistently documents built-in commands.
 Missing executables, unsuccessful help commands, and runtime errors fail the
 documentation build. On macOS, if the executable cannot locate its libraries,
 also set <code class="docutils literal notranslate"><span class="pre">DYLD_LIBRARY_PATH</span></code> to the build’s <code class="docutils literal notranslate"><span class="pre">lib</span></code> directory.</p>
-<p>Exhale runs Doxygen during the Sphinx build and writes XML for Breathe to
-consume. The generated API pages are written to <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code> and are not
-committed.
+<p>Exhale runs Doxygen during the Sphinx build and writes XML to <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_build/xml/</span></code>
+for Breathe to consume. The generated API pages are written to <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/api/</span></code>
+and are not committed.
 After upgrading Doxygen or upstream moves or removes headers, delete the
-generated <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code> directory before rebuilding to avoid retaining obsolete
+generated <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/api/</span></code> directory before rebuilding to avoid retaining obsolete
 Exhale pages.
 Sphinx’s nitpicky mode is disabled, so not every unresolved reference produces
 a warning. References that explicitly request warnings are still checked.
@@ -589,7 +589,7 @@ the descriptions to avoid duplicating API declarations. The
 <code class="docutils literal notranslate"><span class="pre">api_navigation</span></code> extension reads group membership from the Doxygen XML and
 generates links to the corresponding Exhale pages below each description.
 The links update automatically when group membership changes. Add a page and
-toctree entry under <code class="docutils literal notranslate"><span class="pre">docs/api-groups/</span></code> for any new group.</p>
+toctree entry under <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/api-groups/</span></code> for any new group.</p>
 <p>Doxygen records class inheritance and collaboration relationships in the XML.
 Exhale adds Breathe’s graph option to every generated class and struct page,
 and Sphinx renders available diagrams with Graphviz. These diagrams are
@@ -599,7 +599,7 @@ The generated class and struct pages include public, protected, and private
 members, including undocumented members.
 Diagrams use SVG with the same monospace font stack as PyData’s API signatures,
 so labels use the reader’s available fonts rather than a font baked into a PNG.
-The matching Graphviz font stack is configured in <code class="docutils literal notranslate"><span class="pre">docs/conf.py</span></code>.
+The matching Graphviz font stack is configured in <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/conf.py</span></code>.
 The diagram canvas is transparent. <code class="docutils literal notranslate"><span class="pre">diagram-theme.js</span></code> styles the embedded SVG
 boxes and labels using PyData’s active theme colours, updates them when the
 theme changes, and brightens dark relationship colours while preserving their
@@ -627,10 +627,10 @@ Doxygen file locations and generated page names to create nested toctrees.
 New entities and source directories appear automatically; no class lists need
 maintenance. Existing API pages, cross-reference targets, diagrams, and the
 landing page’s hierarchy views are preserved. Generated navigation lives under
-<code class="docutils literal notranslate"><span class="pre">docs/api/_navigation/</span></code> and is ignored along with the rest of <code class="docutils literal notranslate"><span class="pre">docs/api/</span></code>.</p>
+<code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/api/_navigation/</span></code> and is ignored along with the rest of <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/api/</span></code>.</p>
 <p>The normal <code class="docutils literal notranslate"><span class="pre">sphinx-build</span></code> command runs this step both locally and in CI.
 To run its tests separately:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-B<span class="w"> </span>-m<span class="w"> </span>unittest<span class="w"> </span>discover<span class="w"> </span>-s<span class="w"> </span>docs/_ext<span class="w"> </span>-p<span class="w"> </span><span class="s1">'test_*.py'</span><span class="w"> </span>-v
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-B<span class="w"> </span>-m<span class="w"> </span>unittest<span class="w"> </span>discover<span class="w"> </span>-s<span class="w"> </span>Doc/unified_docs/_ext<span class="w"> </span>-p<span class="w"> </span><span class="s1">'test_*.py'</span><span class="w"> </span>-v
 </pre></div>
 </div>
 </section>
@@ -638,13 +638,13 @@ To run its tests separately:</p>
 <h2>Schema-driven configuration reference<a class="headerlink" href="#schema-driven-configuration-reference" title="Link to this heading">#</a></h2>
 <p>The <a class="reference internal" href="../configuration.html"><span class="std std-doc">configuration reference</span></a> is a proof of concept built
 with the local <code class="docutils literal notranslate"><span class="pre">config_reference</span></code> extension. Its JSON Schema is written in
-YAML at <code class="docutils literal notranslate"><span class="pre">docs/schemas/fitter-config.schema.yaml</span></code>; MyST <code class="docutils literal notranslate"><span class="pre">config-reference</span></code>
+YAML at <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/schemas/fitter-config.schema.yaml</span></code>; MyST <code class="docutils literal notranslate"><span class="pre">config-reference</span></code>
 directives take a schema filename and a top-level property name. They render
 linked setting entries with types, constraints, descriptions, and YAML examples,
 including nested properties, dynamic map keys, and arrays of objects. Edit property
 descriptions, types, and examples in the schema rather than maintaining
 duplicate reference entries. Sphinx rebuilds the reference from that file.</p>
-<p>The sanitized example at <code class="docutils literal notranslate"><span class="pre">docs/examples/FitterConfig.yaml</span></code> is validated with
+<p>The sanitized example at <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/examples/FitterConfig.yaml</span></code> is validated with
 <code class="docutils literal notranslate"><span class="pre">jsonschema</span></code> in the documentation extension tests, including CI. The tests also
 check coverage of example fields and selected invalid configurations. This
 does not add validation to MaCh3 itself or make the provisional schema an
@@ -657,10 +657,10 @@ import the compiled modules and generate individual API pages through
 autodoc. New public members appear when the bindings are rebuilt. Add a
 reStructuredText guide using <code class="docutils literal notranslate"><span class="pre">automodapi</span></code> and a toctree entry when introducing
 a module. The templates in
-<code class="docutils literal notranslate"><span class="pre">docs/_templates/autosummary_core/</span></code> use the Python domain explicitly.
+<code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_templates/autosummary_core/</span></code> use the Python domain explicitly.
 Each module reference also includes an automatically generated class
 inheritance diagram.
-Generated pages in <code class="docutils literal notranslate"><span class="pre">docs/pymach3/generated/</span></code> are not committed; remove that
+Generated pages in <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/pymach3/generated/</span></code> are not committed; remove that
 directory before rebuilding after renaming or removing Python API objects.
 Keep binding docstrings in <code class="docutils literal notranslate"><span class="pre">python/*.h</span></code> up to date; autodoc does not automatically
 copy the underlying C++ Doxygen comments.</p>
@@ -713,7 +713,7 @@ Sphinx versions preserves the page and fragment when the page exists, otherwise
 opens the selected version’s homepage. Search is scoped to the selected version.</p>
 <p>The manifest at the site root, <code class="docutils literal notranslate"><span class="pre">versions.json</span></code>, is shared by all Sphinx versions.
 New releases appear in older Sphinx selectors without rebuilding those releases.
-The legacy entries are maintained in <code class="docutils literal notranslate"><span class="pre">docs/_static/legacy-versions.json</span></code>; update
+The legacy entries are maintained in <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_static/legacy-versions.json</span></code>; update
 this list if additional historical Doxygen archives become available.</p>
 <p>Published HTML and the manifest are persisted in the <code class="docutils literal notranslate"><span class="pre">docs-site</span></code> branch.
 Deployments restore that branch, replace only the version being built, update
@@ -738,7 +738,7 @@ v2.7.0 archive so they also survive replacement of the upstream homepage.</p>
 versions. Set <code class="docutils literal notranslate"><span class="pre">DOCS_VERSION</span></code> and <code class="docutils literal notranslate"><span class="pre">DOCS_VERSIONS_URL</span></code> when building to select a
 different label and a shared manifest URL. Serve HTML over HTTP rather than
 opening <code class="docutils literal notranslate"><span class="pre">file://</span></code> URLs so the browser can fetch the JSON manifest:</p>
-<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>http.server<span class="w"> </span>--directory<span class="w"> </span>docs/_build/html<span class="w"> </span><span class="m">8000</span>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>http.server<span class="w"> </span>--directory<span class="w"> </span>Doc/unified_docs/_build/html<span class="w"> </span><span class="m">8000</span>
 </pre></div>
 </div>
 <p>Deployment is opt-in so forks can review the new site without replacing the

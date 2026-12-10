@@ -33,7 +33,7 @@
     <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
-    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=e261dab0" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=db2497a4" />
   
   <!-- So that users can add custom icons -->
   <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
@@ -51,8 +51,8 @@
     <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/configuration';</script>
     <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
-    <script src="../_static/version-switcher.js?v=294b64cd"></script>
-    <script src="../_static/diagram-theme.js?v=19a61951"></script>
+    <script src="../_static/version-switcher.js?v=9267b4d3"></script>
+    <script src="../_static/diagram-theme.js?v=b233f656"></script>
     <link rel="icon" href="../_static/mach3logo.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -556,8 +556,8 @@ installed:</p>
 <span class="s">import yaml</span>
 <span class="s">from jsonschema import Draft7Validator</span>
 
-<span class="s">schema = yaml.safe_load(Path("docs/schemas/fitter-config.schema.yaml").read_text())</span>
-<span class="s">config = yaml.safe_load(Path("docs/examples/FitterConfig.yaml").read_text())</span>
+<span class="s">schema = yaml.safe_load(Path("Doc/unified_docs/_src/schemas/fitter-config.schema.yaml").read_text())</span>
+<span class="s">config = yaml.safe_load(Path("Doc/unified_docs/_src/examples/FitterConfig.yaml").read_text())</span>
 <span class="s">Draft7Validator.check_schema(schema)</span>
 <span class="s">Draft7Validator(schema).validate(config)</span>
 <span class="s">print("Configuration matches the demonstration schema")</span>
