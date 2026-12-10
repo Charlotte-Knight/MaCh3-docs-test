@@ -1,0 +1,8 @@
+unified_docs
+============
+
+.. toctree::
+   :maxdepth: 1
+
+   _src/index.rst
+   ../../../../dir_Doc_unified_docs.rst

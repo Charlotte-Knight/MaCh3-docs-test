@@ -1,0 +1,21 @@
+.. _dir_Doc_unified_docs__src:
+
+
+Directory _src
+==============
+
+
+|exhale_lsh| :ref:`Parent directory <dir_Doc_unified_docs>` (``Doc/unified_docs``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+*Directory path:* ``Doc/unified_docs/_src``
+
+
+Files
+-----
+
+- :ref:`file_Doc_unified_docs__src_Definitions.dox`
+
+

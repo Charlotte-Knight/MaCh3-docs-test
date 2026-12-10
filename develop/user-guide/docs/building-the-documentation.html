@@ -583,8 +583,10 @@ a warning. References that explicitly request warnings are still checked.
 The internal <code class="docutils literal notranslate"><span class="pre">M3::detail</span></code> namespace is excluded from Doxygen output.</p>
 <p>The <a class="reference internal" href="../../api-groups/index.html"><span class="std std-doc">API topics</span></a> pages use Breathe’s
 <code class="docutils literal notranslate"><span class="pre">doxygengroup</span></code> directive to show the group descriptions from
-<code class="docutils literal notranslate"><span class="pre">Doc/MaCh3Web/Definitions.dox</span></code>. Update those Doxygen comments rather than
-copying the descriptions into the Sphinx pages. The directives render only
+<code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_src/Definitions.dox</span></code>. Update those Doxygen comments rather than
+copying the descriptions into the Sphinx pages. The legacy Doxygen site uses
+its own copy at <code class="docutils literal notranslate"><span class="pre">Doc/MaCh3Web/Definitions.dox</span></code>; keep their group descriptions
+in sync when updating them. The directives render only
 the descriptions to avoid duplicating API declarations. The
 <code class="docutils literal notranslate"><span class="pre">api_navigation</span></code> extension reads group membership from the Doxygen XML and
 generates links to the corresponding Exhale pages below each description.
@@ -696,9 +698,6 @@ migration are not rebuilt with today’s guides. To retry a release that include
 this versioned workflow, run the Documentation workflow manually with that tag
 selected. If the <code class="docutils literal notranslate"><span class="pre">github-pages</span></code>
 environment restricts deployment branches, allow <code class="docutils literal notranslate"><span class="pre">develop</span></code> and release tags.
-The demonstration tag <code class="docutils literal notranslate"><span class="pre">docs-test</span></code> is also supported: pushing it builds a snapshot
-under <code class="docutils literal notranslate"><span class="pre">docs-test/</span></code> and adds it to the version selector. Allow this tag in the
-<code class="docutils literal notranslate"><span class="pre">github-pages</span></code> environment too if deployment tags are restricted.
 No personal access token is required. The deployment job reports the published
 URL. For a project repository, the site is normally hosted at
 <code class="docutils literal notranslate"><span class="pre">https://&lt;owner&gt;.github.io/&lt;repository&gt;/</span></code>.</p>
@@ -708,9 +707,7 @@ URL. For a project repository, the site is normally hosted at
 <code class="docutils literal notranslate"><span class="pre">v2.8.0/</span></code>. The site root redirects to the highest published stable Sphinx release,
 or to development documentation until a stable release is available. Prereleases
 appear in the selector but do not replace a stable release as the default.
-The <code class="docutils literal notranslate"><span class="pre">docs-test</span></code> snapshot likewise does not replace a stable release or <code class="docutils literal notranslate"><span class="pre">develop</span></code>
-as the default.</p>
-<p>The version selector combines Sphinx releases with entries from the legacy
+The version selector combines Sphinx releases with entries from the legacy
 Doxygen site’s selector. The <strong>develop (Doxygen)</strong> entry points to a fresh
 Doxygen build, updated with each successful <code class="docutils literal notranslate"><span class="pre">develop</span></code> deployment and the weekly
 build. Each new release also has a separately selectable Doxygen build; older

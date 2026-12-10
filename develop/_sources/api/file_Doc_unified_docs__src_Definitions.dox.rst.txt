@@ -1,10 +1,10 @@
 
-.. _file_Doc_MaCh3Web_Definitions.dox:
+.. _file_Doc_unified_docs__src_Definitions.dox:
 
 File Definitions.dox
 ====================
 
-|exhale_lsh| :ref:`Parent directory <dir_Doc_MaCh3Web>` (``Doc/MaCh3Web``)
+|exhale_lsh| :ref:`Parent directory <dir_Doc_unified_docs__src>` (``Doc/unified_docs/_src``)
 
 .. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
 
@@ -18,14 +18,14 @@ Stores definitions used throughout MaCh3 doxygen.
    :local:
    :backlinks: none
 
-Definition (``Doc/MaCh3Web/Definitions.dox``)
----------------------------------------------
+Definition (``Doc/unified_docs/_src/Definitions.dox``)
+------------------------------------------------------
 
 
 .. toctree::
    :maxdepth: 1
 
-   program_listing_file_Doc_MaCh3Web_Definitions.dox.rst
+   program_listing_file_Doc_unified_docs__src_Definitions.dox.rst
 
 
 
