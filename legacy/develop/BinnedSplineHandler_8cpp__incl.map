@@ -1,0 +1,52 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/Splines/BinnedSplineHandler.cpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/Splines/BinnedSplineHandler.cpp">
+<area shape="rect" id="node1" title=" " alt="" coords="686,5,859,61"/>
+<area shape="rect" id="node2" href="$BinnedSplineHandler_8h.html" title=" " alt="" coords="541,109,695,136"/>
+<area shape="rect" id="node30" title=" " alt="" coords="5,259,68,285"/>
+<area shape="rect" id="node48" title=" " alt="" coords="720,109,825,136"/>
+<area shape="rect" id="node49" title=" " alt="" coords="850,109,927,136"/>
+<area shape="rect" id="node50" title=" " alt="" coords="952,109,1017,136"/>
+<area shape="rect" id="node3" href="$SplineBase_8h.html" title=" " alt="" coords="545,184,691,211"/>
+<area shape="rect" id="node37" href="$MaCh3Modes_8h.html" title=" " alt="" coords="1499,341,1667,367"/>
+<area shape="rect" id="node4" title=" " alt="" coords="1257,512,1317,539"/>
+<area shape="rect" id="node5" title=" " alt="" coords="118,811,185,837"/>
+<area shape="rect" id="node6" href="$SplineStructs_8h.html" title="Contains structures and helper functions for handling spline representations of systematic parameters..." alt="" coords="887,259,1045,285"/>
+<area shape="rect" id="node25" title=" " alt="" coords="289,587,352,613"/>
+<area shape="rect" id="node28" href="$SplineCommon_8h.html" title="Contains definitions for spline coefficients and structure used in both CPU and GPU code." alt="" coords="195,259,364,285"/>
+<area shape="rect" id="node29" title=" " alt="" coords="388,259,453,285"/>
+<area shape="rect" id="node31" title=" " alt="" coords="478,259,553,285"/>
+<area shape="rect" id="node32" title=" " alt="" coords="577,259,659,285"/>
+<area shape="rect" id="node33" title=" " alt="" coords="1341,512,1444,539"/>
+<area shape="rect" id="node34" title=" " alt="" coords="684,259,768,285"/>
+<area shape="rect" id="node35" title=" " alt="" coords="792,259,863,285"/>
+<area shape="rect" id="node36" title=" " alt="" coords="1166,512,1233,539"/>
+<area shape="rect" id="node7" href="$ParameterHandlerGeneric_8h.html" title=" " alt="" coords="527,333,725,375"/>
+<area shape="rect" id="node21" title=" " alt="" coords="222,811,281,837"/>
+<area shape="rect" id="node22" href="$ParameterStructs_8h.html" title="Definitions of generic parameter structs and utility templates for MaCh3." alt="" coords="681,512,888,539"/>
+<area shape="rect" id="node8" href="$ParameterHandlerBase_8h.html" title=" " alt="" coords="245,423,444,464"/>
+<area shape="rect" id="node9" href="$SampleStructs_8h.html" title=" " alt="" coords="539,430,713,457"/>
+<area shape="rect" id="node10" title=" " alt="" coords="1015,587,1055,613"/>
+<area shape="rect" id="node11" title=" " alt="" coords="428,587,467,613"/>
+<area shape="rect" id="node12" title=" " alt="" coords="491,587,601,613"/>
+<area shape="rect" id="node13" href="$MaCh3Exception_8h.html" title="Defines the custom exception class used throughout MaCh3." alt="" coords="1309,587,1495,613"/>
+<area shape="rect" id="node17" href="$MaCh3Logger_8h.html" title="MaCh3 Logging utilities built on top of SPDLOG." alt="" coords="1179,661,1347,688"/>
+<area shape="rect" id="node18" href="$Core_8h.html" title="KS: Core MaCh3 definitions and compile&#45;time configuration utilities." alt="" coords="966,736,1081,763"/>
+<area shape="rect" id="node23" title=" " alt="" coords="626,587,703,613"/>
+<area shape="rect" id="node24" title=" " alt="" coords="1080,587,1175,613"/>
+<area shape="rect" id="node26" title=" " alt="" coords="727,587,783,613"/>
+<area shape="rect" id="node27" title=" " alt="" coords="807,587,890,613"/>
+<area shape="rect" id="node14" title=" " alt="" coords="1453,811,1525,837"/>
+<area shape="rect" id="node15" title=" " alt="" coords="1643,736,1697,763"/>
+<area shape="rect" id="node16" title=" " alt="" coords="1372,661,1451,688"/>
+<area shape="rect" id="node19" title=" " alt="" coords="2445,811,2511,837"/>
+<area shape="rect" id="node20" title=" " alt="" coords="837,811,895,837"/>
+<area shape="rect" id="node38" title=" " alt="" coords="1827,430,1873,457"/>
+<area shape="rect" id="node39" href="$YamlHelper_8h.html" title="Utility functions for handling YAML nodes." alt="" coords="2029,512,2183,539"/>
+<area shape="rect" id="node45" href="$Monitor_8h.html" title="System and monitoring utilities for printing system information and status updates." alt="" coords="1621,430,1751,457"/>
+<area shape="rect" id="node40" title=" " alt="" coords="2012,587,2083,613"/>
+<area shape="rect" id="node41" title=" " alt="" coords="2159,587,2213,613"/>
+<area shape="rect" id="node42" title=" " alt="" coords="1809,587,1886,613"/>
+<area shape="rect" id="node43" title=" " alt="" coords="2238,587,2299,613"/>
+<area shape="rect" id="node44" title=" " alt="" coords="2324,587,2440,613"/>
+<area shape="rect" id="node46" title=" " alt="" coords="1922,512,2005,539"/>
+<area shape="rect" id="node47" title=" " alt="" coords="1671,512,1746,539"/>
+</map>

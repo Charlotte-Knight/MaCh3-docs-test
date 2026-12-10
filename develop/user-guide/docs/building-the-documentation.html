@@ -684,12 +684,12 @@ including on pull requests.</p>
 <p>To enable deployment for a repository:</p>
 <ol class="arabic simple">
 <li><p>In <strong>Settings &gt; Pages</strong>, choose <strong>GitHub Actions</strong> as the build source.</p></li>
-<li><p>In <strong>Settings &gt; Secrets and variables &gt; Actions &gt; Variables</strong>, create the
-repository variable <code class="docutils literal notranslate"><span class="pre">DOCS_PAGES_ENABLED</span></code> with the value <code class="docutils literal notranslate"><span class="pre">true</span></code>.</p></li>
 <li><p>Push to <code class="docutils literal notranslate"><span class="pre">develop</span></code> or run the Documentation workflow manually on <code class="docutils literal notranslate"><span class="pre">develop</span></code>.</p></li>
 </ol>
 <p>Successful non-PR builds of <code class="docutils literal notranslate"><span class="pre">develop</span></code> and release tags matching <code class="docutils literal notranslate"><span class="pre">v*</span></code> deploy,
-using the <code class="docutils literal notranslate"><span class="pre">github-pages</span></code> environment. Tags must have the form <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH</span></code>
+using the <code class="docutils literal notranslate"><span class="pre">github-pages</span></code> environment; deployments are automatic, including after
+the workflow is merged into <code class="docutils literal notranslate"><span class="pre">develop</span></code>. A weekly scheduled build also refreshes
+the development documentation. Tags must have the form <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH</span></code>
 or <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH-PRERELEASE</span></code>, following the existing release convention.
 Each tag builds its own C++ source and Python bindings; tags predating the Sphinx
 migration are not rebuilt with today’s guides. To retry a release that includes
@@ -710,15 +710,20 @@ or to development documentation until a stable release is available. Prereleases
 appear in the selector but do not replace a stable release as the default.
 The <code class="docutils literal notranslate"><span class="pre">docs-test</span></code> snapshot likewise does not replace a stable release or <code class="docutils literal notranslate"><span class="pre">develop</span></code>
 as the default.</p>
-<p>The version selector combines Sphinx releases with all entries from the legacy
-Doxygen site’s selector. Legacy entries always open the Doxygen homepage for
-that version; their URLs do not match Sphinx page paths. Switching between
+<p>The version selector combines Sphinx releases with entries from the legacy
+Doxygen site’s selector. The <strong>develop (Doxygen)</strong> entry points to a fresh
+Doxygen build, updated with each successful <code class="docutils literal notranslate"><span class="pre">develop</span></code> deployment and the weekly
+build. Each new release also has a separately selectable Doxygen build; older
+entries refer to historical archives. Doxygen entries open
+their homepage because their URLs do not match Sphinx page paths. Switching between
 Sphinx versions preserves the page and fragment when the page exists, otherwise
 opens the selected version’s homepage. Search is scoped to the selected version.</p>
 <p>The manifest at the site root, <code class="docutils literal notranslate"><span class="pre">versions.json</span></code>, is shared by all Sphinx versions.
 New releases appear in older Sphinx selectors without rebuilding those releases.
-The legacy entries are maintained in <code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_static/legacy-versions.json</span></code>; update
-this list if additional historical Doxygen archives become available.</p>
+The historical entries are maintained in
+<code class="docutils literal notranslate"><span class="pre">Doc/unified_docs/_static/legacy-versions.json</span></code>; update this list if additional
+historical Doxygen archives become available. New Doxygen releases are added
+automatically.</p>
 <p>Published HTML and the manifest are persisted in the <code class="docutils literal notranslate"><span class="pre">docs-site</span></code> branch.
 Deployments restore that branch, replace only the version being built, update
 the manifest and root redirect, and deploy the complete tree. Do not delete this
@@ -732,12 +737,12 @@ Tag snapshots are not skipped by this check.
 The deployment queue retains pending releases rather than replacing them with
 newer runs.</p>
 <p>For the first deployment in the upstream <code class="docutils literal notranslate"><span class="pre">mach3-software/MaCh3</span></code> repository, CI
-also preserves the existing Doxygen root under <code class="docutils literal notranslate"><span class="pre">legacy/develop/</span></code> and its
-<code class="docutils literal notranslate"><span class="pre">.Archive/</span></code> directories at their original paths. This keeps historical URLs
-working when Sphinx replaces the upstream homepage. Forks link directly to the
-upstream legacy site instead of duplicating its archives.
-The separate Doxygen navigation link and plotting-guide link use the existing
-v2.7.0 archive so they also survive replacement of the upstream homepage.</p>
+preserves the existing <code class="docutils literal notranslate"><span class="pre">.Archive/</span></code> directories at their original paths.
+Forks link to the upstream historical archives instead of duplicating them.
+Each repository publishes its own current Doxygen site under <code class="docutils literal notranslate"><span class="pre">legacy/develop/</span></code>
+and tagged Doxygen releases under <code class="docutils literal notranslate"><span class="pre">legacy/&lt;tag&gt;/</span></code>.
+The separate Doxygen navigation link uses the existing v2.7.0 archive so it
+also survives replacement of the upstream homepage.</p>
 <p>For local builds, the selector shows the current development build and legacy
 versions. Set <code class="docutils literal notranslate"><span class="pre">DOCS_VERSION</span></code> and <code class="docutils literal notranslate"><span class="pre">DOCS_VERSIONS_URL</span></code> when building to select a
 different label and a shared manifest URL. Serve HTML over HTTP rather than
@@ -745,12 +750,11 @@ opening <code class="docutils literal notranslate"><span class="pre">file://</sp
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>python<span class="w"> </span>-m<span class="w"> </span>http.server<span class="w"> </span>--directory<span class="w"> </span>Doc/unified_docs/_build/html<span class="w"> </span><span class="m">8000</span>
 </pre></div>
 </div>
-<p>Deployment is opt-in so forks can review the new site without replacing the
-upstream Doxygen site. The original Doxygen build remains available. When
-<code class="docutils literal notranslate"><span class="pre">DOCS_PAGES_ENABLED=true</span></code>, its old publishing job is skipped to avoid competing
-deployments, and TagDoxygen no longer archives stale <code class="docutils literal notranslate"><span class="pre">gh-pages</span></code> content for new
-tags; the original documentation build jobs remain available. The existing
-upstream Doxygen site is also linked from the Sphinx sidebar.</p>
+<p>The original Doxygen build remains available; it no longer publishes separately,
+so the workflows do not compete. The Documentation workflow builds both Sphinx
+and Doxygen for release tags and publishes them together. TagDoxygen can still
+be run manually to produce an artifact without publishing. The existing upstream
+Doxygen archive is also linked from the Sphinx sidebar.</p>
 <p>GitHub Pages serves the static site, including Sphinx’s browser-side search.
 Read the Docs’ server-side search and page-ranking configuration are not used.
 The custom search scorer demotes C++ API pages and Python API entries relative

@@ -1,0 +1,8 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/Modules/LLHMapModule.hpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/Modules/LLHMapModule.hpp">
+<area shape="rect" id="node1" title="Module for processing LLHMap outputs." alt="" coords="287,5,481,61"/>
+<area shape="rect" id="node2" href="$DiagModule_8hpp.html" title=" " alt="" coords="89,109,263,165"/>
+<area shape="rect" id="node5" href="$LLHMapModule_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="287,109,481,165"/>
+<area shape="rect" id="node6" href="$PlotLLHMap_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="506,109,702,165"/>
+<area shape="rect" id="node3" href="$mach3_8cpp.html" title="Main entry point for the MaCh3 command&#45;line interface." alt="" coords="5,213,160,269"/>
+<area shape="rect" id="node4" href="$DiagModule_8cpp.html" title=" " alt="" coords="184,213,357,269"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/Modules/CombineModule.hpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/Modules/CombineModule.hpp">
+<area shape="rect" id="node1" title="Allows you to combine multiple chains or ROOT files into a single output." alt="" coords="185,5,383,61"/>
+<area shape="rect" id="node2" href="$mach3_8cpp.html" title="Main entry point for the MaCh3 command&#45;line interface." alt="" coords="5,109,160,165"/>
+<area shape="rect" id="node3" href="$CombineModule_8cpp.html" title="Implementation of the CombineModule class." alt="" coords="185,109,383,165"/>
+<area shape="rect" id="node4" href="$CombineMaCh3Chains_8cpp.html" title="Combine chains files produced by MCMC, enforcing the condition that all the files to combine were mad..." alt="" coords="408,109,667,165"/>
+</map>

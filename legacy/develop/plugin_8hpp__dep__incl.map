@@ -1,0 +1,42 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/API/plugin.hpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/API/plugin.hpp">
+<area shape="rect" id="node1" title="Plugin interface and registration macros for MaCh3." alt="" coords="2227,5,2381,61"/>
+<area shape="rect" id="node2" href="$DynamicPlugin_8hpp.html" title="Wrapper class for dynamically loaded plugins." alt="" coords="320,109,475,165"/>
+<area shape="rect" id="node3" href="$MaCh3Program_8hpp.html" title="Core program class for the MaCh3 command&#45;line interface." alt="" coords="5,221,160,277"/>
+<area shape="rect" id="node6" href="$CombineModule_8hpp.html" title="Allows you to combine multiple chains or ROOT files into a single output." alt="" coords="1595,109,1794,165"/>
+<area shape="rect" id="node9" href="$ConfigModule_8hpp.html" title="MaCh3 installation and build configuration subcommand." alt="" coords="2939,109,3123,165"/>
+<area shape="rect" id="node11" href="$DiagMCMCModule_8hpp.html" title="Module for MCMC diagnostic analysis." alt="" coords="579,109,794,165"/>
+<area shape="rect" id="node13" href="$DiagModule_8hpp.html" title=" " alt="" coords="640,221,813,277"/>
+<area shape="rect" id="node16" href="$GetPenaltyTermModule_8hpp.html" title="Module for extracting penalty terms from systematic chains." alt="" coords="2355,109,2594,165"/>
+<area shape="rect" id="node19" href="$LLHMapModule_8hpp.html" title="Module for processing LLHMap outputs." alt="" coords="1020,109,1215,165"/>
+<area shape="rect" id="node22" href="$ProcessMCMCModule_8hpp.html" title="Module for processing MCMC chains and producing diagnostic plots." alt="" coords="1990,109,2226,165"/>
+<area shape="rect" id="node25" href="$ReweightModule_8hpp.html" title="Module for MCMC reweighting analysis." alt="" coords="3198,109,3397,165"/>
+<area shape="rect" id="node28" href="$RHatModule_8hpp.html" title="Module for computing the R&#45;hat diagnostic for MCMC chains." alt="" coords="3766,109,3943,165"/>
+<area shape="rect" id="node32" href="$SmearModule_8hpp.html" title="Allows you to smear contour. For example after performing sets of study one finds out that used sets ..." alt="" coords="4375,109,4559,165"/>
+<area shape="rect" id="node35" href="$UmbrellaModule_8hpp.html" title=" " alt="" coords="4869,221,5067,277"/>
+<area shape="rect" id="node38" href="$UmbrellaPlotModule_8hpp.html" title="Module for Umbrella sampling plot analysis." alt="" coords="4975,109,5196,165"/>
+<area shape="rect" id="node4" href="$mach3_8cpp.html" title="Main entry point for the MaCh3 command&#45;line interface." alt="" coords="2700,339,2855,395"/>
+<area shape="rect" id="node5" href="$MaCh3Program_8cpp.html" title="Implementation of the MaCh3Program class." alt="" coords="5,339,160,395"/>
+<area shape="rect" id="node7" href="$CombineModule_8cpp.html" title="Implementation of the CombineModule class." alt="" coords="1277,221,1475,277"/>
+<area shape="rect" id="node8" href="$CombineMaCh3Chains_8cpp.html" title="Combine chains files produced by MCMC, enforcing the condition that all the files to combine were mad..." alt="" coords="1500,221,1759,277"/>
+<area shape="rect" id="node10" href="$ConfigModule_8cpp.html" title="Reports MaCh3 installation and build configuration." alt="" coords="2939,221,3123,277"/>
+<area shape="rect" id="node12" href="$DiagMCMCModule_8cpp.html" title="Implementation of the DiagMCMCModule class." alt="" coords="185,221,399,277"/>
+<area shape="rect" id="node15" href="$DiagMCMC_8cpp.html" title=" " alt="" coords="424,221,616,277"/>
+<area shape="rect" id="node14" href="$DiagModule_8cpp.html" title=" " alt="" coords="640,339,813,395"/>
+<area shape="rect" id="node17" href="$GetPenaltyTermModule_8cpp.html" title=" " alt="" coords="2434,221,2673,277"/>
+<area shape="rect" id="node18" href="$GetPenaltyTerm_8cpp.html" title=" " alt="" coords="2697,221,2914,277"/>
+<area shape="rect" id="node20" href="$LLHMapModule_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="837,221,1032,277"/>
+<area shape="rect" id="node21" href="$PlotLLHMap_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="1057,221,1253,277"/>
+<area shape="rect" id="node23" href="$ProcessMCMCModule_8cpp.html" title="Implementation of the ProcessMCMCModule class." alt="" coords="1885,221,2121,277"/>
+<area shape="rect" id="node24" href="$ProcessMCMC_8cpp.html" title=" " alt="" coords="2145,221,2359,277"/>
+<area shape="rect" id="node26" href="$ReweightModule_8cpp.html" title=" " alt="" coords="3249,221,3447,277"/>
+<area shape="rect" id="node27" href="$ReweightMCMC_8cpp.html" title=" " alt="" coords="3472,221,3691,277"/>
+<area shape="rect" id="node29" href="$RHatModule_8cpp.html" title="This executable calculates the &#160;estimator for Markov Chain Monte Carlo (MCMC) convergence." alt="" coords="3766,221,3943,277"/>
+<area shape="rect" id="node30" href="$RHat_8cpp.html" title=" " alt="" coords="3968,221,4123,277"/>
+<area shape="rect" id="node31" href="$RHat__HighMem_8cpp.html" title=" " alt="" coords="4147,221,4365,277"/>
+<area shape="rect" id="node33" href="$SmearModule_8cpp.html" title="Allows you to smear contour. For example after performing sets of study one finds out that used sets ..." alt="" coords="4440,221,4624,277"/>
+<area shape="rect" id="node34" href="$SmearChain_8cpp.html" title=" " alt="" coords="4649,221,4845,277"/>
+<area shape="rect" id="node36" href="$UmbrellaModule_8cpp.html" title=" " alt="" coords="4982,339,5181,395"/>
+<area shape="rect" id="node37" href="$UmbrellaSolver_8cpp.html" title=" " alt="" coords="4752,332,4957,403"/>
+<area shape="rect" id="node39" href="$UmbrellaPlotModule_8cpp.html" title=" " alt="" coords="5092,221,5313,277"/>
+<area shape="rect" id="node40" href="$UmbrellaPlotting_8cpp.html" title=" " alt="" coords="5337,213,5543,284"/>
+</map>

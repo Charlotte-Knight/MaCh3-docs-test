@@ -1,0 +1,52 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/mach3.cpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/mach3.cpp">
+<area shape="rect" id="node1" title="Main entry point for the MaCh3 command&#45;line interface." alt="" coords="2884,5,3039,61"/>
+<area shape="rect" id="node2" href="$ProcessMCMCModule_8hpp.html" title="Module for processing MCMC chains and producing diagnostic plots." alt="" coords="1814,109,2071,136"/>
+<area shape="rect" id="node20" href="$DiagModule_8hpp.html" title=" " alt="" coords="3673,109,3868,136"/>
+<area shape="rect" id="node24" href="$GetPenaltyTermModule_8hpp.html" title="Module for extracting penalty terms from systematic chains." alt="" coords="3894,184,4087,225"/>
+<area shape="rect" id="node25" href="$RHatModule_8hpp.html" title="Module for computing the R&#45;hat diagnostic for MCMC chains." alt="" coords="2749,109,2947,136"/>
+<area shape="rect" id="node26" href="$SmearModule_8hpp.html" title="Allows you to smear contour. For example after performing sets of study one finds out that used sets ..." alt="" coords="2972,109,3177,136"/>
+<area shape="rect" id="node27" href="$ReweightModule_8hpp.html" title="Module for MCMC reweighting analysis." alt="" coords="1165,109,1385,136"/>
+<area shape="rect" id="node34" href="$CombineModule_8hpp.html" title="Allows you to combine multiple chains or ROOT files into a single output." alt="" coords="499,191,717,218"/>
+<area shape="rect" id="node40" href="$ConfigModule_8hpp.html" title="MaCh3 installation and build configuration subcommand." alt="" coords="3201,109,3407,136"/>
+<area shape="rect" id="node41" title=" " alt="" coords="3431,109,3649,136"/>
+<area shape="rect" id="node42" href="$UmbrellaModule_8hpp.html" title=" " alt="" coords="2096,109,2315,136"/>
+<area shape="rect" id="node47" href="$MaCh3Program_8hpp.html" title="Core program class for the MaCh3 command&#45;line interface." alt="" coords="2561,109,2724,136"/>
+<area shape="rect" id="node50" title=" " alt="" coords="3943,109,4081,136"/>
+<area shape="rect" id="node3" href="$MCMCProcessor_8h.html" title=" " alt="" coords="1205,184,1344,225"/>
+<area shape="rect" id="node18" href="$plugin_8hpp.html" title="Plugin interface and registration macros for MaCh3." alt="" coords="3087,281,3217,307"/>
+<area shape="rect" id="node4" title=" " alt="" coords="1375,281,1446,307"/>
+<area shape="rect" id="node5" title=" " alt="" coords="1470,281,1527,307"/>
+<area shape="rect" id="node6" href="$StatisticalUtils_8h.html" title="Utility functions for statistical interpretations in MaCh3." alt="" coords="1222,273,1351,315"/>
+<area shape="rect" id="node12" title=" " alt="" coords="381,512,443,539"/>
+<area shape="rect" id="node13" title=" " alt="" coords="925,363,1075,389"/>
+<area shape="rect" id="node14" title=" " alt="" coords="1183,363,1260,389"/>
+<area shape="rect" id="node15" title=" " alt="" coords="847,281,913,307"/>
+<area shape="rect" id="node16" title=" " alt="" coords="938,281,1001,307"/>
+<area shape="rect" id="node17" title=" " alt="" coords="1025,281,1095,307"/>
+<area shape="rect" id="node7" title=" " alt="" coords="1654,363,1711,389"/>
+<area shape="rect" id="node8" title=" " alt="" coords="1100,363,1159,389"/>
+<area shape="rect" id="node9" href="$Manager_8h.html" title=" " alt="" coords="1285,363,1422,389"/>
+<area shape="rect" id="node10" href="$SampleStructs_8h.html" title=" " alt="" coords="999,437,1174,464"/>
+<area shape="rect" id="node11" title=" " alt="" coords="1879,512,1919,539"/>
+<area shape="rect" id="node19" title=" " alt="" coords="2781,363,2851,389"/>
+<area shape="rect" id="node21" href="$DiagMCMCModule_8hpp.html" title="Module for MCMC diagnostic analysis." alt="" coords="3393,191,3629,218"/>
+<area shape="rect" id="node22" href="$LLHMapModule_8hpp.html" title="Module for processing LLHMap outputs." alt="" coords="3653,191,3869,218"/>
+<area shape="rect" id="node23" title=" " alt="" coords="3818,281,3934,307"/>
+<area shape="rect" id="node28" title=" " alt="" coords="1571,191,1645,218"/>
+<area shape="rect" id="node29" title=" " alt="" coords="987,191,1080,218"/>
+<area shape="rect" id="node30" title=" " alt="" coords="1105,191,1181,218"/>
+<area shape="rect" id="node31" title=" " alt="" coords="2358,281,2413,307"/>
+<area shape="rect" id="node32" title=" " alt="" coords="795,191,861,218"/>
+<area shape="rect" id="node33" title=" " alt="" coords="2275,191,2322,218"/>
+<area shape="rect" id="node35" title=" " alt="" coords="501,281,569,307"/>
+<area shape="rect" id="node36" title=" " alt="" coords="43,281,104,307"/>
+<area shape="rect" id="node37" title=" " alt="" coords="128,281,205,307"/>
+<area shape="rect" id="node38" title=" " alt="" coords="229,281,299,307"/>
+<area shape="rect" id="node39" title=" " alt="" coords="374,281,477,307"/>
+<area shape="rect" id="node43" href="$UmbrellaPlotModule_8hpp.html" title="Module for Umbrella sampling plot analysis." alt="" coords="2449,184,2623,225"/>
+<area shape="rect" id="node44" href="$MulticanonicalMCMCHandler_8h.html" title=" " alt="" coords="1721,184,1927,225"/>
+<area shape="rect" id="node45" title=" " alt="" coords="2003,191,2088,218"/>
+<area shape="rect" id="node46" title=" " alt="" coords="2112,191,2251,218"/>
+<area shape="rect" id="node48" title=" " alt="" coords="3035,191,3115,218"/>
+<area shape="rect" id="node49" href="$DynamicPlugin_8hpp.html" title="Wrapper class for dynamically loaded plugins." alt="" coords="2800,191,2960,218"/>
+</map>

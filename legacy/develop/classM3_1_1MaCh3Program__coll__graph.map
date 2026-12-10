@@ -1,0 +1,10 @@
+<map id="M3::MaCh3Program" name="M3::MaCh3Program">
+<area shape="rect" id="node1" title="Main program class that manages modules, plugins, and command&#45;line parsing." alt="" coords="872,111,1011,137"/>
+<area shape="rect" id="node2" href="$classM3_1_1MaCh3ArgumentParser.html" title="Extended ArgumentParser with MaCh3&#45;specific functionality." alt="" coords="493,27,679,53"/>
+<area shape="rect" id="node3" title=" " alt="" coords="181,5,299,32"/>
+<area shape="rect" id="node4" title=" " alt="" coords="200,56,280,83"/>
+<area shape="rect" id="node5" title=" " alt="" coords="5,49,132,90"/>
+<area shape="rect" id="node6" title=" " alt="" coords="512,77,660,104"/>
+<area shape="rect" id="node7" title=" " alt="" coords="503,128,669,184"/>
+<area shape="rect" id="node8" title=" " alt="" coords="503,209,669,279"/>
+</map>

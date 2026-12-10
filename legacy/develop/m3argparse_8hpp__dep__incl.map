@@ -1,0 +1,43 @@
+<map id="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/API/m3argparse.hpp" name="/__w/MaCh3&#45;docs&#45;test/MaCh3&#45;docs&#45;test/CLI/API/m3argparse.hpp">
+<area shape="rect" id="node1" title="MaCh3 wrapper for argparse library with additional functionality." alt="" coords="2227,5,2381,61"/>
+<area shape="rect" id="node2" href="$plugin_8hpp.html" title="Plugin interface and registration macros for MaCh3." alt="" coords="2227,109,2381,165"/>
+<area shape="rect" id="node3" href="$DynamicPlugin_8hpp.html" title="Wrapper class for dynamically loaded plugins." alt="" coords="320,213,475,269"/>
+<area shape="rect" id="node4" href="$MaCh3Program_8hpp.html" title="Core program class for the MaCh3 command&#45;line interface." alt="" coords="5,325,160,381"/>
+<area shape="rect" id="node7" href="$CombineModule_8hpp.html" title="Allows you to combine multiple chains or ROOT files into a single output." alt="" coords="1595,213,1794,269"/>
+<area shape="rect" id="node10" href="$ConfigModule_8hpp.html" title="MaCh3 installation and build configuration subcommand." alt="" coords="2939,213,3123,269"/>
+<area shape="rect" id="node12" href="$DiagMCMCModule_8hpp.html" title="Module for MCMC diagnostic analysis." alt="" coords="579,213,794,269"/>
+<area shape="rect" id="node14" href="$DiagModule_8hpp.html" title=" " alt="" coords="640,325,813,381"/>
+<area shape="rect" id="node17" href="$GetPenaltyTermModule_8hpp.html" title="Module for extracting penalty terms from systematic chains." alt="" coords="2355,213,2594,269"/>
+<area shape="rect" id="node20" href="$LLHMapModule_8hpp.html" title="Module for processing LLHMap outputs." alt="" coords="1020,213,1215,269"/>
+<area shape="rect" id="node23" href="$ProcessMCMCModule_8hpp.html" title="Module for processing MCMC chains and producing diagnostic plots." alt="" coords="1990,213,2226,269"/>
+<area shape="rect" id="node26" href="$ReweightModule_8hpp.html" title="Module for MCMC reweighting analysis." alt="" coords="3198,213,3397,269"/>
+<area shape="rect" id="node29" href="$RHatModule_8hpp.html" title="Module for computing the R&#45;hat diagnostic for MCMC chains." alt="" coords="3766,213,3943,269"/>
+<area shape="rect" id="node33" href="$SmearModule_8hpp.html" title="Allows you to smear contour. For example after performing sets of study one finds out that used sets ..." alt="" coords="4375,213,4559,269"/>
+<area shape="rect" id="node36" href="$UmbrellaModule_8hpp.html" title=" " alt="" coords="4869,325,5067,381"/>
+<area shape="rect" id="node39" href="$UmbrellaPlotModule_8hpp.html" title="Module for Umbrella sampling plot analysis." alt="" coords="4975,213,5196,269"/>
+<area shape="rect" id="node5" href="$mach3_8cpp.html" title="Main entry point for the MaCh3 command&#45;line interface." alt="" coords="2700,443,2855,499"/>
+<area shape="rect" id="node6" href="$MaCh3Program_8cpp.html" title="Implementation of the MaCh3Program class." alt="" coords="5,443,160,499"/>
+<area shape="rect" id="node8" href="$CombineModule_8cpp.html" title="Implementation of the CombineModule class." alt="" coords="1277,325,1475,381"/>
+<area shape="rect" id="node9" href="$CombineMaCh3Chains_8cpp.html" title="Combine chains files produced by MCMC, enforcing the condition that all the files to combine were mad..." alt="" coords="1500,325,1759,381"/>
+<area shape="rect" id="node11" href="$ConfigModule_8cpp.html" title="Reports MaCh3 installation and build configuration." alt="" coords="2939,325,3123,381"/>
+<area shape="rect" id="node13" href="$DiagMCMCModule_8cpp.html" title="Implementation of the DiagMCMCModule class." alt="" coords="185,325,399,381"/>
+<area shape="rect" id="node16" href="$DiagMCMC_8cpp.html" title=" " alt="" coords="424,325,616,381"/>
+<area shape="rect" id="node15" href="$DiagModule_8cpp.html" title=" " alt="" coords="640,443,813,499"/>
+<area shape="rect" id="node18" href="$GetPenaltyTermModule_8cpp.html" title=" " alt="" coords="2434,325,2673,381"/>
+<area shape="rect" id="node19" href="$GetPenaltyTerm_8cpp.html" title=" " alt="" coords="2697,325,2914,381"/>
+<area shape="rect" id="node21" href="$LLHMapModule_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="837,325,1032,381"/>
+<area shape="rect" id="node22" href="$PlotLLHMap_8cpp.html" title="Processing n&#45;dimensional LLHMap outputs generating 1D and 2D profiled likelihoods as defined in confi..." alt="" coords="1057,325,1253,381"/>
+<area shape="rect" id="node24" href="$ProcessMCMCModule_8cpp.html" title="Implementation of the ProcessMCMCModule class." alt="" coords="1885,325,2121,381"/>
+<area shape="rect" id="node25" href="$ProcessMCMC_8cpp.html" title=" " alt="" coords="2145,325,2359,381"/>
+<area shape="rect" id="node27" href="$ReweightModule_8cpp.html" title=" " alt="" coords="3249,325,3447,381"/>
+<area shape="rect" id="node28" href="$ReweightMCMC_8cpp.html" title=" " alt="" coords="3472,325,3691,381"/>
+<area shape="rect" id="node30" href="$RHatModule_8cpp.html" title="This executable calculates the &#160;estimator for Markov Chain Monte Carlo (MCMC) convergence." alt="" coords="3766,325,3943,381"/>
+<area shape="rect" id="node31" href="$RHat_8cpp.html" title=" " alt="" coords="3968,325,4123,381"/>
+<area shape="rect" id="node32" href="$RHat__HighMem_8cpp.html" title=" " alt="" coords="4147,325,4365,381"/>
+<area shape="rect" id="node34" href="$SmearModule_8cpp.html" title="Allows you to smear contour. For example after performing sets of study one finds out that used sets ..." alt="" coords="4440,325,4624,381"/>
+<area shape="rect" id="node35" href="$SmearChain_8cpp.html" title=" " alt="" coords="4649,325,4845,381"/>
+<area shape="rect" id="node37" href="$UmbrellaModule_8cpp.html" title=" " alt="" coords="4982,443,5181,499"/>
+<area shape="rect" id="node38" href="$UmbrellaSolver_8cpp.html" title=" " alt="" coords="4752,436,4957,507"/>
+<area shape="rect" id="node40" href="$UmbrellaPlotModule_8cpp.html" title=" " alt="" coords="5092,325,5313,381"/>
+<area shape="rect" id="node41" href="$UmbrellaPlotting_8cpp.html" title=" " alt="" coords="5337,317,5543,388"/>
+</map>
