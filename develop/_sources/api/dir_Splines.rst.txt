@@ -12,6 +12,7 @@ Files
 -----
 
 - :ref:`file_Splines_BinnedSplineHandler.h`
+- :ref:`file_Splines_BinnedSplineMakerBase.h`
 - :ref:`file_Splines_MaCh3SplinesLinkDef.h`
 - :ref:`file_Splines_SplineBase.h`
 - :ref:`file_Splines_SplineCommon.h`

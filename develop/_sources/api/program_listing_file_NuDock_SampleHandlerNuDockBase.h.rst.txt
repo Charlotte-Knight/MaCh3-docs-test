@@ -49,12 +49,12 @@ Program Listing for File SampleHandlerNuDockBase.h
      std::string GetFlavourName([[maybe_unused]] const int iSample, [[maybe_unused]] const int iChannel) const override { return ""; };
    
      std::vector<double> ReturnKinematicParameterBinning([[maybe_unused]] const int Sample, [[maybe_unused]] const std::string &KinematicParameter) const override { return {}; };
-     std::unique_ptr<TH1> Get1DVarHistByModeAndChannel([[maybe_unused]] const int iSample, [[maybe_unused]] const std::string& ProjectionVar_Str,
-                                               [[maybe_unused]] int kModeToFill = -1, [[maybe_unused]] int kChannelToFill = -1,
+     std::unique_ptr<TH1> Get1DVarHistByValues([[maybe_unused]] const int iSample, [[maybe_unused]] const std::string& ProjectionVar_Str,
+                                               [[maybe_unused]] const std::vector<std::string>& var_name, [[maybe_unused]] const std::vector<int>& value,
                                                [[maybe_unused]] int WeightStyle = 0) override { return nullptr; };
-     std::unique_ptr<TH2> Get2DVarHistByModeAndChannel([[maybe_unused]] const int iSample, [[maybe_unused]] const std::string& ProjectionVar_StrX,
-                                               [[maybe_unused]] const std::string& ProjectionVar_StrY, [[maybe_unused]] int kModeToFill = -1,
-                                               [[maybe_unused]] int kChannelToFill = -1, [[maybe_unused]] int WeightStyle = 0) override { return nullptr;};
+     std::unique_ptr<TH2> Get2DVarHistByValues([[maybe_unused]] const int iSample, [[maybe_unused]] const std::string& ProjectionVar_StrX,
+                                               [[maybe_unused]] const std::string& ProjectionVar_StrY, [[maybe_unused]] const std::vector<std::string>& var_name,
+                                               [[maybe_unused]] const std::vector<int>& value, [[maybe_unused]] int WeightStyle = 0) override { return nullptr;};
      std::unique_ptr<TH1> Get1DVarHist([[maybe_unused]] const int iSample, [[maybe_unused]] const std::string &ProjectionVar,
                               [[maybe_unused]] const std::vector<KinematicCut> &EventSelectionVec = {}, [[maybe_unused]] int WeightStyle = 0,
                               [[maybe_unused]] const std::vector<KinematicCut> &SubEventSelectionVec = {}) override {return nullptr;};

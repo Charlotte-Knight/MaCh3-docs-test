@@ -78,15 +78,15 @@ Program Listing for File MulticanonicalMCMCHandler.h
    
      double GetMulticanonicalWeight() const;
    
-     double GetMulticanonicalWeightSpline(double deltacp, double delm23) const;
+     double GetMulticanonicalWeightSpline(double param_value, double delm23) const;
    
-     double GetMulticanonicalWeightGaussian(double deltacp) const;
+     double GetMulticanonicalWeightGaussian(double param_value) const;
    
-     double GetMulticanonicalWeightTripleGaussian(double deltacp) const;
+     double GetMulticanonicalWeightTripleGaussian(double param_value) const;
    
-     double GetMulticanonicalWeightVonMises(double deltacp) const;
+     double GetMulticanonicalWeightVonMises(double param_value) const;
    
-     double GetMulticanonicalWeightGenGaussian(double deltacp) const;
+     double GetMulticanonicalWeightGenGaussian(double param_value) const;
    
      double circularDistance(double x, double mean) const;
    
@@ -114,12 +114,8 @@ Program Listing for File MulticanonicalMCMCHandler.h
    
      double umbrellaMean;
      double umbrellaWidth;
-     int umbrellaNumber;
-     bool umbrellaOverlapMode;
-     double umbrellaSigmaOverlap;
      bool umbrellaAdjustStepScale;
      double umbrellaStepScaleFactor;
-     bool flipWindow;
    
      double vonMises_kappa;
      double vonMises_I0_kappa;

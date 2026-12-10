@@ -35,7 +35,7 @@ Program Listing for File CombineModule.hpp
    _MaCh3_Safe_Include_End_ //}
    
    namespace M3{
-   class CombineModule: public IModuleBase{
+   class CombineModule: public ModuleBase{
     public:
      virtual ~CombineModule();
    

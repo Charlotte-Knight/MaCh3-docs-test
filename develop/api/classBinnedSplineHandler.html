@@ -56,7 +56,7 @@
     <link rel="icon" href="../_static/mach3logo.png"/>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Class SplineBase" href="classSplineBase.html" />
+    <link rel="next" title="Class BinnedSplineMakerBase" href="classBinnedSplineMakerBase.html" />
     <link rel="prev" title="Splines" href="_navigation/symbols/Splines/index.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
@@ -458,16 +458,19 @@
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1IPlugin.html">Class IPlugin</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1MaCh3ArgumentParser.html">Class MaCh3ArgumentParser</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1PluginBase.html">Class PluginBase</a></li>
+<li class="toctree-l4"><a class="reference internal" href="variable_namespaceM3_1a4e3953002879bfcd61eb57de12dae762.html">Variable M3::PLUGIN_API_VERSION</a></li>
 <li class="toctree-l4"><a class="reference internal" href="typedef_plugin_8hpp_1a368c5737e0df0ced6c4c92d14bbb85ce.html">Typedef create_plugin_t</a></li>
 <li class="toctree-l4"><a class="reference internal" href="typedef_plugin_8hpp_1a8c290188076c3c76d78a3c8fff7e331a.html">Typedef destroy_plugin_t</a></li>
 <li class="toctree-l4"><a class="reference internal" href="typedef_namespaceM3_1a11d9fcb9b43be60e156860c5c834e843.html">Typedef M3::IModule</a></li>
-<li class="toctree-l4"><a class="reference internal" href="typedef_namespaceM3_1a54d60c84e6ea5fba5d6bd9f1b9db1616.html">Typedef M3::IModuleBase</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_namespaceM3_1a5ef4906759c1af75e6122b293c95ca37.html">Typedef M3::ModuleBase</a></li>
+<li class="toctree-l4"><a class="reference internal" href="typedef_plugin_8hpp_1a8c1269c159e77495b3f870f8721f049e.html">Typedef plugin_api_version_t</a></li>
 <li class="toctree-l4"><a class="reference internal" href="define_plugin_8hpp_1af4ee15ffb2d7160a1f03b5239d2c7ec8.html">Define MACH3_REGISTER_PLUGIN</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="_navigation/symbols/CLI/Modules/index.html">Modules</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="_navigation/symbols/CLI/Modules/Plot/index.html">Plot</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classCombineModule.html">Class CombineModule</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classM3_1_1ConfigModule.html">Class ConfigModule</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1DiagMCMCModule.html">Class DiagMCMCModule</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1DiagModule.html">Class DiagModule</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1GetPenaltyTermModule.html">Class GetPenaltyTermModule</a></li>
@@ -719,8 +722,8 @@
 <li class="toctree-l3"><a class="reference internal" href="structOscChannelInfo.html">Struct OscChannelInfo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSampleBinningInfo.html">Struct SampleBinningInfo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSampleInfo.html">Struct SampleInfo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="structSplitCategory.html">Struct SplitCategory</a></li>
 <li class="toctree-l3"><a class="reference internal" href="enum_SampleStructs_8h_1a0dfdd8cf84b8fa3495e9e5e520fe6cd2.html">Enum NuPDG</a></li>
-<li class="toctree-l3"><a class="reference internal" href="enum_SampleHandlerBase_8h_1acd80f4d29c8405ff6fa2dd89ff4e9365.html">Enum SamplePlotType</a></li>
 <li class="toctree-l3"><a class="reference internal" href="enum_SampleStructs_8h_1a706416000041de040e97d5dbe0bdb580.html">Enum TargetMat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="enum_SampleStructs_8h_1a960da89e33ac45a56f7bbfac3068dc67.html">Enum TestStatistic</a></li>
 <li class="toctree-l3"><a class="reference internal" href="function_SampleStructs_8h_1af4afb01e9e8a6b9fa2bf0ece1b4e0859.html">Function GetLocalBinFromGlobalBin</a></li>
@@ -735,6 +738,7 @@
 </details></li>
 <li class="toctree-l2 current active has-children"><a class="reference internal" href="_navigation/symbols/Splines/index.html">Splines</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
 <li class="toctree-l3 current active"><a aria-current="page" class="current reference internal" href="#">Class BinnedSplineHandler</a></li>
+<li class="toctree-l3"><a class="reference internal" href="classBinnedSplineMakerBase.html">Class BinnedSplineMakerBase</a></li>
 <li class="toctree-l3"><a class="reference internal" href="classSplineBase.html">Class SplineBase</a></li>
 <li class="toctree-l3"><a class="reference internal" href="classTF1__red.html">Class TF1_red</a></li>
 <li class="toctree-l3"><a class="reference internal" href="classTResponseFunction__red.html">Class TResponseFunction_red</a></li>
@@ -743,6 +747,7 @@
 <li class="toctree-l3"><a class="reference internal" href="structFastSplineInfo.html">Struct FastSplineInfo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSplineIndex.html">Struct SplineIndex</a></li>
 <li class="toctree-l3"><a class="reference internal" href="structSplineMonoStruct.html">Struct SplineMonoStruct</a></li>
+<li class="toctree-l3"><a class="reference internal" href="structSystematicsStruct.html">Struct SystematicsStruct</a></li>
 <li class="toctree-l3"><a class="reference internal" href="enum_SplineCommon_8h_1aac6312c7a4c683e6d016d9fccdc7d7c0.html">Enum SplineSegmentCoeffs</a></li>
 <li class="toctree-l3"><a class="reference internal" href="function_SplineStructs_8h_1ad5cf65febeac6a16f6ef017567c50d26.html">Function ApplyKnotWeightCap</a></li>
 <li class="toctree-l3"><a class="reference internal" href="function_SplineStructs_8h_1ae3ff4629bf4f805e11a0f9b16f95fcde.html">Function ApplyKnotWeightCapTSpline3</a></li>
@@ -760,6 +765,7 @@
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1Plotting_1_1PlottingManager.html">Class PlottingManager</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classM3_1_1Plotting_1_1StyleManager.html">Class StyleManager</a></li>
 <li class="toctree-l4"><a class="reference internal" href="structM3_1_1Plotting_1_1InputFile.html">Struct InputFile</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structM3_1_1Plotting_1_1PlottingManager_1_1Options.html">Struct PlottingManager::Options</a></li>
 <li class="toctree-l4"><a class="reference internal" href="enum_namespaceM3_1_1Plotting_1a62d6a732804190bc7a907c3a9e1babdd.html">Enum fileTypeEnum</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_namespaceM3_1_1Plotting_1abdbd7458b10f2cdbe078d1b86dd9af34.html">Function M3::Plotting::SetSymmetricRatioRange</a></li>
 <li class="toctree-l4"><a class="reference internal" href="function_namespaceM3_1_1Plotting_1a894dcf7a8543769506cc006b9899c09c.html">Function M3::Plotting::TGraphToTH1D</a></li>
@@ -848,6 +854,7 @@
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="_navigation/files/Splines/index.html">Splines</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="file_Splines_BinnedSplineHandler.h.html">File BinnedSplineHandler.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="file_Splines_BinnedSplineMakerBase.h.html">File BinnedSplineMakerBase.h</a></li>
 <li class="toctree-l4"><a class="reference internal" href="file_Splines_MaCh3SplinesLinkDef.h.html">File MaCh3SplinesLinkDef.h</a></li>
 <li class="toctree-l4"><a class="reference internal" href="file_Splines_SplineBase.h.html">File SplineBase.h</a></li>
 <li class="toctree-l4"><a class="reference internal" href="file_Splines_SplineCommon.h.html">File SplineCommon.h</a></li>
@@ -1041,8 +1048,8 @@
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE">
-<span id="_CPPv3N19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"></span><span id="_CPPv2N19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"></span><span id="BinnedSplineHandler::GetEventSplines__ssCR.i.i.std::vector:double:CR"></span><span class="target" id="classBinnedSplineHandler_1a3ef85c5970620b7974ffadd06c5c376b"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="structSplineIndex.html#_CPPv411SplineIndex" title="SplineIndex"><span class="n"><span class="pre">SplineIndex</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GetEventSplines</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">SampleTitle</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">iOscChan</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">EventMode</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">double</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">VarVals</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE" title="Link to this definition">#</a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE">
+<span id="_CPPv3NK19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"></span><span id="_CPPv2NK19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"></span><span id="BinnedSplineHandler::GetEventSplines__ssCR.i.i.std::vector:double:CRC"></span><span class="target" id="classBinnedSplineHandler_1a8585c512a8805a3be0134d9b65d11666"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="structSplineIndex.html#_CPPv411SplineIndex" title="SplineIndex"><span class="n"><span class="pre">SplineIndex</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GetEventSplines</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">SampleTitle</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">iOscChan</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">EventMode</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">double</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">VarVals</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE" title="Link to this definition">#</a><br /></dt>
 <dd><p>Return the splines which affect a given event. </p>
 </dd></dl>
 
@@ -1143,8 +1150,8 @@
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE">
-<span id="_CPPv3N19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"></span><span id="_CPPv2N19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"></span><span id="BinnedSplineHandler::FindSplineBinning__ssCR.ssCR"></span><span class="target" id="classBinnedSplineHandler_1aa3cfd3c0730281791227f25f04c944ee"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">TAxis</span></span><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FindSplineBinning</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">FileName</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">SampleTitle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE">
+<span id="_CPPv3NK19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"></span><span id="_CPPv2NK19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"></span><span id="BinnedSplineHandler::FindSplineBinning__ssCR.ssCRC"></span><span class="target" id="classBinnedSplineHandler_1a3b2c895a33a23a692327e6306b101366"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">TAxis</span></span><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">FindSplineBinning</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">FileName</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">SampleTitle</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE" title="Link to this definition">#</a><br /></dt>
 <dd><p>Grab histograms with spline binning. </p>
 </dd></dl>
 
@@ -1471,11 +1478,11 @@
       </div>
     </a>
     <a class="right-next"
-       href="classSplineBase.html"
+       href="classBinnedSplineMakerBase.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Class SplineBase</p>
+        <p class="prev-next-title">Class BinnedSplineMakerBase</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -1511,7 +1518,7 @@
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler18TransferToMonolithEv"><code class="docutils literal notranslate"><span class="pre">TransferToMonolith()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler13CleanUpMemoryEv"><code class="docutils literal notranslate"><span class="pre">CleanUpMemory()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler15FillSampleArrayERKNSt6stringERKNSt6vectorINSt6stringEEE"><code class="docutils literal notranslate"><span class="pre">FillSampleArray()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"><code class="docutils literal notranslate"><span class="pre">GetEventSplines()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler15GetEventSplinesERKNSt6stringEiiRKNSt6vectorIdEE"><code class="docutils literal notranslate"><span class="pre">GetEventSplines()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler26CountNumberOfLoadedSplinesEbi"><code class="docutils literal notranslate"><span class="pre">CountNumberOfLoadedSplines()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler10RetPointerERK11SplineIndex"><code class="docutils literal notranslate"><span class="pre">RetPointer()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler17PrepareSplineFileENSt6stringE"><code class="docutils literal notranslate"><span class="pre">PrepareSplineFile()</span></code></a></li>
@@ -1525,7 +1532,7 @@
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler17CalcSplineWeightsEv"><code class="docutils literal notranslate"><span class="pre">CalcSplineWeights()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler15PrepForReweightEv"><code class="docutils literal notranslate"><span class="pre">PrepForReweight()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler24BuildSampleIndexingArrayERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">BuildSampleIndexingArray()</span></code></a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4N19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">FindSplineBinning()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler17FindSplineBinningERKNSt6stringERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">FindSplineBinning()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler12PrintBinningEP5TAxis"><code class="docutils literal notranslate"><span class="pre">PrintBinning()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler18PrintSampleDetailsERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">PrintSampleDetails()</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#_CPPv4NK19BinnedSplineHandler17PrintArrayDetailsERKNSt6stringE"><code class="docutils literal notranslate"><span class="pre">PrintArrayDetails()</span></code></a></li>

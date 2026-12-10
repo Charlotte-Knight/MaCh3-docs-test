@@ -18,6 +18,7 @@ Base Type
 Derived Types
 *************
 
+- ``public M3::ConfigModule`` (:ref:`exhale_class_classM3_1_1ConfigModule`)
 - ``public M3::DiagMCMCModule`` (:ref:`exhale_class_classM3_1_1DiagMCMCModule`)
 - ``public M3::DiagMCMCPlotModule`` (:ref:`exhale_class_classM3_1_1DiagMCMCPlotModule`)
 - ``public M3::DiagModule`` (:ref:`exhale_class_classM3_1_1DiagModule`)

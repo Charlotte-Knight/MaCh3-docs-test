@@ -34,6 +34,8 @@ Includes
 
 - ``Parameters/ParameterHandlerUtils.h`` (:ref:`file_Parameters_ParameterHandlerUtils.h`)
 
+- ``ROOT/RDataFrame.hxx``
+
 - ``TBranch.h``
 
 - ``TCandle.h``

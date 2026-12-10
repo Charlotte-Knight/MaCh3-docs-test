@@ -68,6 +68,8 @@ Included By
 
 - :ref:`file_Samples_SampleHandlerInterface.h`
 
+- :ref:`file_Splines_BinnedSplineMakerBase.h`
+
 
 
 

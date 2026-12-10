@@ -13,6 +13,7 @@ Classes
    :maxdepth: 1
 
    ../../../../classCombineModule.rst
+   ../../../../classM3_1_1ConfigModule.rst
    ../../../../classM3_1_1DiagMCMCModule.rst
    ../../../../classM3_1_1DiagModule.rst
    ../../../../classM3_1_1GetPenaltyTermModule.rst

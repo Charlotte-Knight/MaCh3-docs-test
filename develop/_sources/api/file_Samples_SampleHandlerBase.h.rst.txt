@@ -63,10 +63,3 @@ Classes
 
 - :ref:`exhale_class_classSampleHandlerBase`
 
-
-Enums
------
-
-
-- :ref:`exhale_enum_SampleHandlerBase_8h_1acd80f4d29c8405ff6fa2dd89ff4e9365`
-

@@ -19,6 +19,7 @@ Structs
    :maxdepth: 1
 
    ../../../../structM3_1_1Plotting_1_1InputFile.rst
+   ../../../../structM3_1_1Plotting_1_1PlottingManager_1_1Options.rst
 
 Enums
 -----

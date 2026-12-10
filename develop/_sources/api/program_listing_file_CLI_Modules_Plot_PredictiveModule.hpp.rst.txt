@@ -25,7 +25,7 @@ Program Listing for File PredictiveModule.hpp
    
    
    namespace M3{
-   class PredictiveModule: public IModuleBase{
+   class PredictiveModule: public ModuleBase{
     public:
      virtual ~PredictiveModule();
    

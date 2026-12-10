@@ -49,7 +49,7 @@ Program Listing for File UmbrellaModule.hpp
      int print_frequency;
    };
    
-   class UmbrellaModule: public IModuleBase{
+   class UmbrellaModule: public ModuleBase{
     public:
      virtual ~UmbrellaModule();
    

@@ -20,7 +20,7 @@ Program Listing for File ProcessMCMCModule.hpp
    namespace M3{
    
    
-   class ProcessMCMCModule: public IModuleBase{
+   class ProcessMCMCModule: public ModuleBase{
     public:
      virtual ~ProcessMCMCModule();
    

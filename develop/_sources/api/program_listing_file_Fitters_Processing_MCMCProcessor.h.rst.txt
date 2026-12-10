@@ -44,6 +44,7 @@ Program Listing for File MCMCProcessor.h
    #include "TCandle.h"
    #include "TMath.h"
    #include "TMatrixDSymEigen.h"
+   #include "ROOT/RDataFrame.hxx"
    _MaCh3_Safe_Include_End_ //}
    
    
@@ -51,11 +52,10 @@ Program Listing for File MCMCProcessor.h
    class TChain;
    class TF1;
    class MCMCProcessorGPU;
-   
    enum ParameterEnum {
-     kXSecPar  = 0,
-     kNDPar    = 1,
-     kFDDetPar = 2,
+     kModelPar  = 0,
+     kNDPar     = 1,
+     kFDDetPar  = 2,
      
      kNParameterEnum = 3 //KS: keep it at the end to keep track of all parameters
    };
@@ -67,9 +67,8 @@ Program Listing for File MCMCProcessor.h
    
        void Initialise();
        void MakePostfit(const std::map<std::string, std::pair<double, double>>& Edges = {});
-       void MakeCovariance();
-       void CacheSteps();
-       void MakeCovariance_MP(const bool Mute = false);
+       void MakeCovariance(const bool Mute = false);
+       void Prepare2DHistograms();
        void MakeSubOptimality(const int NIntervals = 10);
    
        void Reset2DPosteriors();
@@ -81,6 +80,7 @@ Program Listing for File MCMCProcessor.h
                                   const bool CredibleInSigmas = false
                                   );
        void DrawCovariance();
+       void WriteCovariance(TDirectory *PostHistDir);
        void MakeCovarianceYAML(const std::string& OutputYAMLFile, const std::string& MeansMethod) const;
        void MakeCredibleRegions(const std::vector<double>& CredibleRegions = {0.99, 0.90, 0.68},
                                 const std::vector<Style_t>& CredibleRegionStyle = {kDashed, kSolid, kDotted},
@@ -137,21 +137,18 @@ Program Listing for File MCMCProcessor.h
        
        // Get the number of parameters
        int GetNParams() const { return nDraw; };
-       int GetNXSec() const { return nParam[kXSecPar]; };
-       int GetNND() const { return nParam[kNDPar]; };
-       int GetNFD() const { return nParam[kFDDetPar]; };
    
        YAML::Node GetCovConfig(const int i) const {return CovConfig.at(i); }
    
        int GetGroup(const std::string& name) const;
    
-       TH1D* GetHpost(const int i) const { return hpost[i]; };
-       TH2D* GetHpost2D(const int i, const int j) const { return hpost2D[i][j]; };
-       TH2D* GetViolin() const { return hviolin.get(); };
-       TH2D* GetViolinPrior() const { return hviolin_prior.get(); };
+       const std::unique_ptr<TH1D>& GetHpost(const int i) const { return hpost[i]; };
+       const std::unique_ptr<TH2D>& GetHpost2D(const int i, const int j) const { return hpost2D[i][j]; };
+       const std::unique_ptr<TH2D>& GetViolin() const { return hviolin; };
+       const std::unique_ptr<TH2D>& GetViolinPrior() const { return hviolin_prior; };
    
        //Covariance getters
-       std::vector<std::string> GetXSecCov()  const { return CovPos[kXSecPar]; };
+       std::vector<std::string> GetModelCov()  const { return CovPos[kModelPar]; };
        std::string GetNDCov() const { return CovPos[kNDPar].back(); };
        std::string GetFDCov() const { return CovPos[kFDDetPar].back(); };
    
@@ -189,7 +186,7 @@ Program Listing for File MCMCProcessor.h
          MACH3LOG_WARN("This may behave not as expected when using merged multiple chains");
          nEntries = NewEntries;
        }
-       void SetReweightNames(std::vector<std::string> NewName) { ReweightNames = NewName; }
+       void SetReweightNames(const std::vector<std::string>& NewName) { ReweightNames = NewName; }
        void SetStepCut(const std::string& Cuts);
        void SetStepCut(const int Cuts);
        void CheckStepCut() const;
@@ -203,9 +200,9 @@ Program Listing for File MCMCProcessor.h
        void SetPost2DPlotThreshold(const double Threshold){Post2DPlotThreshold = Threshold; };
        void SetUseFFTAutoCorrelation(const bool useFFT){useFFTAutoCorrelation = useFFT; };
    
-       void SetExcludedTypes(std::vector<std::string> Name){ExcludedTypes = Name; };
-       void SetExcludedNames(std::vector<std::string> Name){ExcludedNames = Name; };
-       void SetExcludedGroups(std::vector<std::string> Name){ExcludedGroups = Name; };
+       void SetExcludedTypes(const std::vector<std::string>& Name){ExcludedTypes = Name; };
+       void SetExcludedNames(const std::vector<std::string>& Name){ExcludedNames = Name; };
+       void SetExcludedGroups(const std::vector<std::string>& Name){ExcludedGroups = Name; };
    
        void SetnBatches(const int Batches){nBatches = Batches; };
        void SetnLags(const int nLags){AutoCorrLag = nLags; };
@@ -215,9 +212,14 @@ Program Listing for File MCMCProcessor.h
    
      protected:
        std::unique_ptr<TH1D> MakePrefit();
+       void SavePostfit();
        void DrawPosterior(const int i, TDirectory* PostDir, TDirectory* PostHistDir);
+       ROOT::RDF::RNode GetFilteredDataFrame() const;
        void MakeOutputFile();
+       void PlotViolins();
        void DrawCorrelations1D();
+       void DrawCorrelations1DReduced(const std::vector<std::vector<double>>& CorrOfInterest,
+                                      const std::vector<std::vector<std::string>>& NameCorrOfInterest);
        void DrawCorrelationsGroup(const std::unique_ptr<TH2D>& CorrMatrix) const;
        void ReadInputCov();
        void ReadInputCovLegacy();
@@ -329,8 +331,8 @@ Program Listing for File MCMCProcessor.h
        TMatrixDSym *Covariance;
        TMatrixDSym *Correlation;
    
-       std::vector<TH1D*> hpost;
-       std::vector<std::vector<TH2D*>> hpost2D;
+       std::vector<std::unique_ptr<TH1D>> hpost;
+       std::vector<std::vector<std::unique_ptr<TH2D>>> hpost2D;
        std::unique_ptr<TH2D> hviolin;
        std::unique_ptr<TH2D> hviolin_prior;
    
@@ -340,7 +342,6 @@ Program Listing for File MCMCProcessor.h
        int nBins;
        double DrawRange;
        
-       bool CacheMCMC;
        bool doDiagMCMC;
        
        //Number of batches and LagL used in MCMC diagnostic
@@ -357,7 +358,6 @@ Program Listing for File MCMCProcessor.h
        
        bool ReweightPosterior;
        std::vector<std::string> ReweightNames;
-       double* WeightValue;
    
      //Only if GPU is enabled
      #ifdef MaCh3_CUDA

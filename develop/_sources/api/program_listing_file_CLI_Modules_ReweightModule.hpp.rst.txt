@@ -68,7 +68,7 @@ Program Listing for File ReweightModule.hpp
      std::unique_ptr<TGraph2D> graph_IO; 
    };
    
-   class ReweightModule: public IModuleBase{
+   class ReweightModule: public ModuleBase{
     public:
      virtual ~ReweightModule();
    

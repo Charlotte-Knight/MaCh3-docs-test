@@ -26,9 +26,8 @@ Program Listing for File SpecialProposals.h
      int target_index = M3::_BAD_INT_;
      std::vector<int> argument_indices;
      std::vector<std::string> argument_names;
-     std::string formula;
      std::unique_ptr<TF1> evaluator;
-   
+     std::string GetFormula() const {return evaluator->GetTitle();}
      FunctionalFlipProposal() = default;
      FunctionalFlipProposal(FunctionalFlipProposal&&) _noexcept_ = default;
      FunctionalFlipProposal& operator=(FunctionalFlipProposal&&) _noexcept_ = default;

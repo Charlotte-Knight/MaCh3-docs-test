@@ -7,6 +7,7 @@ Modules
    Plot/index.rst
    ../../../../dir_CLI_Modules.rst
    ../../../../file_CLI_Modules_CombineModule.hpp.rst
+   ../../../../file_CLI_Modules_ConfigModule.hpp.rst
    ../../../../file_CLI_Modules_DiagMCMCModule.hpp.rst
    ../../../../file_CLI_Modules_DiagModule.hpp.rst
    ../../../../file_CLI_Modules_GetPenaltyTermModule.hpp.rst

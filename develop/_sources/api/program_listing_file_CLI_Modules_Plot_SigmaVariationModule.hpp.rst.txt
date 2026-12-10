@@ -22,7 +22,7 @@ Program Listing for File SigmaVariationModule.hpp
    
    
    namespace M3{
-   class SigmaVariationModule: public IModuleBase{
+   class SigmaVariationModule: public ModuleBase{
     public:
      virtual ~SigmaVariationModule();
    

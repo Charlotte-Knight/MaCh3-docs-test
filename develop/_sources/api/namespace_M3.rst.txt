@@ -41,6 +41,8 @@ Classes
 
 - :ref:`exhale_struct_structM3_1_1WindowConfig`
 
+- :ref:`exhale_class_classM3_1_1ConfigModule`
+
 - :ref:`exhale_class_classM3_1_1DiagMCMCModule`
 
 - :ref:`exhale_class_classM3_1_1DiagMCMCPlotModule`
@@ -133,11 +135,11 @@ Functions
 
 - :ref:`exhale_function_namespaceM3_1aabe4fc7b71432d95a1ffb0ee733804e0`
 
+- :ref:`exhale_function_namespaceM3_1ae577be53e3bb2051d10f34fd054c3e5d`
+
 - :ref:`exhale_function_namespaceM3_1af8413af64315ec1b23ac543fce4a93f1`
 
 - :ref:`exhale_function_namespaceM3_1aa4b0eaa854abea094a8340f46e3d3d9c`
-
-- :ref:`exhale_function_namespaceM3_1ae577be53e3bb2051d10f34fd054c3e5d`
 
 - :ref:`exhale_function_namespaceM3_1a82ba8e241659427d252c3ad13c6c25c5`
 
@@ -154,9 +156,9 @@ Typedefs
 
 - :ref:`exhale_typedef_namespaceM3_1a11d9fcb9b43be60e156860c5c834e843`
 
-- :ref:`exhale_typedef_namespaceM3_1a54d60c84e6ea5fba5d6bd9f1b9db1616`
-
 - :ref:`exhale_typedef_namespaceM3_1ad67f6b63034ee7196c8491ccf1ed2ae2`
+
+- :ref:`exhale_typedef_namespaceM3_1a5ef4906759c1af75e6122b293c95ca37`
 
 - :ref:`exhale_typedef_namespaceM3_1ae38362bcbe521ed8db7d1bcefd2c8e1a`
 
@@ -186,6 +188,8 @@ Variables
 - :ref:`exhale_variable_namespaceM3_1a889843c4944ea4c89dd03ef2d1000a96`
 
 - :ref:`exhale_variable_namespaceM3_1ae55af9a5eb2878e4c5e4bbe5c2af029d`
+
+- :ref:`exhale_variable_namespaceM3_1a4e3953002879bfcd61eb57de12dae762`
 
 - :ref:`exhale_variable_namespaceM3_1aeb787f15a88d520047578ed3f63fc345`
 

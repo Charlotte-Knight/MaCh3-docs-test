@@ -24,7 +24,7 @@ Program Listing for File LLHModule.hpp
    
    
    namespace M3{
-   class LLHModule: public IModuleBase{
+   class LLHModule: public ModuleBase{
     public:
      virtual ~LLHModule();
    
@@ -33,8 +33,6 @@ Program Listing for File LLHModule.hpp
      int Run() override;
    
     private:
-     std::vector<std::string> rebuildCommandLine();
-   
      void validateCommandLine();
    
      void SetTPads(TPad*& LLHPad, TPad*& ratioPad);

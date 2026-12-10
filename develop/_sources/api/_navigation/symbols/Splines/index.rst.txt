@@ -9,6 +9,7 @@ Classes
    :maxdepth: 1
 
    ../../../classBinnedSplineHandler.rst
+   ../../../classBinnedSplineMakerBase.rst
    ../../../classSplineBase.rst
    ../../../classTF1__red.rst
    ../../../classTResponseFunction__red.rst
@@ -24,6 +25,7 @@ Structs
    ../../../structFastSplineInfo.rst
    ../../../structSplineIndex.rst
    ../../../structSplineMonoStruct.rst
+   ../../../structSystematicsStruct.rst
 
 Enums
 -----

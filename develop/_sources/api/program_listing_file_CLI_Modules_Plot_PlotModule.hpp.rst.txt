@@ -23,7 +23,7 @@ Program Listing for File PlotModule.hpp
    
    
    namespace M3{
-   class PlotModule: public IModuleBase{
+   class PlotModule: public ModuleBase{
    
     public:
      virtual ~PlotModule();

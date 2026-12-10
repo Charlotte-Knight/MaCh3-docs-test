@@ -16,7 +16,7 @@ Program Listing for File RHatModule.hpp
    #include "CLI/API/plugin.hpp"
    
    namespace M3{
-   class RHatModule: public IModuleBase{
+   class RHatModule: public ModuleBase{
     public:
      virtual ~RHatModule();
    

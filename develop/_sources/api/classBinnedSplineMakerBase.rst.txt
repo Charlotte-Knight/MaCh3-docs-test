@@ -1,0 +1,19 @@
+.. _exhale_class_classBinnedSplineMakerBase:
+
+Class BinnedSplineMakerBase
+===========================
+
+- Defined in :ref:`file_Splines_BinnedSplineMakerBase.h`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: BinnedSplineMakerBase
+   :project: MaCh3
+   :members:
+   :protected-members:
+   :private-members:
+   :undoc-members:
+   :allow-dot-graphs:

@@ -1,0 +1,59 @@
+
+.. _file_Splines_BinnedSplineMakerBase.h:
+
+File BinnedSplineMakerBase.h
+============================
+
+|exhale_lsh| :ref:`Parent directory <dir_Splines>` (``Splines``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+Definition (``Splines/BinnedSplineMakerBase.h``)
+------------------------------------------------
+
+
+.. toctree::
+   :maxdepth: 1
+
+   program_listing_file_Splines_BinnedSplineMakerBase.h.rst
+
+
+
+
+
+Includes
+--------
+
+
+- ``Manager/MaCh3Modes.h`` (:ref:`file_Manager_MaCh3Modes.h`)
+
+- ``Manager/Manager.h`` (:ref:`file_Manager_Manager.h`)
+
+- ``Splines/SplineCommon.h`` (:ref:`file_Splines_SplineCommon.h`)
+
+- ``Splines/SplineStructs.h`` (:ref:`file_Splines_SplineStructs.h`)
+
+- ``TArrayF.h``
+
+- ``TH3F.h``
+
+- ``Utils/HistogramUtils.h``
+
+
+
+
+
+
+Classes
+-------
+
+
+- :ref:`exhale_struct_structSystematicsStruct`
+
+- :ref:`exhale_class_classBinnedSplineMakerBase`
+

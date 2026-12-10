@@ -23,4 +23,7 @@ Program Listing for File MR2T2.h
        void DoStep() override;
        void ProposeStep() final;
        double AcceptanceProbability() override;
+   
+       bool anneal;
+       double AnnealTemp;
    };

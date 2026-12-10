@@ -16,7 +16,7 @@ Program Listing for File SmearModule.hpp
    #include "CLI/API/plugin.hpp"
    
    namespace M3{
-   class SmearModule: public IModuleBase{
+   class SmearModule: public ModuleBase{
     public:
      virtual ~SmearModule();
    

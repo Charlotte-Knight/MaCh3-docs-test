@@ -25,7 +25,7 @@ Program Listing for File LLHMapModule.hpp
    
    namespace M3{
    
-   class LLHMapModule: public IModuleBase{
+   class LLHMapModule: public ModuleBase{
     public:
      virtual ~LLHMapModule();
    

@@ -1,0 +1,14 @@
+.. _exhale_typedef_namespaceM3_1a5ef4906759c1af75e6122b293c95ca37:
+
+Typedef M3::ModuleBase
+======================
+
+- Defined in :ref:`file_CLI_API_plugin.hpp`
+
+
+Typedef Documentation
+---------------------
+
+
+.. doxygentypedef:: M3::ModuleBase
+   :project: MaCh3

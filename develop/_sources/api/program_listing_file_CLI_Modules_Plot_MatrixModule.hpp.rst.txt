@@ -23,7 +23,7 @@ Program Listing for File MatrixModule.hpp
    
    
    namespace M3{
-   class MatrixModule: public IModuleBase{
+   class MatrixModule: public ModuleBase{
     public:
      virtual ~MatrixModule();
    

@@ -45,7 +45,7 @@ Program Listing for File SampleHandlerInterface.h
      virtual double GetSampleLikelihood(const int iSample) const = 0;
      virtual void CleanMemoryBeforeFit() = 0;
      virtual void SaveAdditionalInfo([[maybe_unused]] TDirectory* Dir) {};
-     MaCh3Modes* GetMaCh3Modes() const { return Modes.get(); }
+     const MaCh3Modes* GetMaCh3Modes() const { return Modes.get(); }
      virtual void Reweight()=0;
      virtual double GetLikelihood() const = 0;
    
@@ -64,12 +64,12 @@ Program Listing for File SampleHandlerInterface.h
    
      virtual std::vector<double> ReturnKinematicParameterBinning(const int iSample, const std::string &KinematicParameter) const = 0;
    
-     virtual std::unique_ptr<TH1> Get1DVarHistByModeAndChannel(const int iSample, const std::string& ProjectionVar_Str,
-                                                               const int kModeToFill = -1, const int kChannelToFill = -1,
-                                                               const int WeightStyle = 0) = 0;
-     virtual std::unique_ptr<TH2> Get2DVarHistByModeAndChannel(const int iSample, const std::string& ProjectionVar_StrX,
-                                                               const std::string& ProjectionVar_StrY, int kModeToFill = -1,
-                                                               const int kChannelToFill = -1, const int WeightStyle = 0) = 0;
+     virtual std::unique_ptr<TH1> Get1DVarHistByValues(const int iSample, const std::string& ProjectionVar_Str,
+                                                       const std::vector<std::string>& var_name, const std::vector<int>& value,
+                                                       const int WeightStyle = 0) = 0;
+     virtual std::unique_ptr<TH2> Get2DVarHistByValues(const int iSample, const std::string& ProjectionVar_StrX,
+                                                       const std::string& ProjectionVar_StrY, const std::vector<std::string>& var_name,
+                                                       const std::vector<int>& value, const int WeightStyle = 0) = 0;
      virtual std::unique_ptr<TH1> Get1DVarHist(const int iSample, const std::string &ProjectionVar,
                                                const std::vector<KinematicCut> &EventSelectionVec = {}, int WeightStyle = 0,
                                                const std::vector<KinematicCut> &SubEventSelectionVec = {}) = 0;

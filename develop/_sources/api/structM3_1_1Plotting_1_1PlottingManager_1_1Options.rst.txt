@@ -1,0 +1,25 @@
+.. _exhale_struct_structM3_1_1Plotting_1_1PlottingManager_1_1Options:
+
+Struct PlottingManager::Options
+===============================
+
+- Defined in :ref:`file_Utils_Plotting_PlottingManager.h`
+
+
+Nested Relationships
+--------------------
+
+This struct is a nested type of :ref:`exhale_class_classM3_1_1Plotting_1_1PlottingManager`.
+
+
+Struct Documentation
+--------------------
+
+
+.. doxygenstruct:: M3::Plotting::PlottingManager::Options
+   :project: MaCh3
+   :members:
+   :protected-members:
+   :private-members:
+   :undoc-members:
+   :allow-dot-graphs:

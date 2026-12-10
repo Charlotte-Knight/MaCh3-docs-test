@@ -15,6 +15,7 @@ Program Listing for File MaCh3Program.hpp
    #pragma once
    #include <map>
    #include <memory>
+   #include <set>
    #include <string>
    #include <vector>
    #include <filesystem>
@@ -24,41 +25,40 @@ Program Listing for File MaCh3Program.hpp
    namespace fs = std::filesystem;
    
    namespace M3{
-       class MaCh3Program: public MaCh3ArgumentParser{
-           public:
-               using MaCh3ArgumentParser::MaCh3ArgumentParser;
-               using MaCh3ArgumentParser::parse_args;
+   class MaCh3Program: public MaCh3ArgumentParser{
+     public:
+         using MaCh3ArgumentParser::MaCh3ArgumentParser;
+         using MaCh3ArgumentParser::parse_args;
    
-               void parse_args(int argc, const char *const argv[]);
+         void parse_args(int argc, const char *const argv[]);
    
-               virtual ~MaCh3Program(){
-                   this->unload_dynamic_plugins();
-               }
+         virtual ~MaCh3Program() = default;
    
-               void add_core_module(IModule& module);
+         void add_core_module(IModule& module);
    
-               void load_dynamic_plugins();
+         void load_dynamic_plugins();
    
-               void install_completions() const;
+         int install_completions() const;
    
-               void completions(const std::string& prefix, const std::vector<std::string>& context) const;
+         void completions(const std::string& prefix, const std::vector<std::string>& context) const;
    
-               void unload_dynamic_plugins();
+         int Run();
    
-               int Run();
+     private:
+         void validate_parser(const MaCh3ArgumentParser* parser) const;
    
-           private:
-               std::string detect_shell() const;
+         std::string detect_shell() const;
    
-               bool write_file(const fs::path& path, std::string_view content) const;
+         bool write_file(const fs::path& path, std::string_view content) const;
    
-               std::vector<std::string> expand_plugin_path(const std::string& path) const;
+         std::vector<std::string> expand_plugin_path(const std::string& path) const;
    
-           private:
-               std::map<const MaCh3ArgumentParser*, IModule*> m_module_map;                
-               std::map<const MaCh3ArgumentParser*, std::unique_ptr<DynamicPlugin>> m_dynamic_plugin_map;  
+     private:
+         std::map<const MaCh3ArgumentParser*, IModule*> m_module_map;                
+         std::set<std::string> m_attempted_plugin_paths;  // keeps track of dynamic plugin paths that have been attempted for loading
+         std::map<const MaCh3ArgumentParser*, std::unique_ptr<DynamicPlugin>> m_dynamic_plugin_map;  
    
-               static constexpr std::string_view BASH_COMPLETION = R"(
+         static constexpr std::string_view BASH_COMPLETION = R"(
    _mach3_complete() {
        local cur prev words cword
        _init_completion || return
@@ -76,7 +76,7 @@ Program Listing for File MaCh3Program.hpp
    }
    complete -F _mach3_complete mach3
    )";
-               static constexpr std::string_view ZSH_COMPLETION = R"(
+         static constexpr std::string_view ZSH_COMPLETION = R"(
    #compdef mach3
    
    _mach3() {

@@ -45,6 +45,8 @@ Includes
 
 - ``memory``
 
+- ``set``
+
 - ``string``
 
 - ``vector``

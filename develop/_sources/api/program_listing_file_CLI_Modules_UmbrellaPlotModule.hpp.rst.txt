@@ -16,7 +16,7 @@ Program Listing for File UmbrellaPlotModule.hpp
    #include <string>
    
    namespace M3{
-   class UmbrellaPlotModule: public IModuleBase{
+   class UmbrellaPlotModule: public ModuleBase{
     public:
      virtual ~UmbrellaPlotModule();
    

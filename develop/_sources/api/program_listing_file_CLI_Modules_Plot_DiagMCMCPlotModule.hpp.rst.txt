@@ -30,7 +30,7 @@ Program Listing for File DiagMCMCPlotModule.hpp
    
    
    namespace M3{
-   class DiagMCMCPlotModule: public IModuleBase{
+   class DiagMCMCPlotModule: public ModuleBase{
     public:
      virtual ~DiagMCMCPlotModule();
    

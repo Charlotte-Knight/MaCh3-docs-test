@@ -73,6 +73,7 @@ Program Listing for File SplineBase.h
        SplineMonolithGPU* gpu_monolith;
    
        bool useGPU;
+   
      private:
        void CheckSegmentValidity(const M3::int_t i,
                                  const M3::int_t segment,

@@ -52,6 +52,8 @@ Included By
 
 - :ref:`file_Splines_BinnedSplineHandler.h`
 
+- :ref:`file_Splines_BinnedSplineMakerBase.h`
+
 
 
 

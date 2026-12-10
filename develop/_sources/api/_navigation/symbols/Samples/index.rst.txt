@@ -26,6 +26,7 @@ Structs
    ../../../structOscChannelInfo.rst
    ../../../structSampleBinningInfo.rst
    ../../../structSampleInfo.rst
+   ../../../structSplitCategory.rst
 
 Enums
 -----
@@ -34,7 +35,6 @@ Enums
    :maxdepth: 1
 
    ../../../enum_SampleStructs_8h_1a0dfdd8cf84b8fa3495e9e5e520fe6cd2.rst
-   ../../../enum_SampleHandlerBase_8h_1acd80f4d29c8405ff6fa2dd89ff4e9365.rst
    ../../../enum_SampleStructs_8h_1a706416000041de040e97d5dbe0bdb580.rst
    ../../../enum_SampleStructs_8h_1a960da89e33ac45a56f7bbfac3068dc67.rst
 

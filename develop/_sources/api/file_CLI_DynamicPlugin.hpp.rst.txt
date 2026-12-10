@@ -39,9 +39,13 @@ Includes
 
 - ``dlfcn.h``
 
-- ``functional``
+- ``iostream``
 
 - ``memory``
+
+- ``stdexcept``
+
+- ``string``
 
 
 

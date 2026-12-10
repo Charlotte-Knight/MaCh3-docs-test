@@ -1,0 +1,19 @@
+.. _exhale_struct_structSystematicsStruct:
+
+Struct SystematicsStruct
+========================
+
+- Defined in :ref:`file_Splines_BinnedSplineMakerBase.h`
+
+
+Struct Documentation
+--------------------
+
+
+.. doxygenstruct:: SystematicsStruct
+   :project: MaCh3
+   :members:
+   :protected-members:
+   :private-members:
+   :undoc-members:
+   :allow-dot-graphs:

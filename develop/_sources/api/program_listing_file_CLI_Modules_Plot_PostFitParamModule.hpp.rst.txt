@@ -47,7 +47,7 @@ Program Listing for File PostFitParamModule.hpp
    
    namespace M3{
    
-   class PostFitParamModule: public IModuleBase{
+   class PostFitParamModule: public ModuleBase{
     public:
      virtual ~PostFitParamModule();
    
@@ -55,7 +55,6 @@ Program Listing for File PostFitParamModule.hpp
    
      int Run() override;
     private:
-     std::vector<std::string> rebuildCommandLine();
      void validateCommandLine();
    
      void copyParToBlockHist(const int localBin, const std::string& paramName, TH1D* blockHist,

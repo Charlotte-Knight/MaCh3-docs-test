@@ -1,0 +1,28 @@
+.. _exhale_class_classM3_1_1ConfigModule:
+
+Class ConfigModule
+==================
+
+- Defined in :ref:`file_CLI_Modules_ConfigModule.hpp`
+
+
+Inheritance Relationships
+-------------------------
+
+Base Type
+*********
+
+- ``public M3::PluginBase`` (:ref:`exhale_class_classM3_1_1PluginBase`)
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: M3::ConfigModule
+   :project: MaCh3
+   :members:
+   :protected-members:
+   :private-members:
+   :undoc-members:
+   :allow-dot-graphs:

@@ -1,0 +1,92 @@
+
+.. _program_listing_file_Splines_BinnedSplineMakerBase.h:
+
+Program Listing for File BinnedSplineMakerBase.h
+================================================
+
+|exhale_lsh| :ref:`Return to documentation for file <file_Splines_BinnedSplineMakerBase.h>` (``Splines/BinnedSplineMakerBase.h``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+.. code-block:: cpp
+
+   #pragma once
+   
+   #include "Manager/Manager.h"
+   #include "Manager/MaCh3Modes.h"
+   #include "Splines/SplineStructs.h"
+   #include "Splines/SplineCommon.h"
+   #include "Utils/HistogramUtils.h"
+   
+   _MaCh3_Safe_Include_Start_ //{
+   // ROOT include
+   #include "TArrayF.h"
+   #include "TH3F.h"
+   _MaCh3_Safe_Include_End_ //}
+   
+   struct SystematicsStruct {
+     std::string systName;
+   
+     std::string outputSystName;
+   
+     std::vector<int> intModes;
+   
+     TArrayF* knotArray;
+   
+     int nominalPosition;
+   };
+   
+   class BinnedSplineMakerBase {
+    public:
+     BinnedSplineMakerBase(const std::string& Config);
+     virtual ~BinnedSplineMakerBase();
+     void MakeVariations();
+   
+    protected:
+     int ReturnKinematicParameterFromString(const std::string& KinematicStr) const;
+     std::string ReturnStringFromKinematicParameter(const int KinematicVariable) const;
+     std::string GetSplineSuffix(const int spline_mode) const;
+     int GetSplineModeFromGenerator(const int generatorMode) const;
+     void Initialise();
+     virtual void LoadVariables() = 0;
+     virtual void LoadKnots() = 0;
+     virtual std::vector<double> GetETrueBinning() = 0;
+     virtual Long64_t GetEntries() = 0;
+     virtual void GetEntry(Long64_t jentry) = 0;
+     virtual double GetWeight(Long64_t jentry, size_t iSyst, int iKnot) = 0;
+     virtual double GetWeight(Long64_t jentry, size_t iSyst, double Value) = 0;
+     double ReturnKinematicParameter(const std::string& KinematicParameter, Long64_t iEvent) const {
+       return ReturnKinematicParameter(ReturnKinematicParameterFromString(KinematicParameter), iEvent);
+     }
+     virtual double ReturnKinematicParameter(const int binTypes, const Long64_t jentry) const = 0;
+   
+     std::unique_ptr<Manager> Setting;
+     std::vector<SystematicsStruct> systematicProperties;
+   
+     const std::unordered_map<std::string, int>* KinematicParameters;
+     const std::unordered_map<int, std::string>* ReversedKinematicParameters;
+    private:
+     void SetupBinning();
+     void WriteSplines();
+     void LoadSystematics();
+     void AddSystematics();
+   
+     void FillSystematicProperties();
+     void FillGraphs();
+     void FillSplines();
+   
+     std::unique_ptr<MaCh3Modes> Modes;
+   
+     std::vector<std::vector<std::unique_ptr<TH3F>>> VariationHistogram;
+     std::vector<std::string> VariationHistogramName;
+     std::vector<std::vector<std::vector<std::vector<std::unique_ptr<TSpline3>>>>> splines;
+     std::vector<std::vector<std::vector<std::vector<std::unique_ptr<TGraph>>>>> graphs;
+   
+     std::vector< int > BinningTypes;
+   
+     std::map<std::string, int> fSuffixToSplineMode;
+   
+     std::map<int, int> fModeToSplineMode;
+   
+     bool UseKnotForWeight;
+   };

@@ -35,6 +35,8 @@ Includes
 --------
 
 
+- ``algorithm``
+
 - ``argparse/argparse.hpp``
 
 

@@ -1,0 +1,19 @@
+.. _exhale_struct_structSplitCategory:
+
+Struct SplitCategory
+====================
+
+- Defined in :ref:`file_Samples_SampleStructs.h`
+
+
+Struct Documentation
+--------------------
+
+
+.. doxygenstruct:: SplitCategory
+   :project: MaCh3
+   :members:
+   :protected-members:
+   :private-members:
+   :undoc-members:
+   :allow-dot-graphs:

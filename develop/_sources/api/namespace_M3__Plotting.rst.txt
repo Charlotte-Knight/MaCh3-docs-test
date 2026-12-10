@@ -24,6 +24,8 @@ Classes
 
 - :ref:`exhale_struct_structM3_1_1Plotting_1_1InputFile`
 
+- :ref:`exhale_struct_structM3_1_1Plotting_1_1PlottingManager_1_1Options`
+
 - :ref:`exhale_class_classM3_1_1Plotting_1_1InputManager`
 
 - :ref:`exhale_class_classM3_1_1Plotting_1_1PlottingManager`

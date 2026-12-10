@@ -5,6 +5,7 @@ Splines
    :maxdepth: 1
 
    ../../../file_Splines_BinnedSplineHandler.h.rst
+   ../../../file_Splines_BinnedSplineMakerBase.h.rst
    ../../../file_Splines_MaCh3SplinesLinkDef.h.rst
    ../../../file_Splines_SplineBase.h.rst
    ../../../file_Splines_SplineCommon.h.rst

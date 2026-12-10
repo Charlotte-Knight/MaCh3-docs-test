@@ -98,9 +98,9 @@ Functions
 
 - :ref:`exhale_function_YamlHelper_8h_1ad2340a340fd6649a6d220abc16d4757b`
 
-- :ref:`exhale_function_YamlHelper_8h_1a5809a38cdc84e79f861c6de8f84ae83e`
-
 - :ref:`exhale_function_YamlHelper_8h_1a2ec5eac7a7a860300203a9c418e802ee`
+
+- :ref:`exhale_function_YamlHelper_8h_1a5809a38cdc84e79f861c6de8f84ae83e`
 
 - :ref:`exhale_function_YamlHelper_8h_1a30fc1dad7dde70247024fbb1c8f89bdc`
 

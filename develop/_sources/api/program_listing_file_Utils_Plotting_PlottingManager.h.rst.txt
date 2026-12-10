@@ -16,6 +16,7 @@ Program Listing for File PlottingManager.h
    #include <algorithm>
    #include <iomanip>
    #include <iostream>
+   #include <optional>
    #include <stdio.h>
    #include <stdlib.h>
    #include <unistd.h>
@@ -34,6 +35,17 @@ Program Listing for File PlottingManager.h
    namespace Plotting {
    class PlottingManager {
    public:
+     struct Options {
+       std::vector<std::string> fileNames;
+       std::vector<std::string> fileLabels;  
+       bool splitBySample = false;
+       bool plotRatios = false;
+       bool drawGrid = false;
+       std::string extraDrawOptions;
+       std::optional<std::string> configFileName;  
+       std::optional<std::string> outputFileName;  
+     };
+   
      // EM: cant make these static as std::getenv("MACH3") not known at compile time
      const std::string DEFAULT_TRANSLATION_CONFIG =
          std::string(std::getenv("MACH3")) +
@@ -50,6 +62,8 @@ Program Listing for File PlottingManager.h
      PlottingManager(const std::string &PlottingConfigName);
    
      void initialise();
+   
+     void initialise(const Options& options);
    
      ~PlottingManager() {
        MACH3LOG_DEBUG("##### Deleting PlottingManager Instance #####");

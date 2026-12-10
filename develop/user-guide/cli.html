@@ -571,7 +571,7 @@ their argument descriptions and defaults come directly from the C++ parsers.
 Only help commands are executed, not analyses.</p>
 <section id="mach3">
 <h3>mach3<a class="headerlink" href="#mach3" title="Link to this heading">#</a></h3>
-<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 [--help] [--version] [--install-completions] {combine,diagnostics,penaltyterm,plot,process,reweight,rhat,smear,umbrellasolver}
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 [--help] [--version] [--install-completions] {combine,config,diagnostics,penaltyterm,plot,process,reweight,rhat,smear,umbrellasolver}
 
 Optional arguments:
   -h, --help             shows help message and exits 
@@ -579,22 +579,23 @@ Optional arguments:
   --install-completions  
 
 Subcommands:
-  combine               Tool for combining multiple chains or ROOT files into a single output.
-  diagnostics           MCMC diagnostics subcommand.
+  combine               Tool for combining multiple MaCh3 chains into a single output.
+  config                Print MaCh3 installation paths, build flags, and enabled features.
+  diagnostics           MCMC diagnostics subcommand. [subcommands: run 'mach3 diagnostics --help']
   penaltyterm           Calculate penalty term for selected parameters, for every step
-  plot                  Plotting subcommand.
+  plot                  Plotting subcommand. [subcommands: run 'mach3 plot --help']
   process               Main executable responsible for different types of MCMC processing like drawing posteriors, triangle plots etc.
   reweight              Tool for MCMC reweighting.
   rhat                  Tool for computing the R-hat diagnostic for MCMC chains.
   smear                 Tool for smearing MCMC chains.
-  umbrellasolver        Tool for Umbrella Sampling.
+  umbrellasolver        Tool for calculating umbrella weight based on several chains. [optional subcommands: run 'mach3 umbrellasolver --help']
 </pre></div>
 </div>
 <section id="mach3-combine">
 <h4>mach3 combine<a class="headerlink" href="#mach3-combine" title="Link to this heading">#</a></h4>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 combine [--help] [--output OUTPUT_FILE] [--compression-level COMPRESSION_LEVEL] [--force] [--merge-mode] INPUT...
 
-Tool for combining multiple chains or ROOT files into a single output.
+Tool for combining multiple MaCh3 chains into a single output.
 
 Positional arguments:
   INPUT                     Input ROOT files. [nargs: 1 or more] [required]
@@ -608,11 +609,29 @@ Optional arguments:
 </pre></div>
 </div>
 </section>
+<section id="mach3-config">
+<h4>mach3 config<a class="headerlink" href="#mach3-config" title="Link to this heading">#</a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 config [--help] [--incdir] [--cflags] [--libdir] [--libs] [--features] [--has-feature FEATURE] [--date]
+
+Print MaCh3 installation paths, build flags, and enabled features.
+
+Optional arguments:
+  -h, --help             shows help message and exits 
+  --incdir               Print the installed header directory. 
+  --cflags               Print compiler flags for MaCh3 headers. 
+  --libdir               Print the installed library directory. 
+  --libs                 Print MaCh3 library linker flags. 
+  --features             Print enabled MaCh3 features. 
+  --has-feature FEATURE  Return success if FEATURE is enabled. 
+  --date                 Print the build configuration date.
+</pre></div>
+</div>
+</section>
 <section id="mach3-diagnostics">
 <h4>mach3 diagnostics<a class="headerlink" href="#mach3-diagnostics" title="Link to this heading">#</a></h4>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 diagnostics [--help] {llhmap,mcmc}
 
-MCMC diagnostics subcommand.
+MCMC diagnostics subcommand. [subcommands: run 'mach3 diagnostics --help']
 
 Optional arguments:
   -h, --help  shows help message and exits 
@@ -672,16 +691,16 @@ Optional arguments:
 <h4>mach3 plot<a class="headerlink" href="#mach3-plot" title="Link to this heading">#</a></h4>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 plot [--help] {diagmcmc,llhscan,matrix,postfitparam,predictive,sigmavar}
 
-Plotting subcommand.
+Plotting subcommand. [subcommands: run 'mach3 plot --help']
 
 Optional arguments:
   -h, --help  shows help message and exits 
 
 Subcommands:
   diagmcmc   Tool for plotting MCMC diagnostic like autocorrelations.
-  llhscan    new version of the old PlotLLH binary.
-  matrix     Module for plotting and analyzing matrices.
-  postfitparam new version of the old GetPlotPostFitParam binary.
+  llhscan    Tool for plotting log-likelihood (LLH) scans.
+  matrix     Module for plotting and analyzing posterior covariance and correlation matrices.
+  postfitparam Plots and overlays posterior distributions from MCMC processing tool.
   predictive Module for predictive plotting and analysis.
   sigmavar   Module for plotting and analyzing sigma variation outputs.
 </pre></div>
@@ -704,17 +723,17 @@ Optional arguments:
 <h5>mach3 plot llhscan<a class="headerlink" href="#mach3-plot-llhscan" title="Link to this heading">#</a></h5>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 plot llhscan [--help] [--outputfile OUTPUTFILE] [--config CONFIG] [--labels LABELS] [--drawopts DRAWOPTS] [--split] [--ratio] [--grid] INPUTFILES...
 
-new version of the old PlotLLH binary.
+Tool for plotting log-likelihood (LLH) scans.
 
 Positional arguments:
-  INPUTFILES                   LLHMap outputs root files to process [nargs: 1 or more] [required]
+  INPUTFILES                   Input ROOT files to process. [nargs: 1 or more] [required]
 
 Optional arguments:
   -h, --help                   shows help message and exits 
-  -o, --outputfile OUTPUTFILE  Output file. 
-  -c, --config CONFIG          Config file. 
-  -l, --labels LABELS          string of labels for each file in the format Label1;Label2;... to be parsed by parseFileLabels(), number of labels should match exactly the number of files. 
-  -d, --drawopts DRAWOPTS      Draw options for the plots. 
+  -o, --outputfile OUTPUTFILE  Output file. If omitted, use the plotting manager's default output name. 
+  -c, --config CONFIG          Config file. If omitted, use the plotting manager's default configuration. 
+  -l, --labels LABELS          Labels in the format Label1;Label2;...; provide one per input file. If omitted, use the input file names. 
+  -d, --drawopts DRAWOPTS      Extra draw options for the plots. If omitted, use no extra draw options. 
   -s, --split                  where possible, will try to split plots made by sample. 
   -r, --ratio                  where possible, make ratio plots comparing the different input files. 
   -g, --grid                   where possible, draw a grid on the produced plots for improved readability.
@@ -725,7 +744,7 @@ Optional arguments:
 <h5>mach3 plot matrix<a class="headerlink" href="#mach3-plot-matrix" title="Link to this heading">#</a></h5>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 plot matrix [--help] CONFIG MCMC_OUTPUT...
 
-Module for plotting and analyzing matrices.
+Module for plotting and analyzing posterior covariance and correlation matrices.
 
 Positional arguments:
   CONFIG       Config file. [required]
@@ -740,10 +759,10 @@ Optional arguments:
 <h5>mach3 plot postfitparam<a class="headerlink" href="#mach3-plot-postfitparam" title="Link to this heading">#</a></h5>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Usage: mach3 plot postfitparam [--help] [--outputfile OUTPUTFILE] [--config CONFIG] [--labels LABELS] [--drawopts DRAWOPTS] [--split] [--ratio] [--grid] INPUTFILES...
 
-new version of the old GetPlotPostFitParam binary.
+Plots and overlays posterior distributions from MCMC processing tool.
 
 Positional arguments:
-  INPUTFILES                   LLHMap outputs root files to process [nargs: 1 or more] [required]
+  INPUTFILES                   Input ROOT files to process. [nargs: 1 or more] [required]
 
 Optional arguments:
   -h, --help                   shows help message and exits 
@@ -803,19 +822,19 @@ Positional arguments:
 
 Optional arguments:
   -h, --help                                                    shows help message and exits 
-  --corr                                                        plot correlation - Same as PlotCorr option in config. 
-  --MakeCredibleIntervals                                       Same as MakeCredibleIntervals option in config. 
-  --CalcBayesFactor                                             Same as CalcBayesFactor option in config. 
-  --CalcSavageDickey                                            Same as CalcSavageDickey option in config. 
-  --CalcBipolarPlot                                             Same as CalcBipolarPlot option in config. 
-  --CalcParameterEvolution                                      Same as CalcParameterEvolution option in config. 
+  --corr                                                        Enable plotting correlations and 2D posterior 
+  --MakeCredibleIntervals                                       Produce Credible intervals (requires --corr) 
+  --CalcBayesFactor                                             Calculate Bayes Factor 
+  --CalcSavageDickey                                            Calculate Bayes Factor using Savage-Dickey 
+  --CalcBipolarPlot                                             Calculate Bipolar plots 
+  --CalcParameterEvolution                                      Produce Parameter Evolution .gif 
 
-  ProcessMCMC The main application for analysing the ND280 chain.
+  ProcessMCMC The main application for analysing the MaCh3 chain.
   It prints posterior distributions after the burn-in cut and allows comparison of two or three different chains.
   Several options can be configured directly in the app, such as selection, burn-in cut, and whether to plot xsec+flux or only flux.
   
   Additional functionality includes:
-    Produce a covariance matrix with multithreading (RAM intensive due to caching)
+    Produce a covariance matrix
     Violin plots
     Credible intervals and regions
     Calculation of Bayes factors with significance based on the Jeffreys scale
@@ -941,6 +960,7 @@ Optional subcommands:
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#generated-command-reference">Generated command reference</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3">mach3</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3-combine">mach3 combine</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3-config">mach3 config</a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3-diagnostics">mach3 diagnostics</a><ul class="nav section-nav flex-column">
 <li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3-diagnostics-llhmap">mach3 diagnostics llhmap</a></li>
 <li class="toc-h5 nav-item toc-entry"><a class="reference internal nav-link" href="#mach3-diagnostics-mcmc">mach3 diagnostics mcmc</a></li>

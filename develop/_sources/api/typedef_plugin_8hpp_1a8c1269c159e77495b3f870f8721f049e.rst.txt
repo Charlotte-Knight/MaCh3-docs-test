@@ -1,0 +1,14 @@
+.. _exhale_typedef_plugin_8hpp_1a8c1269c159e77495b3f870f8721f049e:
+
+Typedef plugin_api_version_t
+============================
+
+- Defined in :ref:`file_CLI_API_plugin.hpp`
+
+
+Typedef Documentation
+---------------------
+
+
+.. doxygentypedef:: plugin_api_version_t
+   :project: MaCh3

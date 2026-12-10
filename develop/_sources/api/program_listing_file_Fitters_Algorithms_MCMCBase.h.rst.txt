@@ -24,9 +24,10 @@ Program Listing for File MCMCBase.h
    
        void StartFromPreviousFit(const std::string &FitName) final;
    
-       virtual std::string GetFancyName() const final;
+       std::string GetFancyName() const final;
    
       void setChainLength(unsigned int L) { chainLength = L; };
+   
     protected:
        void DoMCMCStep();
    
@@ -48,7 +49,7 @@ Program Listing for File MCMCBase.h
    
        void PrintProgress(const bool StepsPrint = true);
    
-       void CheckAcceptanceRates();
+       void CheckAcceptanceRates() const;
    
        std::unique_ptr<MulticanonicalMCMCHandler> multicanonicalHandler;
    
@@ -57,9 +58,6 @@ Program Listing for File MCMCBase.h
        bool accept;
    
        unsigned int chainLength;
-   
-       bool anneal;
-       double AnnealTemp;
    
        bool multicanonical;
    };

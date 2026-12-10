@@ -31,7 +31,7 @@ Program Listing for File BinnedSplineHandler.h
        void CleanUpMemory();
    
        virtual void FillSampleArray(const std::string& SampleTitle, const std::vector<std::string>& OscChanFileNames);
-       std::vector<SplineIndex> GetEventSplines(const std::string& SampleTitle, int iOscChan, int EventMode, const std::vector<double>& VarVals);
+       std::vector<SplineIndex> GetEventSplines(const std::string& SampleTitle, int iOscChan, int EventMode, const std::vector<double>& VarVals) const;
        int CountNumberOfLoadedSplines(bool NonFlat=false, int Verbosity=0) const;
    
        const M3::float_t* RetPointer(const SplineIndex& Variables) const;
@@ -42,7 +42,7 @@ Program Listing for File BinnedSplineHandler.h
        void CalcSplineWeights() final;
        void PrepForReweight();
        void BuildSampleIndexingArray(const std::string& SampleTitle);
-       std::vector<TAxis*> FindSplineBinning(const std::string& FileName, const std::string& SampleTitle);
+       std::vector<TAxis*> FindSplineBinning(const std::string& FileName, const std::string& SampleTitle) const;
    
        void PrintBinning(TAxis* Axis) const;
        void PrintSampleDetails(const std::string& SampleTitle) const;

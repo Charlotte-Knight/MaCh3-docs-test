@@ -37,7 +37,11 @@ Includes
 
 - ``CLI/API/m3argparse.hpp`` (:ref:`file_CLI_API_m3argparse.hpp`)
 
+- ``cstdint``
+
 - ``memory``
+
+- ``type_traits``
 
 
 
@@ -50,6 +54,8 @@ Included By
 - :ref:`file_CLI_MaCh3Program.hpp`
 
 - :ref:`file_CLI_Modules_CombineModule.hpp`
+
+- :ref:`file_CLI_Modules_ConfigModule.hpp`
 
 - :ref:`file_CLI_Modules_DiagMCMCModule.hpp`
 
@@ -121,5 +127,14 @@ Typedefs
 
 - :ref:`exhale_typedef_namespaceM3_1a11d9fcb9b43be60e156860c5c834e843`
 
-- :ref:`exhale_typedef_namespaceM3_1a54d60c84e6ea5fba5d6bd9f1b9db1616`
+- :ref:`exhale_typedef_namespaceM3_1a5ef4906759c1af75e6122b293c95ca37`
+
+- :ref:`exhale_typedef_plugin_8hpp_1a8c1269c159e77495b3f870f8721f049e`
+
+
+Variables
+---------
+
+
+- :ref:`exhale_variable_namespaceM3_1a4e3953002879bfcd61eb57de12dae762`
 

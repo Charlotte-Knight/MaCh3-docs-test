@@ -28,11 +28,6 @@ Program Listing for File SampleHandlerBase.h
    #include "TLegend.h"
    _MaCh3_Safe_Include_End_ //}
    
-   enum SamplePlotType {
-     kModePlot = 0,
-     kOscChannelPlot = 1
-   };
-   
    class SampleHandlerBase :  public SampleHandlerInterface
    {
     public:
@@ -48,6 +43,9 @@ Program Listing for File SampleHandlerBase.h
      std::string GetKinVarName(const int iSample, const int Dimension) const final;
    
      void PrintIntegral(const int iSample, const TString& OutputName="/dev/null", const int WeightStyle=0, const TString& OutputCSVName="/dev/null");
+     double GetSampleIntegral(const int iSample, const std::vector<KinematicCut> &EventSelectionVec, int WeightStyle);
+     double ReturnSampleIntegralByValue(const int iSample, const std::vector<std::string>& var_names,
+                                        const std::vector<int>& value, const int WeightStyle);
    
      void AddData(const int Sample, TH1* Data);
    
@@ -85,31 +83,30 @@ Program Listing for File SampleHandlerBase.h
      std::unique_ptr<TH2> Get2DVarHist(const int iSample, const std::string& ProjectionVarX, const std::string& ProjectionVarY,
                                        const std::vector< KinematicCut >& EventSelectionVec = {},
                                        int WeightStyle = 0, const std::vector< KinematicCut >& SubEventSelectionVec = {}) final;
-     std::vector<KinematicCut> BuildModeChannelSelection(const int iSample, const int kModeToFill, const int kChannelToFill) const;
+     std::map<int, SplitCategory> BuildSplitCategories(const int iSample, const std::string& var_name,
+                                                       const std::map<int, SplitCategory>& categories) const;
      void Fill1DSubEventHist(const int iSample, TH1D* _h1DVar, const std::string& ProjectionVar,
                              const std::vector< KinematicCut >& SubEventSelectionVec = {},
                              int WeightStyle=0);
      void Fill2DSubEventHist(const int iSample, TH2* _h2DVar, const std::string& ProjectionVarX, const std::string& ProjectionVarY,
                              const std::vector< KinematicCut >& SubEventSelectionVec = {}, int WeightStyle = 0);
-     std::unique_ptr<TH1> Get1DVarHistByModeAndChannel(const int iSample, const std::string& ProjectionVar_Str,
-                                                       const int kModeToFill = -1, const int kChannelToFill = -1,
-                                                       const int WeightStyle = 0) final;
-     std::unique_ptr<TH2> Get2DVarHistByModeAndChannel(const int iSample, const std::string& ProjectionVar_StrX,
-                                                       const std::string& ProjectionVar_StrY, const int kModeToFill = -1,
-                                                       const int kChannelToFill = -1, const int WeightStyle = 0) final;
-   
-     int GetRangeForPlotType(const SamplePlotType TypeEnum, const int iSample) const;
+     std::unique_ptr<TH1> Get1DVarHistByValues(const int iSample, const std::string& ProjectionVar_Str,
+                                               const std::vector<std::string>& var_name, const std::vector<int>& value,
+                                               const int WeightStyle = 0) final;
+     std::unique_ptr<TH2> Get2DVarHistByValues(const int iSample, const std::string& ProjectionVar_StrX,
+                                               const std::string& ProjectionVar_StrY, const std::vector<std::string>& var_name,
+                                               const std::vector<int>& value, const int WeightStyle = 0) final;
    
      std::vector<std::unique_ptr<TH1>> ReturnHistsBySelection1D(const int iSample, const std::string& KinematicProjection,
-                                                                const SamplePlotType Selection1, const int Selection2 = -1,
+                                                                const std::string& var_name, const std::map<int, SplitCategory>& categories = {},
                                                                 const int WeightStyle = 0);
      std::vector<std::unique_ptr<TH2>> ReturnHistsBySelection2D(const int iSample, const std::string& KinematicProjectionX,
                                                                 const std::string& KinematicProjectionY,
-                                                                const SamplePlotType Selection1, const int Selection2 = -1,
-                                                                const int WeightStyle=0);
-     std::unique_ptr<THStack> ReturnStackedHistBySelection1D(const int iSample, const std::string& KinematicProjection,
-                                             const SamplePlotType Selection1, const int Selection2 = -1, const int WeightStyle = 0);
-     const TLegend* ReturnStackHistLegend() const {return THStackLeg;}
+                                                                const std::string& var_name, const std::map<int, SplitCategory>& categories,
+                                                                const int WeightStyle);
+     std::pair<std::unique_ptr<THStack>, std::unique_ptr<TLegend>> ReturnStackedHistBySelection1D(const int iSample, const std::string& KinematicProjection,
+                                                                           const std::string& var_name, const std::map<int, SplitCategory>& categories = {},
+                                                                           int WeightStyle = 0);
    
      int ReturnKinematicParameterFromString(const std::string& KinematicStr) const;
      std::string ReturnStringFromKinematicParameter(const int KinematicVariable) const;
@@ -145,6 +142,8 @@ Program Listing for File SampleHandlerBase.h
      void CheckEmptyBins() const;
    
     protected:
+     KinematicCut MakeExactValueCut(const std::string& var_name, const int value) const;
+   
      void InitialiseNuOscillatorObjects();
      const M3::float_t* GetNuOscillatorPointers(const int iEvent) const;
      void SetupNuOscillatorPointers();
@@ -197,7 +196,7 @@ Program Listing for File SampleHandlerBase.h
      virtual void FinaliseShifts([[maybe_unused]] const int iEvent) {};
      // ----- end Functional Parameters -----
    
-     bool IsEventSelected(const int iSample, const int iEvent) _noexcept_;
+     bool IsEventSelected(const int iSample, const int iEvent) const _noexcept_;
      bool IsSubEventSelected(const std::vector<KinematicCut> &SubEventCuts, const int iEvent, const unsigned int iSubEvent, size_t nsubevents);
    
      void CalcNormsBins(std::vector<std::vector<NormParameter>>& norm_parameters, std::vector< std::vector< int > >& norms_bins);
@@ -277,9 +276,6 @@ Program Listing for File SampleHandlerBase.h
      std::unique_ptr<Manager> SampleManager;
    
      std::unordered_map<std::string, double> _modeNomWeightMap;
-   
-     //===============================================================================
-     TLegend* THStackLeg = nullptr;
    
      bool FirstTimeW2;
      bool UpdateW2;

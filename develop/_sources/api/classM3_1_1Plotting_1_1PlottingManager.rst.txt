@@ -6,14 +6,22 @@ Class PlottingManager
 - Defined in :ref:`file_Utils_Plotting_PlottingManager.h`
 
 
+Nested Relationships
+--------------------
+
+
+Nested Types
+************
+
+- :ref:`exhale_struct_structM3_1_1Plotting_1_1PlottingManager_1_1Options`
+
+
 Class Documentation
 -------------------
 
 
 .. doxygenclass:: M3::Plotting::PlottingManager
    :project: MaCh3
-   :members:
-   :protected-members:
-   :private-members:
+   :members: DEFAULT_PLOTTING_CONFIG, DEFAULT_STYLE_CONFIG, DEFAULT_TRANSLATION_CONFIG, PlottingManager, _configFileName, _defaultFileLabels, _drawGrid, _execOptions, _extraDrawOptions, _fileLabels, _fileNames, _inputMan, _outputName, _plotRatios, _plottingConfig, _splitBySample, _styleMan, addUserOption, getDrawGrid, getDrawOptions, getFileLabel, getFileLabels, getFileName, getFileNames, getNFiles, getOption, getOutputName, getPlotRatios, getSplitBySample, getUserOption, initialise, input, parseFileLabels, parseInputs, parseInputsVec, setExec, setOutFileName, style, usage, ~PlottingManager
    :undoc-members:
    :allow-dot-graphs:

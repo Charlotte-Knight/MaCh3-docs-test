@@ -12,6 +12,14 @@ Classes
    ../../../../classM3_1_1MaCh3ArgumentParser.rst
    ../../../../classM3_1_1PluginBase.rst
 
+Variables
+---------
+
+.. toctree::
+   :maxdepth: 1
+
+   ../../../../variable_namespaceM3_1a4e3953002879bfcd61eb57de12dae762.rst
+
 Type aliases
 ------------
 
@@ -21,7 +29,8 @@ Type aliases
    ../../../../typedef_plugin_8hpp_1a368c5737e0df0ced6c4c92d14bbb85ce.rst
    ../../../../typedef_plugin_8hpp_1a8c290188076c3c76d78a3c8fff7e331a.rst
    ../../../../typedef_namespaceM3_1a11d9fcb9b43be60e156860c5c834e843.rst
-   ../../../../typedef_namespaceM3_1a54d60c84e6ea5fba5d6bd9f1b9db1616.rst
+   ../../../../typedef_namespaceM3_1a5ef4906759c1af75e6122b293c95ca37.rst
+   ../../../../typedef_plugin_8hpp_1a8c1269c159e77495b3f870f8721f049e.rst
 
 Macros
 ------

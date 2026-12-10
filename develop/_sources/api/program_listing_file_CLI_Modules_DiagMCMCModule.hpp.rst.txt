@@ -17,7 +17,7 @@ Program Listing for File DiagMCMCModule.hpp
    
    namespace M3{
    
-   class DiagMCMCModule: public IModuleBase{
+   class DiagMCMCModule: public ModuleBase{
     public:
      virtual ~DiagMCMCModule();
    
