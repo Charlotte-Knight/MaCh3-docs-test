@@ -455,6 +455,7 @@
 <li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Splines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="containers.html">Containers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="clusters.html">Clusters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python-binding.html">Python Binding</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="docs/index.html">Docs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="docs/building-the-documentation.html">Building the documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="docs/linking-cpp-api.html">Linking to C++ API entities</a></li>
@@ -524,9 +525,7 @@
 <h1>Splines<a class="headerlink" href="#splines" title="Link to this heading">#</a></h1>
 <section id="what-is-a-spline">
 <h2>What is a spline?<a class="headerlink" href="#what-is-a-spline" title="Link to this heading">#</a></h2>
-<p>MaCh3’s <a class="reference internal" href="../api/classSplineBase.html#_CPPv410SplineBase" title="SplineBase"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">SplineBase</span></code></a> interface is implemented by classes such as
-<a class="reference internal" href="../api/classBinnedSplineHandler.html#_CPPv419BinnedSplineHandler" title="BinnedSplineHandler"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">BinnedSplineHandler</span></code></a>.
-Spline, sometimes called response function, encodes dependence between parameter value and weight.
+<p>Spline, sometimes called response function, encodes dependence between parameter value and weight.
 By having these complex responses precomputed, it allows evaluating weight during fit time very fast.</p>
 <p>We usually store several points at which weight were evaluated, called knots.
 Thus, we need to interpolate between points interpolation type is up to user

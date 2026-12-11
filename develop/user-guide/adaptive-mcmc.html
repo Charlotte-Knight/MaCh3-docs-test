@@ -457,6 +457,7 @@
 <li class="toctree-l1"><a class="reference internal" href="splines.html">Splines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="containers.html">Containers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="clusters.html">Clusters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python-binding.html">Python Binding</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="docs/index.html">Docs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="docs/building-the-documentation.html">Building the documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="docs/linking-cpp-api.html">Linking to C++ API entities</a></li>
@@ -524,7 +525,6 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="adaptive-mcmc">
 <h1>Adaptive MCMC<a class="headerlink" href="#adaptive-mcmc" title="Link to this heading">#</a></h1>
-<p>The adaptive sampler is implemented by <a class="reference internal" href="../api/classAdaptiveMCMCHandler.html#_CPPv419AdaptiveMCMCHandler" title="AdaptiveMCMCHandler"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">AdaptiveMCMCHandler</span></code></a>.</p>
 <section id="overview">
 <h2>Overview<a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
 <p>Manually tuning MCMC is</p>
@@ -536,13 +536,7 @@
 </section>
 <section id="robbins-monro-adaption">
 <h2>Robbins-Monro Adaption<a class="headerlink" href="#robbins-monro-adaption" title="Link to this heading">#</a></h2>
-<p>In many spaces <span class="math notranslate nohighlight">\(2.38^{2}/n_{\mathrm{pars}}\)</span> is not actually the optimal scaling
-factor. Instead we can use a stochastic process called Robbins-Monro to
-increase or decrease this scale dynamically and get the chain to have a
-particular acceptance rate instead. Typically in MCMC this “optimal” rate is
-23.4% (…in some sense) so we target this! In testing this has been shown to
-provide a 25%-300% improvement in efficiency (integrated auto-correlation) over
-regular adaptive MCMC with a fixed scale.</p>
+<p>In many spaces <span class="math notranslate nohighlight">\(2.38^{2}/n_{pars}\)</span> is not actually the optimal scaling factor. Instead we can use a stochastic process called Robbins-Monro to increase/decrease this scale dynamically and get the chain to have a particular acceptance rate instead. Typically in MCMC this “optimal” rate is 23.4% (…in some sense) so we target this! In testing this has been shown to provide a 25%-300% improvement in efficiency (integrated auto-correlation) over regular adaptive MCMC with a fixed scale</p>
 </section>
 <section id="troubleshooting">
 <h2>Troubleshooting<a class="headerlink" href="#troubleshooting" title="Link to this heading">#</a></h2>
@@ -573,6 +567,13 @@ regular adaptive MCMC with a fixed scale.</p>
 <img src=../_static/images/adaptive-mcmc-02.png width="500"/>
 <p><em>MCMC fit with adaption switched off for all parameters (blue), non-oscillation parameters (green) and all parameters (red). One can see that they converge to totally different values.</em></p>
 <p>Adaptive MCMC can also run into problems with highly correlated parameters. This can be partially avoided by defining the highly correlated space as a separate “block”. This separates your throw matrix into several independent block matrices, with the correlated parts being separate to the less correlated parts. One example of this is with cross-section and flux parameters in T2K.</p>
+</section>
+<section id="adaptive-and-flipping">
+<h3>Adaptive and Flipping<a class="headerlink" href="#adaptive-and-flipping" title="Link to this heading">#</a></h3>
+<p>During the adaptation process, we calculate the mean and variance of the parameters.</p>
+<p>Flipping is a method of moving between potentially disjoint regions. A good example is mass orderings.</p>
+<p>If we run flipping and adaptation together, the mean and variance might end up around the flipping point, which for mass ordering is around 0. Therefore, running adaptation with flipping is prohibited by MaCh3.</p>
+<p>A way to mitigate this is to run adaptation without flipping. Once we have a mature throw matrix, we disable adaptation and enable flipping again. Such a tuned throw matrix provides a good approximation.</p>
 </section>
 </section>
 <section id="faq">
@@ -680,6 +681,7 @@ If the plot you’ve got looks something like this:</p></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#when-does-it-work">When does it Work?</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#how-do-i-know-it-s-worked">How Do I Know It’s Worked?</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#when-does-this-fail">When Does This Fail?</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#adaptive-and-flipping">Adaptive and Flipping</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#faq">FAQ</a><ul class="nav section-nav flex-column">

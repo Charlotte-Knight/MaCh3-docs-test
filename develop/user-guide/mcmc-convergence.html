@@ -457,6 +457,7 @@
 <li class="toctree-l1"><a class="reference internal" href="splines.html">Splines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="containers.html">Containers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="clusters.html">Clusters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python-binding.html">Python Binding</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="docs/index.html">Docs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="docs/building-the-documentation.html">Building the documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="docs/linking-cpp-api.html">Linking to C++ API entities</a></li>
@@ -524,11 +525,9 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="mcmc-convergence">
 <h1>MCMC Convergence<a class="headerlink" href="#mcmc-convergence" title="Link to this heading">#</a></h1>
-<section id="what-is-step-size-tuning-and-why-is-it-important">
-<h2>What is step-size tuning, and why is it important?<a class="headerlink" href="#what-is-step-size-tuning-and-why-is-it-important" title="Link to this heading">#</a></h2>
-<p>Step-size tuning affects the efficiency of samplers such as
-<a class="reference internal" href="../api/classMR2T2.html#_CPPv45MR2T2" title="MR2T2"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">MR2T2</span></code></a>; the <a class="reference internal" href="../api/classRHatCalculator.html#_CPPv414RHatCalculator" title="RHatCalculator"><code class="xref cpp cpp-class docutils literal notranslate"><span class="pre">RHatCalculator</span></code></a> can help assess convergence.
-It is good practice to run an MCMC diagnostic before looking at posterior distributions, although in most cases you will stumble on the need to diagnose after checking posteriors. If your posterior looks like this, either you do have not enough steps or wrongly tune the chain. <br />
+<section id="what-is-and-why-you-need-to-know-what-step-size-tuning">
+<h2>What is and why you need to know what step size tuning<a class="headerlink" href="#what-is-and-why-you-need-to-know-what-step-size-tuning" title="Link to this heading">#</a></h2>
+<p>It is good practice to run an MCMC diagnostic before looking at posterior distributions, although in most cases you will stumble on the need to diagnose after checking posteriors. If your posterior looks like this, either you do have not enough steps or wrongly tune the chain. <br />
 <img src="../_static/images/mcmc-convergence-01.png" width="400" height="400"/></p>
 <p>Before discussing step size tuning, first we need to understand how a step is proposed.</p>
 <ul class="simple">
@@ -660,7 +659,7 @@ detector covariance.</p>
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-step-size-tuning-and-why-is-it-important">What is step-size tuning, and why is it important?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-and-why-you-need-to-know-what-step-size-tuning">What is and why you need to know what step size tuning</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mcmc-diagnostic">MCMC diagnostic</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#autocorrelations">Autocorrelations</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#autocorrelations-vs-acceptance">Autocorrelations vs Acceptance</a></li>

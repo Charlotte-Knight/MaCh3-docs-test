@@ -457,6 +457,7 @@
 <li class="toctree-l1"><a class="reference internal" href="splines.html">Splines</a></li>
 <li class="toctree-l1"><a class="reference internal" href="containers.html">Containers</a></li>
 <li class="toctree-l1"><a class="reference internal" href="clusters.html">Clusters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python-binding.html">Python Binding</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="docs/index.html">Docs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="docs/building-the-documentation.html">Building the documentation</a></li>
 <li class="toctree-l2"><a class="reference internal" href="docs/linking-cpp-api.html">Linking to C++ API entities</a></li>
@@ -526,34 +527,26 @@
 <h1>Posterior Predictive<a class="headerlink" href="#posterior-predictive" title="Link to this heading">#</a></h1>
 <section id="prior-and-posterior-predictive-distributions">
 <h2>Prior and Posterior Predictive Distributions<a class="headerlink" href="#prior-and-posterior-predictive-distributions" title="Link to this heading">#</a></h2>
-<p>We consider the predictive distributions of the number of events <span class="math notranslate nohighlight">\(Z\)</span>. The prior
-predictive distribution of <span class="math notranslate nohighlight">\(Z\)</span> is given by:</p>
+<p>we will consider the predictive distributions of the number of events <span class="math notranslate nohighlight">\(Z\)</span>. The prior predictive distribution of <span class="math notranslate nohighlight">\(Z\)</span> is given by:</p>
 <div class="math notranslate nohighlight">
 \[p(Z) = \int_{\vec{\theta}} p(\vec{\theta}) \, p(Z \mid \vec{\theta}) \, d\vec{\theta}.\]</div>
-<p>where <span class="math notranslate nohighlight">\(p(\vec{\theta})\)</span> is the same prior probability as in Bayes’ theorem. We
-use the following procedure to obtain the prior predictive distribution:</p>
+<p>where <span class="math notranslate nohighlight">\(p( \vec{\theta} )\)</span> is the same prior probability as in Bayes’ theorem. We use the following procedure to obtain the prior predictive distribution:</p>
 <ol class="arabic simple">
 <li><p>Throw values of the parameters using their prior distributions.</p></li>
 <li><p>Reweight MC to the selected parameters values. Reweighted MC is usually called a toy MC.</p></li>
-<li><p>From multiple toy MCs, we obtain the mean value of the number of events (Z).</p></li>
+<li><p>From multiple toy MCs, we obtain the mean value of the number of events <span class="math notranslate nohighlight">\(Z\)</span>.</p></li>
 </ol>
-<p>After the fit, we can predict the observable <span class="math notranslate nohighlight">\(Z_{\mathrm{pred}}\)</span>, which
-estimates the expected measurement of the same physical process as <span class="math notranslate nohighlight">\(Z\)</span>. This is
-known as the posterior predictive distribution
-<span class="math notranslate nohighlight">\(p(Z_{\mathrm{pred}} \mid Z)\)</span> (see <a class="reference internal" href="bayesian-analysis.html"><span class="std std-doc">Bayesian analysis</span></a>):</p>
+<p>After the fit, we can predict the observable <span class="math notranslate nohighlight">\(Z_{pred}\)</span>, which estimates the expected measurement of the same physical process as <span class="math notranslate nohighlight">\(Z\)</span>. This is knows as posterior predictive distribution <span class="math notranslate nohighlight">\(p(Z_{pred}|Z)\)</span> and can be expressed as (see <a class="reference internal" href="bayesian-analysis.html"><span class="std std-doc">Bayesian analysis</span></a>):</p>
 <div class="math notranslate nohighlight">
-\[p(Z_{\mathrm{pred}} \mid Z) = \int_{\vec{\theta}} p(Z_{\mathrm{pred}} \mid \vec{\theta}) \, p(\vec{\theta} \mid Z) \, d\vec{\theta}.\]</div>
-<p>where <span class="math notranslate nohighlight">\(p(\vec{\theta} \mid Z)\)</span> is the posterior probability. We obtain the
-posterior predictive distribution with the following steps:</p>
+\[p(Z_{pred} Z) = \int_{\vec{\theta}} p(Z_{pred}|\vec{\theta}) \, p(\vec{\theta}|Z) \, d\vec{\theta}.\]</div>
+<p>where <span class="math notranslate nohighlight">\(p(\vec{\theta}|Z)\)</span> is the posterior probability. We obtain the posterior predictive distribution with the following steps:</p>
 <ol class="arabic simple">
-<li><p>Sample the posterior probability distribution by randomly selecting steps,
-to get <span class="math notranslate nohighlight">\(\vec{\theta}\)</span> associated with the selected step.</p></li>
+<li><p>Sample the posterior probability distribution by randomly selecting steps, to get <span class="math notranslate nohighlight">\((\vec{\theta})\)</span> associated with the selected step.</p></li>
 <li><p>Reweight MC to the selected parameters values.</p></li>
-<li><p>From multiple toy MCs, we obtain the mean value of the number of events
-<span class="math notranslate nohighlight">\(Z_{\mathrm{pred}}\)</span>.</p></li>
+<li><p>From multiple toy MCs, we obtain the mean value of the number of events <span class="math notranslate nohighlight">\((Z_{pred})\)</span>.</p></li>
 </ol>
 <p>Figure shows the prior and posterior predictive distributions of the number of events. The prior predictive distribution is very wide compared to the posterior predictive distribution, and the relative error on the number of events for this sample has been reduced from 14% to 0.7%, which demonstrates how fit can reduce uncertainties.</p>
-<img width="60%" alt="Prior and posterior predictive distributions" src="../_static/images/posterior-predictive-01.png" />
+<img width="60%" alt="image" src="../_static/images/posterior-predictive-01.png" />
 <p>This technique is visualised in following animation:</p>
 <video controls autoplay loop muted playsinline style="width: 50%;">
     <source src="https://raw.githubusercontent.com/KSkwarczynski/Python/main/MaCh3/animation/posterior_predictive_Example.mp4" type="video/mp4">
@@ -561,32 +554,15 @@ to get <span class="math notranslate nohighlight">\(\vec{\theta}\)</span> associ
 </section>
 <section id="posterior-predictive-p-value">
 <h2>Posterior Predictive p-value<a class="headerlink" href="#posterior-predictive-p-value" title="Link to this heading">#</a></h2>
-<p>Bayesian posterior predictive <span class="math notranslate nohighlight">\(p\)</span>-value is meant to estimate how likely we are
-to observe the data described by our postfit model if we were to take the same
-amount of data again. Therefore, it is a much more demanding <span class="math notranslate nohighlight">\(p\)</span>-value test than
-the frequentist <span class="math notranslate nohighlight">\(p\)</span>-value, which uses the larger prior parameter phase space.</p>
-<p>Firstly, an ensemble of parameter values explored by the MCMC, once the
-stationary state has been reached, is used. We draw parameter values from a
-random MCMC step after the <em>burn-in</em> stage and build the predictions for each
-sample (by reweighting the nominal MC to the drawn parameter values). Then, we
-statistically fluctuate the drawn prediction by applying Poissonian smearing to
-each bin. Afterwards, for each sample, we calculate -2LLH between the drawn
-prediction and its statistical fluctuation: <em>-LLH(Draw Fluc, Draw)</em>, and
-similarly between the drawn prediction and the data distribution:
-<em>-LLH(Data, Draw)</em>. We repeat this process a few thousand times. An example of
-<em>-LLH(Data, Draw)</em> vs. <em>-2LLH(Draw Fluc, Draw)</em> is shown below.</p>
+<p>Bayesian posterior predictive <span class="math notranslate nohighlight">\(p\)</span>-value is meant to estimate how likely we are to observe the data described by our postfit model if we were to take the same amount of data again. Therefore, it is a much more ``demanding’’ <span class="math notranslate nohighlight">\(p\)</span>-value test than the frequentist <span class="math notranslate nohighlight">\(p\)</span>-value, which uses the larger prior parameter phase space.</p>
+<p>Firstly, an ensemble of parameter values explored by the MCMC, once the stationary state has been reached, is used. We draw parameter values from a random MCMC step after <em>burn-in</em> stage and build the predictions for each sample (by reweighting the nominal MC to drawn parameters values). Then, we statistically fluctuate the drawn prediction by applying Poissonian smearing to each bin. Afterwards, for each sample, we calculate -2LLH between the drawn prediction and its statistical fluctuation: <em>-LLH(Draw Fluc, Draw)</em>, and similarly between the drawn prediction and the data distribution: <em>-LLH(Data, Draw)</em>. We repeat this process a few thousand times. An example of <em>-LLH(Data, Draw)</em> vs. <em>-2LLH(Draw Fluc, Draw)</em> is shown below.</p>
 <img width="60%" alt="image" src="../_static/images/posterior-predictive-02.png" />
-<p>We identify two methods for calculating the <span class="math notranslate nohighlight">\(p\)</span>-value, statistically
-fluctuating two different distributions. The first method uses the prediction
-from the draw <em>-LLH(Draw Fluc, Draw)</em>, and the other uses the averaged
-prediction for all draws and its statistical fluctuation
-<em>-LLH(Pred Fluc, Draw)</em>. On average, we expect the <span class="math notranslate nohighlight">\(p\)</span>-value from the second
-method to be better.</p>
+<p>We identify two methods for calculating the <span class="math notranslate nohighlight">\(p\)</span>-value, statistically fluctuating two different distributions. The first method uses the prediction from the draw <em>-LLH(Draw Fluc, Draw)</em>, and the other uses the averaged prediction for all draws and its statistical fluctuation <em>-LLH(Pred Fluc, Draw)</em>. On average, we expect the <span class="math notranslate nohighlight">\(p\)</span>-value from the second method to be better.</p>
 <p>The p-value is the ratio of number of draws below the y = x line to all considered draws.</p>
 </section>
-<section id="further-reading">
-<h2>Further reading<a class="headerlink" href="#further-reading" title="Link to this heading">#</a></h2>
-<p>Kamil Skwarczynski’s PhD thesis.</p>
+<section id="references">
+<h2>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h2>
+<p>[1] Kamil Skwarczynski PhD thesis <br /></p>
 </section>
 </section>
 
@@ -639,7 +615,7 @@ method to be better.</p>
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prior-and-posterior-predictive-distributions">Prior and Posterior Predictive Distributions</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#posterior-predictive-p-value">Posterior Predictive p-value</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#further-reading">Further reading</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#references">References</a></li>
 </ul>
   </nav></div>
 
