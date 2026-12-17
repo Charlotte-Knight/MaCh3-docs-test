@@ -534,24 +534,30 @@ as MaCh3 has several options available.</p>
 <section id="spline-interpolation-3-rd-order-polynomials">
 <h2>Spline Interpolation (3-rd order polynomials)<a class="headerlink" href="#spline-interpolation-3-rd-order-polynomials" title="Link to this heading">#</a></h2>
 <p>Default interpolation is kTSpline3. It follows ROOT TSpline3 implementation.</p>
-<img width="350" src="../_static/images/splines-01.png">
+<a class="reference internal image-reference" href="../_images/splines-01.png"><img alt="../_images/splines-01.png" src="../_images/splines-01.png" width="350" />
+</a>
 <p>Above is the most common example of response function/spline for which all available options perform similarly.</p>
 <p>However, there are examples where we want to enforce linear interpolation as this is the desired response.
 Usually in situation when we reweight between different models. For this, recommended is kLinear.</p>
-<img width="350" src="../_static/images/splines-02.png" />
-<img width="350" src="../_static/images/splines-03.png" />
+<a class="reference internal image-reference" href="../_images/splines-02.png"><img alt="../_images/splines-02.png" src="../_images/splines-02.png" width="350" />
+</a>
+<a class="reference internal image-reference" href="../_images/splines-03.png"><img alt="../_images/splines-03.png" src="../_images/splines-03.png" width="350" />
+</a>
 <p>Another often encountered case is where there are large differences between weight, resulting in so called ringing:</p>
-<img width="350" src="../_static/images/splines-04.png" />
+<a class="reference internal image-reference" href="../_images/splines-04.png"><img alt="../_images/splines-04.png" src="../_images/splines-04.png" width="350" />
+</a>
 <p>For such case-based options are kMonotonic which ensures spline segments are monotonic or kKochanekBartels.</p>
 </section>
 <section id="linear-function">
 <h2>Linear Function<a class="headerlink" href="#linear-function" title="Link to this heading">#</a></h2>
 <p>Since quite often we are using linear responses, it is generally recommended to reduce number of splines knots.
 As more spline knots doesn’t contribute to better response, but each knot affects RAM.</p>
-<img width="350" src="../_static/images/splines-05.png" />
+<a class="reference internal image-reference" href="../_images/splines-05.png"><img alt="../_images/splines-05.png" src="../_images/splines-05.png" width="350" />
+</a>
 <p>Another option is to use kLinearFunc which simple performs linear function (a*x+b) resulting in much better performance
 and less RAM.</p>
-<img width="350" src="../_static/images/splines-06.png" />
+<a class="reference internal image-reference" href="../_images/splines-06.png"><img alt="../_images/splines-06.png" src="../_images/splines-06.png" width="350" />
+</a>
 </section>
 <section id="spline-extrapolation">
 <h2>Spline Extrapolation<a class="headerlink" href="#spline-extrapolation" title="Link to this heading">#</a></h2>
@@ -559,7 +565,8 @@ and less RAM.</p>
 <section id="gpu">
 <h3>GPU<a class="headerlink" href="#gpu" title="Link to this heading">#</a></h3>
 <p>Since the calculation of event by event spline is quite often the bottleneck, there is GPU support for these calculations. From developer and user point of view, code works the same. If GPU support is enabled, MaCh3 will copy spline information to the GPU and perform calculations there.</p>
-<img width="600" src="../_static/images/splines-07.png" />
+<a class="reference internal image-reference" href="../_images/splines-07.png"><img alt="../_images/splines-07.png" src="../_images/splines-07.png" width="600" />
+</a>
 </section>
 </section>
 </section>

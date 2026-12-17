@@ -528,7 +528,7 @@
 <section id="what-is-and-why-you-need-to-know-what-step-size-tuning">
 <h2>What is and why you need to know what step size tuning<a class="headerlink" href="#what-is-and-why-you-need-to-know-what-step-size-tuning" title="Link to this heading">#</a></h2>
 <p>It is good practice to run an MCMC diagnostic before looking at posterior distributions, although in most cases you will stumble on the need to diagnose after checking posteriors. If your posterior looks like this, either you do have not enough steps or wrongly tune the chain. <br />
-<img src="../_static/images/mcmc-convergence-01.png" width="400" height="400"/></p>
+<a class="reference internal" href="../_images/mcmc-convergence-01.png"><img alt="../_images/mcmc-convergence-01.png" height="400" src="../_images/mcmc-convergence-01.png" width="400" /></a></p>
 <p>Before discussing step size tuning, first we need to understand how a step is proposed.</p>
 <ul class="simple">
 <li><p>Gaussian throw - random number drawn from the Gauss distribution starting at the previous step multiplied with a spread equal to parameter error.</p></li>
@@ -544,11 +544,12 @@
 <h3>Autocorrelations<a class="headerlink" href="#autocorrelations" title="Link to this heading">#</a></h3>
 <p>We can study chain autocorrelation, which tells us how many particular steps are correlated. To test it, we introduce a variable <em>Lag(n)= corr(Xi, Xi−n)</em> which tells us how much correlated are steps that are <em>n</em> steps apart, where <em>i</em> is the maximal considered distanced, here <em>i = 25000</em>. Fig. shows autocorrelations for studied chains since we want our steps to be more random, and less correlated to quickly converge. The rule of thumb is for autocorrelation to drop below 0.2 for <em>Lag(n = 10000)</em>. This isn’t a strict criterion, so if sometimes autocorrelations drop slightly slower than the blue line in our Figure, it’s not a problem. <br /></p>
 <p>Example of well-tuned step scale (colours represent chains which have different starting positions) <br />
-<img src="../_static/images/mcmc-convergence-02.png" width="400" height="400"/></p>
+<a class="reference internal" href="../_images/mcmc-convergence-02.png"><img alt="../_images/mcmc-convergence-02.png" height="400" src="../_images/mcmc-convergence-02.png" width="400" /></a></p>
 <p>If your autocorrelation looks like this, though, you really should increase step size. One exception would be parameter which has no effect. Imagine you run ND only fit, but the parameter affects FD only. Then it is expected autocorrelation to look badly. <br />
-<img src="../_static/images/mcmc-convergence-03.png" width="400" height="400"/></p>
+<a class="reference internal" href="../_images/mcmc-convergence-03.png"><img alt="../_images/mcmc-convergence-03.png" height="400" src="../_images/mcmc-convergence-03.png" width="400" /></a></p>
 <p>Sometimes it is difficult to go gauge which configuration is better with order of hundreds of parameters. Therefore, it can be useful to look average autocorrelations as in plot below then one can clearly see which has the lowest autocorrelations:</p>
-<img src="../_static/images/mcmc-convergence-04.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-04.png"><img alt="../_images/mcmc-convergence-04.png" height="400" src="../_images/mcmc-convergence-04.png" width="400" />
+</a>
 </section>
 <section id="autocorrelations-vs-acceptance">
 <h3>Autocorrelations vs Acceptance<a class="headerlink" href="#autocorrelations-vs-acceptance" title="Link to this heading">#</a></h3>
@@ -557,7 +558,8 @@
 <section id="trace">
 <h3>Trace<a class="headerlink" href="#trace" title="Link to this heading">#</a></h3>
 <p>Fig. shows the trace, which is the value of a chosen parameter at each step. It can be seen that at first, the chains have different traces but after a thousand steps, they start to stabilise and oscillates around a very similar value, indicating that the chain converged, and a stationary state was achieved. <br /></p>
-<img src="../_static/images/mcmc-convergence-05.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-05.png"><img alt="../_images/mcmc-convergence-05.png" height="400" src="../_images/mcmc-convergence-05.png" width="400" />
+</a>
 </section>
 <section id="acceptance-probability-batch">
 <h3>Acceptance Probability Batch<a class="headerlink" href="#acceptance-probability-batch" title="Link to this heading">#</a></h3>
@@ -565,20 +567,24 @@
 5k steps (batched mean). This quantity is quite high at the beginning, indicating the chain didn’t
 converge. When the chain gets close to the stationary state, it starts to stabilise. Orange
 stabilised the fastest, while blue and green are slowly catching up, but the red didn’t converge yet. <br /></p>
-<img src="../_static/images/mcmc-convergence-06.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-06.png"><img alt="../_images/mcmc-convergence-06.png" height="400" src="../_images/mcmc-convergence-06.png" width="400" />
+</a>
 </section>
 <section id="r-hat">
 <h3>R Hat<a class="headerlink" href="#r-hat" title="Link to this heading">#</a></h3>
 <p>Usually, we run several chains which are later combined. There is a danger that not all chains will converge, then using them will bias results. R hat is meant to estimate whether chains converged successfully or not. According to Gelman, you should calculate R hat for at least 4 chains and if R hat &gt; 1.1 then it might indicate wrong chains convergence. Below you can find an example of chains which wrongly converged and one which successfully</p>
 <p>Chains converged to different values</p>
-<img src="../_static/images/mcmc-convergence-07.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-07.png"><img alt="../_images/mcmc-convergence-07.png" height="400" src="../_images/mcmc-convergence-07.png" width="400" />
+</a>
 <p>Successfully converged chains</p>
-<img src="../_static/images/mcmc-convergence-08.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-08.png"><img alt="../_images/mcmc-convergence-08.png" height="400" src="../_images/mcmc-convergence-08.png" width="400" />
+</a>
 </section>
 <section id="geweke">
 <h3>Geweke<a class="headerlink" href="#geweke" title="Link to this heading">#</a></h3>
 <p>Geweke Diagnostic helps to define what burn it should it be. You should select burn-in around 15% in this case, as this is where distribution stabilises.</p>
-<img src="../_static/images/mcmc-convergence-09.png" width="400" height="400"/>
+<a class="reference internal image-reference" href="../_images/mcmc-convergence-09.png"><img alt="../_images/mcmc-convergence-09.png" height="400" src="../_images/mcmc-convergence-09.png" width="400" />
+</a>
 </section>
 </section>
 <section id="global-step-scale">

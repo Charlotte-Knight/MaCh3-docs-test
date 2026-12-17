@@ -528,8 +528,8 @@ diagnostic tools as subcommands:</p>
 <ul class="simple">
 <li><p><strong><code class="docutils literal notranslate"><span class="pre">process</span></code></strong> analyses MCMC chains, including posterior distributions,
 correlations, credible intervals, and comparisons between chains.</p></li>
-<li><p><strong><code class="docutils literal notranslate"><span class="pre">diag</span></code></strong> runs MCMC diagnostics, including autocorrelation calculations.</p></li>
-<li><p><strong><code class="docutils literal notranslate"><span class="pre">penterm</span></code></strong> calculates penalty terms for selected parameters at each step.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">diagnostics</span> <span class="pre">mcmc</span></code></strong> runs MCMC diagnostics, including autocorrelation calculations.</p></li>
+<li><p><strong><code class="docutils literal notranslate"><span class="pre">penaltyterm</span></code></strong> calculates penalty terms for selected parameters at each step.</p></li>
 </ul>
 <p>After building and installing MaCh3, load its environment:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span><span class="nb">source</span><span class="w"> </span>build/bin/setup.MaCh3.sh
@@ -539,17 +539,17 @@ mach3<span class="w"> </span>--help
 <p>Replace <code class="docutils literal notranslate"><span class="pre">build</span></code> with your build or installation directory. Each subcommand has
 its own help, available without supplying input files:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>mach3<span class="w"> </span>process<span class="w"> </span>--help
-mach3<span class="w"> </span>diag<span class="w"> </span>--help
-mach3<span class="w"> </span>penterm<span class="w"> </span>--help
+mach3<span class="w"> </span>diagnostics<span class="w"> </span>mcmc<span class="w"> </span>--help
+mach3<span class="w"> </span>penaltyterm<span class="w"> </span>--help
 </pre></div>
 </div>
 <section id="examples">
 <h2>Examples<a class="headerlink" href="#examples" title="Link to this heading">#</a></h2>
-<p>Argument order differs between commands. For example:</p>
+<p>For example:</p>
 <div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>mach3<span class="w"> </span>process<span class="w"> </span>processing.yaml<span class="w"> </span>chain.root
 mach3<span class="w"> </span>process<span class="w"> </span>processing.yaml<span class="w"> </span>chain1.root<span class="w"> </span><span class="s2">"Fit 1"</span><span class="w"> </span>chain2.root<span class="w"> </span><span class="s2">"Fit 2"</span>
-mach3<span class="w"> </span>diag<span class="w"> </span>chain.root<span class="w"> </span>diagnostics.yaml
-mach3<span class="w"> </span>penterm<span class="w"> </span>chain.root<span class="w"> </span>penalty.yaml
+mach3<span class="w"> </span>diagnostics<span class="w"> </span>mcmc<span class="w"> </span>diagnostics.yaml<span class="w"> </span>chain.root
+mach3<span class="w"> </span>penaltyterm<span class="w"> </span>penalty.yaml<span class="w"> </span>chain.root
 </pre></div>
 </div>
 <p>These are invocation examples, not ready-to-run analyses: supply your own ROOT

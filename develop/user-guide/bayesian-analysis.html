@@ -530,19 +530,22 @@
 <section id="posteriors">
 <h2>Posteriors<a class="headerlink" href="#posteriors" title="Link to this heading">#</a></h2>
 <p>Marginalised posterior is the standard output of MCMC. PDF is mean, Gauss indicates Gaussian fit to posterior while HPD (Highest Posterior Density Point). In most cases parameter posteriors are Gaussian, then all 3 values would give the same result. However, the strength of MCMC is that there is no assumption about gaussiantiy, and it can handle non-Gaussian parameters.</p>
-<img width="350" src="../_static/images/bayesian-analysis-01.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-01.png"><img alt="../_images/bayesian-analysis-01.png" src="../_images/bayesian-analysis-01.png" width="350" />
+</a>
 <p>This plot will all be produced when running ProcessMCMC.</p>
 </section>
 <section id="parameter-plot">
 <h2>Parameter Plot<a class="headerlink" href="#parameter-plot" title="Link to this heading">#</a></h2>
 <p>This plot is summarising 1D posteriors in more compact way. It is being printed by default. 1sigma errors are same as in 1D marginalised distribution.</p>
-<img width="350" src="../_static/images/bayesian-analysis-02.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-02.png"><img alt="../_images/bayesian-analysis-02.png" src="../_images/bayesian-analysis-02.png" width="350" />
+</a>
 <p>Since these plots are often targeted for publication, there is a tool called <strong>GetPosftitParams</strong> which make this plot with ability group parameter in whatever fashion you like. You can read more <a class="reference external" href="https://github.com/mach3-software/MaCh3/wiki/15.-Plotting">here</a></p>
 </section>
 <section id="credible-intervals">
 <h2>Credible Intervals<a class="headerlink" href="#credible-intervals" title="Link to this heading">#</a></h2>
 <p>This plot helps to tell which values are excluded based on X-credible intervals.</p>
-<img width="350" src="../_static/images/bayesian-analysis-03.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-03.png"><img alt="../_images/bayesian-analysis-03.png" src="../_images/bayesian-analysis-03.png" width="350" />
+</a>
 <p>To produce, make sure the following field is true.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ProcessMCMC</span><span class="p">:</span>
   <span class="n">MakeCredibleIntervals</span><span class="p">:</span> <span class="n">true</span>
@@ -553,7 +556,8 @@
 <h2>2D Posteriors<a class="headerlink" href="#d-posteriors" title="Link to this heading">#</a></h2>
 <p>Up to this point, we discussed marginalisation of posterior distribution into 1D.
 It is possible to produce 2D marginalised posterior distribution. They are very useful to identify if parameters are correlated or not. In this example, there are strong correlations.</p>
-<img width="350" src="../_static/images/bayesian-analysis-04.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-04.png"><img alt="../_images/bayesian-analysis-04.png" src="../_images/bayesian-analysis-04.png" width="350" />
+</a>
 <p>This can take some time, though. There are two ways: faster (using multithreading) but requiring lots of RAM, or slower but without RAM requirements. Once you obtain 2D posteriors, you can produce multiple additional plots.</p>
 <p>To enable, this option must be on.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ProcessMCMC</span><span class="p">:</span>
@@ -571,7 +575,8 @@ It is possible to produce 2D marginalised posterior distribution. They are very 
 </section>
 <section id="credible-region">
 <h2>Credible Region<a class="headerlink" href="#credible-region" title="Link to this heading">#</a></h2>
-<img width="350" src="../_static/images/bayesian-analysis-05.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-05.png"><img alt="../_images/bayesian-analysis-05.png" src="../_images/bayesian-analysis-05.png" width="350" />
+</a>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ProcessMCMC</span><span class="p">:</span>
   <span class="n">PlotCorr</span><span class="p">:</span> <span class="n">true</span>
   <span class="n">MakeCredibleRegions</span><span class="p">:</span> <span class="n">true</span>
@@ -583,10 +588,12 @@ It is possible to produce 2D marginalised posterior distribution. They are very 
 <p>Based on 2D posterior distribution one can easily calculate correlation factor.
 By calculating correlation factor between each combination of parameters we create a correlation matrix etc.</p>
 <p>Example of such a matrix can be seen below.</p>
-<img width="350" src="../_static/images/bayesian-analysis-06.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-06.png"><img alt="../_images/bayesian-analysis-06.png" src="../_images/bayesian-analysis-06.png" width="350" />
+</a>
 <p>Since for many parameters such matrices are unreadable, we also produce correlation for each parameter.
 This allows more easily to see with what are the largest correlations for a given parameter.</p>
-<img width="350" src="../_static/images/bayesian-analysis-07.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-07.png"><img alt="../_images/bayesian-analysis-07.png" src="../_images/bayesian-analysis-07.png" width="350" />
+</a>
 </section>
 <section id="triangle-plot">
 <h2>Triangle plot<a class="headerlink" href="#triangle-plot" title="Link to this heading">#</a></h2>
@@ -601,13 +608,15 @@ This allows more easily to see with what are the largest correlations for a give
     <span class="o">-</span> <span class="p">[</span><span class="s2">"Test2"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"Norm_Param_0"</span><span class="p">,</span> <span class="s2">"Norm_Param_1"</span><span class="p">]]</span>
 </pre></div>
 </div>
-<img width="350" src="../_static/images/bayesian-analysis-08.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-08.png"><img alt="../_images/bayesian-analysis-08.png" src="../_images/bayesian-analysis-08.png" width="350" />
+</a>
 </section>
 <section id="violin-plot">
 <h2>Violin plot<a class="headerlink" href="#violin-plot" title="Link to this heading">#</a></h2>
 <p>This plot includes posterior distribution and mirrored reflection for each parameter.
 Similar Parameter Plot, but it actually shows shape of distribution.</p>
-<img width="350" src="../_static/images/bayesian-analysis-09.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-09.png"><img alt="../_images/bayesian-analysis-09.png" src="../_images/bayesian-analysis-09.png" width="350" />
+</a>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ProcessMCMC</span><span class="p">:</span>
   <span class="n">PlotCorr</span><span class="p">:</span> <span class="n">true</span>
   <span class="n">MakeViolin</span><span class="p">:</span> <span class="n">true</span>
@@ -618,7 +627,8 @@ Similar Parameter Plot, but it actually shows shape of distribution.</p>
 <h2>Ridgeline plot<a class="headerlink" href="#ridgeline-plot" title="Link to this heading">#</a></h2>
 <p>This is yet another way of presents posteriors in a compact way. Very similar conceptually to violin plot.
 Matter of taste which you prefer.</p>
-<img width="350" src="../_static/images/bayesian-analysis-10.png" />
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-10.png"><img alt="../_images/bayesian-analysis-10.png" src="../_images/bayesian-analysis-10.png" width="350" />
+</a>
 </section>
 <section id="bayes-factor-and-savage-dickey">
 <h2>Bayes factor and Savage-Dickey<a class="headerlink" href="#bayes-factor-and-savage-dickey" title="Link to this heading">#</a></h2>
@@ -628,13 +638,15 @@ Matter of taste which you prefer.</p>
     <span class="o">-</span> <span class="p">[</span><span class="s2">"sin2th_23"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"LO"</span><span class="p">,</span> <span class="s2">"UO"</span><span class="p">],</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.5</span><span class="p">,</span> <span class="mi">1</span><span class="p">]]</span>
 </pre></div>
 </div>
-<img width="350" src="../_static/images/bayesian-analysis-11.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-11.png"><img alt="../_images/bayesian-analysis-11.png" src="../_images/bayesian-analysis-11.png" width="350" />
+</a>
 <p>or calculate savage Dickey, which is Bayes factor for point-like hypothesis</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>  <span class="n">SavageDickey</span><span class="p">:</span>
     <span class="o">-</span> <span class="p">[</span><span class="s2">"Alpha_q3"</span><span class="p">,</span> <span class="mf">0.0001</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]]</span>
 </pre></div>
 </div>
-<img width="350" src="../_static/images/bayesian-analysis-12.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-12.png"><img alt="../_images/bayesian-analysis-12.png" src="../_images/bayesian-analysis-12.png" width="350" />
+</a>
 </section>
 <section id="parameter-evolution">
 <h2>Parameter Evolution<a class="headerlink" href="#parameter-evolution" title="Link to this heading">#</a></h2>
@@ -643,11 +655,13 @@ Matter of taste which you prefer.</p>
 </pre></div>
 </div>
 <p>Select parameter name and how many frames you want. The more, the longer it takes, so be careful</p>
-<img width="350" src="../_static/images/bayesian-analysis-13.gif">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-13.gif"><img alt="../_images/bayesian-analysis-13.gif" src="../_images/bayesian-analysis-13.gif" width="350" />
+</a>
 </section>
 <section id="bipolar-plot">
 <h2>Bipolar plot<a class="headerlink" href="#bipolar-plot" title="Link to this heading">#</a></h2>
-<img width="350" src="../_static/images/bayesian-analysis-14.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-14.png"><img alt="../_images/bayesian-analysis-14.png" src="../_images/bayesian-analysis-14.png" width="350" />
+</a>
 </section>
 <section id="reweighting">
 <h2>Reweighting<a class="headerlink" href="#reweighting" title="Link to this heading">#</a></h2>
@@ -657,25 +671,30 @@ Since we keep information on every step, reweight is calculated as ratio of new 
 <p>An example of default and original chain can be seen below. It should be noted that reweighting from PDG 2023 to flat prior
 is impossible, as we would be missing phase-space to reweight. Thus, it is safer to run flat prior and reweight to
 for example, 2023 PDG</p>
-<img width="350" src="../_static/images/bayesian-analysis-15.png" />
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-15.png"><img alt="../_images/bayesian-analysis-15.png" src="../_images/bayesian-analysis-15.png" width="350" />
+</a>
 </section>
 <section id="oscillation-parameters-only">
 <h2>Oscillation Parameters Only<a class="headerlink" href="#oscillation-parameters-only" title="Link to this heading">#</a></h2>
 <section id="jarlskog-invariant">
 <h3>Jarlskog Invariant<a class="headerlink" href="#jarlskog-invariant" title="Link to this heading">#</a></h3>
-<img width="350" src="../_static/images/bayesian-analysis-16.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-16.png"><img alt="../_images/bayesian-analysis-16.png" src="../_images/bayesian-analysis-16.png" width="350" />
+</a>
 </section>
 <section id="pie-plot-clock-plot">
 <h3>Pie Plot (Clock Plot)<a class="headerlink" href="#pie-plot-clock-plot" title="Link to this heading">#</a></h3>
-<img width="350" src="../_static/images/bayesian-analysis-17.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-17.png"><img alt="../_images/bayesian-analysis-17.png" src="../_images/bayesian-analysis-17.png" width="350" />
+</a>
 </section>
 <section id="pmns-elements">
 <h3>PMNS Elements<a class="headerlink" href="#pmns-elements" title="Link to this heading">#</a></h3>
-<img width="350" src="../_static/images/bayesian-analysis-18.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-18.png"><img alt="../_images/bayesian-analysis-18.png" src="../_images/bayesian-analysis-18.png" width="350" />
+</a>
 </section>
 <section id="unitarity-triangle">
 <h3>Unitarity Triangle<a class="headerlink" href="#unitarity-triangle" title="Link to this heading">#</a></h3>
-<img width="350" src="../_static/images/bayesian-analysis-19.png">
+<a class="reference internal image-reference" href="../_images/bayesian-analysis-19.png"><img alt="../_images/bayesian-analysis-19.png" src="../_images/bayesian-analysis-19.png" width="350" />
+</a>
 </section>
 </section>
 </section>

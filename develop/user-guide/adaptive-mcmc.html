@@ -553,7 +553,8 @@
 <section id="when-does-it-work">
 <h3>When does it Work?<a class="headerlink" href="#when-does-it-work" title="Link to this heading">#</a></h3>
 <p>Adaptive MCMC works really well when all your parameters are Gaussian! This is typically the case for ND-only fits and most cross-section/flux parameters. As a rule of thumb it’s best to start throwing from your covariance matrix about 1000 - 10,000 steps into running your fit. You can see the effects of changing the adaption starting step as well as how well tuned the initial step sizes here:</p>
-<img src=../_static/images/adaptive-mcmc-01.png width="500"/>
+<a class="reference internal image-reference" href="../_images/adaptive-mcmc-01.png"><img alt="../_images/adaptive-mcmc-01.png" src="../_images/adaptive-mcmc-01.png" width="500" />
+</a>
 <p><em>MCMC traces for chains with manual tuning (top), adaption applied from the first step (middle) and adaption applied from step 10,000. The chain with adaption from 10,000 shows the best fit with the lowest auto-correlation and a trace that rapidly improves before stabilising.</em></p>
 <p>In order to ensure a “valid” fit, adaption should be stopped at some point! You can pick this either totally arbitrarily or by looking the MCMC trace. If it seems like the trace has stopped improving for ~100,000 steps or so then you’re safe to assume the throw matrix has more or less converged and you can run the fit with it switched off.</p>
 </section>
@@ -564,7 +565,8 @@
 <section id="when-does-this-fail">
 <h3>When Does This Fail?<a class="headerlink" href="#when-does-this-fail" title="Link to this heading">#</a></h3>
 <p>So far it seems that AMCMC fails for multi-modal and cyclical parameters i.e. oscillations (and anything correlated with them like detector parameters). This can result in chains that converge to entirely incorrect results as in the following figure.</p>
-<img src=../_static/images/adaptive-mcmc-02.png width="500"/>
+<a class="reference internal image-reference" href="../_images/adaptive-mcmc-02.png"><img alt="../_images/adaptive-mcmc-02.png" src="../_images/adaptive-mcmc-02.png" width="500" />
+</a>
 <p><em>MCMC fit with adaption switched off for all parameters (blue), non-oscillation parameters (green) and all parameters (red). One can see that they converge to totally different values.</em></p>
 <p>Adaptive MCMC can also run into problems with highly correlated parameters. This can be partially avoided by defining the highly correlated space as a separate “block”. This separates your throw matrix into several independent block matrices, with the correlated parts being separate to the less correlated parts. One example of this is with cross-section and flux parameters in T2K.</p>
 </section>
@@ -609,12 +611,14 @@
 <li><p>Try plotting the log-likelihood vs step plot.
 If the plot you’ve got looks something like this:</p></li>
 </ul>
-<img width="500" alt="image" src="../_static/images/adaptive-mcmc-03.png" />
+<a class="reference internal image-reference" href="../_images/adaptive-mcmc-03.png"><img alt="image" src="../_images/adaptive-mcmc-03.png" width="500" />
+</a>
 <p>you simply need to adapt for longer!</p>
 </section>
 <section id="i-ve-plotted-my-likelihood-trace-it-looks-like-a-saw-tooth">
 <h3>I’ve plotted my Likelihood-trace it looks like a saw-tooth<a class="headerlink" href="#i-ve-plotted-my-likelihood-trace-it-looks-like-a-saw-tooth" title="Link to this heading">#</a></h3>
-<img width="500" alt="image" src="../_static/images/adaptive-mcmc-04.png" />
+<a class="reference internal image-reference" href="../_images/adaptive-mcmc-04.png"><img alt="image" src="../_images/adaptive-mcmc-04.png" width="500" />
+</a>
 <p>This is caused by over-zealous use of Robbins-Monro’s reset functionality. Typically we want to reset maybe once or twice to ensure the process is stable + not too badly affected by burn-in.</p>
 </section>
 <section id="additional-reading">
