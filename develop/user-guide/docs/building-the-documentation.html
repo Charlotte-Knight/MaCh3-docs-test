@@ -700,8 +700,8 @@ workflow after both the Sphinx and legacy Doxygen builds succeed.</p>
 <p>Successful non-PR builds of <code class="docutils literal notranslate"><span class="pre">develop</span></code> and release tags matching <code class="docutils literal notranslate"><span class="pre">v*</span></code> deploy,
 using the <code class="docutils literal notranslate"><span class="pre">github-pages</span></code> environment; deployments are automatic, including after
 the workflow is merged into <code class="docutils literal notranslate"><span class="pre">develop</span></code>. A weekly scheduled build also refreshes
-the development documentation. Tags must have the form <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH</span></code>
-or <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH-PRERELEASE</span></code>, following the existing release convention.
+the development documentation. Tags must have the form <code class="docutils literal notranslate"><span class="pre">vMAJOR.MINOR.PATCH</span></code>,
+following the existing release convention.
 Each tag builds its own C++ source and Python bindings; tags predating the Sphinx
 migration are not rebuilt with today’s guides. To retry a release that includes
 this versioned workflow, run the Documentation workflow manually with that tag
@@ -714,8 +714,7 @@ URL. For a project repository, the site is normally hosted at
 <h3>Versions and legacy documentation<a class="headerlink" href="#versions-and-legacy-documentation" title="Link to this heading">#</a></h3>
 <p>Each Sphinx build is published under <code class="docutils literal notranslate"><span class="pre">develop/</span></code> or its release tag, for example
 <code class="docutils literal notranslate"><span class="pre">v2.8.0/</span></code>. The site root redirects to the highest published stable Sphinx release,
-or to development documentation until a stable release is available. Prereleases
-appear in the selector but do not replace a stable release as the default.
+or to development documentation until a release is available.
 The version selector combines Sphinx releases with entries from the legacy
 Doxygen site’s selector. The <strong>develop (Doxygen)</strong> entry points to a fresh
 Doxygen build, updated with each successful <code class="docutils literal notranslate"><span class="pre">develop</span></code> deployment and the weekly
